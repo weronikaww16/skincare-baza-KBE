@@ -10438,5 +10438,29 @@
     "date": "2026-11-27",
     "status": "done",
     "summary": "Autor omawia trwającą w Biedronce promocję 1+1 gratis na produkty do pielęgnacji twarzy. Przedstawia wybrane kosmetyki z dobrym składem, które warto kupić na zapas, m.in. kremy, sera, maseczki oraz płatki pod oczy."
+  },
+  "FT01-QI9cHA": {
+    "title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
+    "channel": "Kacper Skin Ekspert",
+    "date": "2026-11-29",
+    "attempts": 1,
+    "status": "failed",
+    "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=900)"
+  },
+  "UyWX4wXjWaw": {
+    "title": "NEW EYESHADOW PALETTE, IS IT WORTH IT?",
+    "channel": "Kacper Beauty Make-Up",
+    "date": "2026-11-29",
+    "attempts": 1,
+    "status": "failed",
+    "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=900)"
+  },
+  "gcl6ISFHlH4": {
+    "title": "IS THIS NEW LIPSTICK WORTH BUYING?",
+    "channel": "Kacper Beauty Make-Up",
+    "date": "2026-11-29",
+    "attempts": 1,
+    "status": "failed",
+    "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=900)"
   }
 }
