@@ -7496,12 +7496,34 @@
     "name": "Sensitive",
     "category": "krem",
     "ingredients": [
+      "alantoina",
+      "alkohol cetearylowy",
+      "ceramid AP",
+      "ceramid NG",
+      "ceramid NP",
+      "dipotassium glycyrrhizate (z lukrecji)",
+      "fitosfingozyna",
+      "gliceryna",
+      "glikol propylenowy",
       "kompleks ceramidów",
-      "składnik pozyskiwany z korzenia lukrecji"
+      "masło shea",
+      "octan tokoferylu (witamina E)",
+      "olej słonecznikowy",
+      "pantenol",
+      "pentyloglikol",
+      "skwalan",
+      "składnik pozyskiwany z korzenia lukrecji",
+      "trójgliceryd kaprylowo-kaprynowy",
+      "woda"
     ],
     "for": [
       "każdy typ skóry",
-      "skóra bardzo sucha"
+      "kobiety w ciąży i karmiące piersią",
+      "skóra bardzo sucha",
+      "skóra dorosłych, dzieci i niemowląt od 1. dnia życia",
+      "skóra podczas kuracji retinoidami i kwasami",
+      "skóra podrażniona, zaczerwieniona i swędząca",
+      "skóra z uszkodzoną barierą hydrolipidową"
     ],
     "mentions": [
       {
@@ -7521,6 +7543,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-16",
         "timestamp": "06:29"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Genialny, wzorcowy skład bogaty w ceramidy, alantoinę, fitosfingozynę, skwalan oraz dipotassium glycyrrhizate z lukrecji; nie działa jak placebo, odbudowuje barierę hydrolipidową, jest lekki, niekomedogenny, dobrze się wchłania i nadaje się pod makijaż.",
+        "video_id": "HFGs5msZocY",
+        "video_title": "A VERY GOOD PHARMACY FACE CREAM❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-11-30",
+        "timestamp": "01:31"
       }
     ],
     "verdict": "polecany",
@@ -52512,6 +52543,43 @@
         "channel": "Kacper Beauty Make-Up",
         "date": "2025-10-15",
         "timestamp": "02:55"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "ekamedica serum z witamina c",
+    "brand": "EkaMedica",
+    "name": "Serum z witaminą C",
+    "category": "serum",
+    "ingredients": [
+      "cytryna",
+      "ekstrakt z herbaty",
+      "ekstrakt z mącznicy lekarskiej",
+      "ekstrakt z owoców słodkiej pomarańczy",
+      "gliceryna",
+      "kwas hialuronowy",
+      "polisorbat 20",
+      "propanediol",
+      "witamina C SAP"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "przebarwienia",
+      "skóra wymagająca antyoksydacji",
+      "starzenie się skóry",
+      "utrata kolorytu"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Ma bardzo dobre, stabilne stężenie 10% witaminy C SAP, kwas hialuronowy, ekstrakty z mącznicy lekarskiej, owoców słodkiej pomarańczy oraz glicerynę. Daje ładne efekty rozjaśnienia i rozświetlenia, łatwo się rozprowadza i szybko wchłania, nie zostawia oleju na skórze. Cena 39 zł.",
+        "video_id": "FT01-QI9cHA",
+        "video_title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-11-30",
+        "timestamp": "01:34"
       }
     ],
     "verdict": "polecany",
@@ -129239,6 +129307,29 @@
     "conflict": false
   },
   {
+    "key": "paese berry nude",
+    "brand": "Paese",
+    "name": "Berry Nude",
+    "category": "paleta cieni do powiek",
+    "ingredients": [
+      "Paraffinum Liquidum"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Produkt zawiera parafinę płynną (paraffinum liquidum), która jest tanim i bezwartościowym odpadem surowcowym, powodującym zapychanie i wysuszenie skóry, a przy cenie około 100 zł producent powinien zastosować więcej wartościowych olejów.",
+        "video_id": "UyWX4wXjWaw",
+        "video_title": "NEW EYESHADOW PALETTE, IS IT WORTH IT?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-11-30",
+        "timestamp": "02:40"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "paese butter blend blush stick",
     "brand": "Paese",
     "name": "butter blend blush stick",
@@ -129711,6 +129802,66 @@
       }
     ],
     "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "paese mattologie velvet",
+    "brand": "Paese",
+    "name": "Mattologie Velvet",
+    "category": "pomadka",
+    "ingredients": [
+      "ACRYLATES COPOLYMER",
+      "C30-45 ALKYL METHICONE",
+      "C30-45 ALKYLDIMETHYLSILYL POLYPROPYLSILSESQUIOXANE",
+      "C30-45 OLEFIN",
+      "CALCIUM CHLORIDE",
+      "CERAMIDE NP",
+      "CI 15850",
+      "CI 17200",
+      "CI 42090",
+      "CI 77491",
+      "CI 77492",
+      "CI 77499",
+      "CI 77891",
+      "DIMETHICONE",
+      "DIMETHICONOL",
+      "DISTEARDIMONIUM HECTORITE",
+      "ETHYLHEXYL PALMITATE",
+      "HEXYL CINNAMAL",
+      "HYDROGENATED STYRENE/METHYL STYRENE/INDENE COPOLYMER",
+      "ISODODECANE",
+      "LACTIC ACID",
+      "LAUROYL LYSINE",
+      "LINALOOL",
+      "PALMITOYL TRIPEPTIDE-1",
+      "PARFUM",
+      "PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE",
+      "PHOSPHOLIPIDS",
+      "PROPYLENE CARBONATE",
+      "ROSIN",
+      "SILICA DIMETHYL SILYLATE",
+      "SORBITAN ISOSTEARATE",
+      "SUNFLOWER SEED OIL GLYCERIDE",
+      "TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES",
+      "TOCOPHERYL ACETATE",
+      "TRIBEHENIN",
+      "TRICALCIUM PHOSPHATE",
+      "TRIMETHYLSILOSILICATE",
+      "VINYL DIMETHICONE/METHICONE SILSESQUIOXANE CROSSPOLYMER"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Skład jest beznadziejny, ponieważ zawiera trzy akrylany (trzy plastiki), co w ocenie autora uniemożliwia polecenie produktu.",
+        "video_id": "gcl6ISFHlH4",
+        "video_title": "IS THIS NEW LIPSTICK WORTH BUYING?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-11-29",
+        "timestamp": "02:42"
+      }
+    ],
+    "verdict": "odradzany",
     "conflict": false
   },
   {
@@ -169513,6 +169664,49 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-07-27",
         "timestamp": "01:12"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "ziaja deodorant defend citrus spicy fresh control",
+    "brand": "Ziaja",
+    "name": "Deodorant Defend Citrus & Spicy Fresh Control",
+    "category": "dezodorant",
+    "ingredients": [
+      "carbomer",
+      "ceramid ap",
+      "ceramid eop",
+      "ceramid np. trzeci",
+      "cholesterol",
+      "fitosfingozyna",
+      "gliceryna",
+      "gum xantanowa",
+      "humektant nawadniający, nawilżający",
+      "olejek rozmarynowy",
+      "rozpuszczalnik dla składników aktywnych",
+      "składnik dezodorujący",
+      "stabilizator formulacji",
+      "stabilizator konsystencji",
+      "woda",
+      "zageszcznik",
+      "zapach"
+    ],
+    "for": [
+      "każda skóra",
+      "osoby po detoksykacji z aluminium",
+      "osoby szukające odświeżenia"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Neutralizuje nieprzyjemny zapach potu, zapewnia satynowy efekt crystal touch i ceramidową pielęgnację skóry. Dobrze się rozprowadza, nie klei się i kosztuje 11 złotych.",
+        "video_id": "JFL5UOiryQw",
+        "video_title": "ATTENTION❗️- ZIAJA CREATED A GEM FOR 8 PLN❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-11-30",
+        "timestamp": "01:48"
       }
     ],
     "verdict": "polecany",

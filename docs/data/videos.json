@@ -10442,25 +10442,36 @@
   "FT01-QI9cHA": {
     "title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
     "channel": "Kacper Skin Ekspert",
-    "date": "2026-11-29",
-    "attempts": 1,
-    "status": "failed",
-    "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=900)"
+    "date": "2026-11-30",
+    "status": "done",
+    "summary": "Autor omawia serum z witaminą C marki EkaMedica, analizując jego skład oraz to, z jakimi innymi składnikami można je łączyć w pielęgnacji."
   },
   "UyWX4wXjWaw": {
     "title": "NEW EYESHADOW PALETTE, IS IT WORTH IT?",
     "channel": "Kacper Beauty Make-Up",
-    "date": "2026-11-29",
-    "attempts": 1,
-    "status": "failed",
-    "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=900)"
+    "date": "2026-11-30",
+    "status": "done",
+    "summary": "Analiza składu i recenzja palety cieni do powiek \"Berry Nude\" marki Paese, skupiająca się na ocenie jakości zastosowanych składników."
   },
   "gcl6ISFHlH4": {
     "title": "IS THIS NEW LIPSTICK WORTH BUYING?",
     "channel": "Kacper Beauty Make-Up",
     "date": "2026-11-29",
-    "attempts": 1,
-    "status": "failed",
-    "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=900)"
+    "status": "done",
+    "summary": "Recenzja i analiza składu nowej kolekcji matowych pomadek do ust Matteology Velvet od marki Paese."
+  },
+  "HFGs5msZocY": {
+    "title": "A VERY GOOD PHARMACY FACE CREAM❗️",
+    "channel": "Kacper Skin Ekspert",
+    "date": "2026-11-30",
+    "status": "done",
+    "summary": "Film stanowi przypomnienie i szczegółową recenzję kremu Alantan Sensitive dostępnego w aptekach. Autor przeprowadza dokładną analizę składu INCI, podkreślając jego właściwości regenerujące barierę hydrolipidową, łagodzące i nawilżające. Wyjaśnia również, jak łączyć ten krem z silnymi składnikami aktywnymi oraz jak stosować go przy mocno uszkodzonej skórze."
+  },
+  "JFL5UOiryQw": {
+    "title": "ATTENTION❗️- ZIAJA CREATED A GEM FOR 8 PLN❗️",
+    "channel": "Kacper Skin Ekspert",
+    "date": "2026-11-30",
+    "status": "done",
+    "summary": "Autor omawia dezodorant Ziaja, który kupił w drogerii za 11 złotych. Analizuje jego skład oraz działanie, odnosi się do kwestii detoksykacji aluminium i poleca produkt."
   }
 }

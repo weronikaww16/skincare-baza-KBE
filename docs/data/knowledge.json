@@ -14452,6 +14452,81 @@
       "video_title": "BIEDRONKA❗️- BUY 1 GET 1 FREE ON FACIAL SKINCARE❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-11-27"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "Alantan Sensitive",
+        "retinoidy",
+        "kwasy",
+        "witamina C",
+        "peptydy miedziowe",
+        "egzosomy",
+        "GABA"
+      ],
+      "rule": "Krem Alantan Sensitive można bezpiecznie łączyć w jednej rutynie pielęgnacyjnej z dowolnymi silnymi substancjami aktywnymi.",
+      "why": "Krem ma uniwersalną, delikatną formułę odbudowującą barierę i łagodzącą, dzięki czemu doskonale uzupełnia i wspiera działanie kuracji złuszczających lub przeciwstarzeniowych.",
+      "timestamp": "08:00",
+      "video_id": "HFGs5msZocY",
+      "video_title": "A VERY GOOD PHARMACY FACE CREAM❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "witamina C",
+        "peptydy"
+      ],
+      "rule": "Nie wolno łączyć w jednej rutynie witaminy C z peptydami.",
+      "why": "Formy witaminy C takie jak SAP nie powinny być łączone z peptydami w tej samej rutynie.",
+      "timestamp": "00:10",
+      "video_id": "FT01-QI9cHA",
+      "video_title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "witamina C",
+        "ceramidy"
+      ],
+      "rule": "Można łączyć serum z witaminą C z ceramidami.",
+      "why": "Zapewnia to dobre nawilżenie i wspiera pielęgnację.",
+      "timestamp": "00:16",
+      "video_id": "FT01-QI9cHA",
+      "video_title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "witamina C",
+        "lipidy"
+      ],
+      "rule": "Można łączyć z lipidami.",
+      "why": "Składniki dobrze ze sobą współgrają.",
+      "timestamp": "00:18",
+      "video_id": "FT01-QI9cHA",
+      "video_title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "witamina C",
+        "okluzja"
+      ],
+      "rule": "Można stosować z okluzją.",
+      "why": "Zapewnia to dobre rezultaty pielęgnacyjne.",
+      "timestamp": "00:21",
+      "video_id": "FT01-QI9cHA",
+      "video_title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
     }
   ],
   "routines": [
@@ -24336,6 +24411,34 @@
       "video_title": "BIEDRONKA❗️- BUY 1 GET 1 FREE ON FACIAL SKINCARE❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-11-27"
+    },
+    {
+      "problem": "nieprzyjemny zapach potu, pot",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "użycie dezodorantu Ziaja"
+      ],
+      "notes": "Można łączyć z dezodorantem kwasowym od farmony na noc dla lepszego efektu.",
+      "timestamp": "06:40",
+      "video_id": "JFL5UOiryQw",
+      "video_title": "ATTENTION❗️- ZIAJA CREATED A GEM FOR 8 PLN❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
+    },
+    {
+      "problem": "rozświetlenie, przebarwienia, antyoksydacja",
+      "time_of_day": "wieczór",
+      "steps": [
+        "demakijaż",
+        "oczyszczanie",
+        "serum z witaminą C"
+      ],
+      "notes": "Rozjaśnienie i regeneracja, producent zaleca stosowanie tylko na noc.",
+      "timestamp": "02:00",
+      "video_id": "FT01-QI9cHA",
+      "video_title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
     }
   ],
   "tips": [
@@ -40484,6 +40587,51 @@
       "video_title": "BIEDRONKA❗️- BUY 1 GET 1 FREE ON FACIAL SKINCARE❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-11-27"
+    },
+    {
+      "topic": "Pielęgnacja okolicy oczu",
+      "tip": "Krem jest na tyle łagodny i uniwersalny, że można go bezpiecznie aplikować pod oczy, nawet jeśli na resztę twarzy stosuje się mocniejsze składniki (np. retinol).",
+      "timestamp": "08:08",
+      "video_id": "HFGs5msZocY",
+      "video_title": "A VERY GOOD PHARMACY FACE CREAM❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
+    },
+    {
+      "topic": "Uczucie ściągnięcia przy mocno zaburzonej barierze",
+      "tip": "Jeśli bariera naskórkowa jest mocno uszkodzona, lekka konsystencja kremu może po paru minutach dawać uczucie niedosytu lub ściągnięcia; w takiej sytuacji warto dołożyć na niego dodatkową warstwę okluzyjną (np. maść z witaminami), dopóki skóra się nie zregeneruje.",
+      "timestamp": "08:48",
+      "video_id": "HFGs5msZocY",
+      "video_title": "A VERY GOOD PHARMACY FACE CREAM❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
+    },
+    {
+      "topic": "detoksykacja aluminium",
+      "tip": "Po pełnej detoksykacji z aluminium naturalne dezodoranty działają najlepiej.",
+      "timestamp": "00:33",
+      "video_id": "JFL5UOiryQw",
+      "video_title": "ATTENTION❗️- ZIAJA CREATED A GEM FOR 8 PLN❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
+    },
+    {
+      "topic": "antyperspiranty a dezodoranty",
+      "tip": "Antyperspirantów z aluminium nie dotykamy, a dezodoranty są rewelacyjne.",
+      "timestamp": "01:25",
+      "video_id": "JFL5UOiryQw",
+      "video_title": "ATTENTION❗️- ZIAJA CREATED A GEM FOR 8 PLN❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
+    },
+    {
+      "topic": "częstotliwość stosowania witaminy C",
+      "tip": "Aby zauważyć efekty rozjaśnienia skóry, należy stosować serum z witaminą C co najmniej 2 razy w tygodniu przez co najmniej 6 tygodni.",
+      "timestamp": "06:40",
+      "video_id": "FT01-QI9cHA",
+      "video_title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-11-30"
     }
   ]
 }
