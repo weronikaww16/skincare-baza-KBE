@@ -14527,6 +14527,107 @@
       "video_title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-11-30"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "tonik nawilżający",
+        "retinoidy",
+        "kwasy"
+      ],
+      "rule": "Nie łączyć toniku nawilżającego Cien w jednej rutynie z retinoidami ani kwasami złuszczającymi.",
+      "why": "Produktów nawilżających tego typu z określonym składem nie łączy się z mocnymi kwasami i retinoidami.",
+      "timestamp": "03:40",
+      "video_id": "eStxVj6r9D8",
+      "video_title": "LIDL❗️- WE’VE GOT SUCH TREASURES THERE, IT’S SHOCKING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Disodium EDTA",
+        "peptydy miedziowe"
+      ],
+      "rule": "Nie łączyć masek zawierających Disodium EDTA z produktami z tripeptydem miedziowym w jednej rutynie.",
+      "why": "Disodium EDTA jest chelatorem wiążącym jony metali, przez co dezaktywuje peptyd miedziowy.",
+      "timestamp": "06:35",
+      "video_id": "eStxVj6r9D8",
+      "video_title": "LIDL❗️- WE’VE GOT SUCH TREASURES THERE, IT’S SHOCKING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "kwas askorbinowy (witamina C)",
+        "peptydy"
+      ],
+      "rule": "Nie łączyć maski z czystym kwasem askorbinowym (Ascorbic Acid) z żadnymi peptydami w jednej rutynie pielęgnacyjnej.",
+      "why": "Czysta witamina C nie powinna być zestawiana bezpośrednio z peptydami.",
+      "timestamp": "10:55",
+      "video_id": "eStxVj6r9D8",
+      "video_title": "LIDL❗️- WE’VE GOT SUCH TREASURES THERE, IT’S SHOCKING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "maści GorVita (Retinol H / Maść propolisowa / Maść witaminowa)",
+        "ceramidy",
+        "peptydy",
+        "peptydy miedziowe",
+        "witamina C"
+      ],
+      "rule": "Maści GorVita można swobodnie łączyć w jednej rutynie ze wszystkimi składnikami aktywnymi.",
+      "why": "Mają prostą bazę i łagodne składniki regenerujące, dzięki czemu stanowią idealną bazę domykającą bez ryzyka negatywnych interakcji.",
+      "timestamp": "04:22",
+      "video_id": "KZvAtlCIYc0",
+      "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "fenoksyetanol"
+      ],
+      "rule": "Produktów z fenoksyetanolem (wszystkie trzy omawiane maści) nie wolno stosować u kobiet w ciąży i karmiących piersią.",
+      "why": "Obecność fenoksyetanolu w składzie stanowi bezwzględne przeciwwskazanie dla kobiet w ciąży oraz matek karmiących.",
+      "timestamp": "02:26",
+      "video_id": "KZvAtlCIYc0",
+      "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "propolis",
+        "alergia na produkty pszczele"
+      ],
+      "rule": "Osoby z uczuleniem na produkty pochodzenia pszczelego mają kategoryczny zakaz stosowania maści propolisowej.",
+      "why": "Może wywołać silną reakcję alergiczną u osób nadwrażliwych na jad i produkty pszczele.",
+      "timestamp": "01:17",
+      "video_id": "KZvAtlCIYc0",
+      "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "ekstrakt z aloesu",
+        "alergia na aloes"
+      ],
+      "rule": "Nie stosować maści witaminowej w przypadku stwierdzonej alergii na aloes.",
+      "why": "Produkt zawiera ekstrakt z aloesu, który może wywołać podrażnienie u alergików.",
+      "timestamp": "07:43",
+      "video_id": "KZvAtlCIYc0",
+      "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
     }
   ],
   "routines": [
@@ -24439,6 +24540,20 @@
       "video_title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-11-30"
+    },
+    {
+      "problem": "skóra problematyczna, trądzikowa i łojotokowa",
+      "time_of_day": "wieczór",
+      "steps": [
+        "Nałożenie serum z ceramidami, peptydami lub witaminą C",
+        "Aplikacja maści propolisowej GorVita jako warstwy okluzyjno-regenerującej"
+      ],
+      "notes": "Z uwagi na zawartość propolisu produkt ma lekko lepką konsystencję, dlatego najlepiej sprawdza się w pielęgnacji nocnej.",
+      "timestamp": "04:32",
+      "video_id": "KZvAtlCIYc0",
+      "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
     }
   ],
   "tips": [
@@ -40632,6 +40747,60 @@
       "video_title": "MAX RESULTS! - A PHARMACY HIT THAT WILL SHOCK YOU!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-11-30"
+    },
+    {
+      "topic": "Fenoksyetanol w ciąży",
+      "tip": "Kosmetyki zawierające w składzie fenoksyetanol (Phenoxyethanol) nie są przeznaczone dla kobiet w ciąży ani matek karmiących piersią.",
+      "timestamp": "02:27",
+      "video_id": "eStxVj6r9D8",
+      "video_title": "LIDL❗️- WE’VE GOT SUCH TREASURES THERE, IT’S SHOCKING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
+    },
+    {
+      "topic": "Czas trzymania masek w płachcie",
+      "tip": "Maski w płachcie i maski foliowe należy trzymać na twarzy przez 8 minut, aby uzyskać optymalne działanie bez przesuszania skóry.",
+      "timestamp": "05:18",
+      "video_id": "eStxVj6r9D8",
+      "video_title": "LIDL❗️- WE’VE GOT SUCH TREASURES THERE, IT’S SHOCKING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
+    },
+    {
+      "topic": "Działanie masek foliowych",
+      "tip": "Warstwa folii w maseczce podnosi temperaturę skóry pod spodem, dzięki czemu składniki aktywne wnikają głębiej, szybciej i działają intensywniej.",
+      "timestamp": "05:22",
+      "video_id": "eStxVj6r9D8",
+      "video_title": "LIDL❗️- WE’VE GOT SUCH TREASURES THERE, IT’S SHOCKING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
+    },
+    {
+      "topic": "Forma witaminy A w Retinol H",
+      "tip": "Nazwa 'Retinol H' jest myląca – produkt nie zawiera czystego retinolu, a jedynie palmitynian retinylu (Retinyl Palmitate). Nie działa przeciwzmarszczkowo ani złuszczająco, a wyłącznie regenerująco i kojąco.",
+      "timestamp": "03:30",
+      "video_id": "KZvAtlCIYc0",
+      "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
+    },
+    {
+      "topic": "Złuszczanie naskórka przy bogatych maściach",
+      "tip": "Przy stosowaniu maści witaminowych lub Retinol H na skórę tłustą i skłonną do łojotoku należy bezwzględnie dbać o regularne, prawidłowe złuszczanie naskórka.",
+      "timestamp": "08:44",
+      "video_id": "KZvAtlCIYc0",
+      "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
+    },
+    {
+      "topic": "Alternatywa dla tanich baz aptecznych",
+      "tip": "Maści GorVita są bezpieczną i wartościową alternatywą dla popularnych baz aptecznych (typu maści witaminowe czy bazy z retinolem), które często zawierają mikroplastiki i mają znikomą wartość pielęgnacyjną.",
+      "timestamp": "09:27",
+      "video_id": "KZvAtlCIYc0",
+      "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-01"
     }
   ]
 }

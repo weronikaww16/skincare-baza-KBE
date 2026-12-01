@@ -45660,6 +45660,40 @@
     "conflict": false
   },
   {
+    "key": "cien hydration toner",
+    "brand": "Cien",
+    "name": "Hydration Toner",
+    "category": "tonik",
+    "ingredients": [
+      "alantoina (0,2%)",
+      "anhydroksylitol",
+      "ekstrakt z aloesu",
+      "gliceryna",
+      "hialuronian sodu",
+      "ksylitol",
+      "kwas mlekowy",
+      "pantenol (2%)"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "skóra odwodniona",
+      "skóra ściągnięta"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo niska cena (ok. 10 zł), bogaty skład silnie nawadniający i łagodzący, konsystencja esencji; minusem jest dozownik bez kontroli ilości i szybkie zużycie.",
+        "video_id": "eStxVj6r9D8",
+        "video_title": "LIDL❗️- WE’VE GOT SUCH TREASURES THERE, IT’S SHOCKING❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-01",
+        "timestamp": "01:00"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "cien sun sensitive sun protect cream spf 50 sensitive face cream",
     "brand": "Cien",
     "name": "Sun Sensitive Sun Protect Cream SPF 50 (Sensitive Face Cream)",
@@ -63995,6 +64029,46 @@
     "conflict": false
   },
   {
+    "key": "gorvita masc propolisowa ointment 10",
+    "brand": "GorVita",
+    "name": "Maść Propolisowa Ointment 10%",
+    "category": "maść",
+    "ingredients": [
+      "alantoina",
+      "fenoksyetanol",
+      "gliceryna",
+      "kwas linolowy",
+      "pantenol",
+      "propolis",
+      "witamina A (palmitynian retinylu)",
+      "witamina E",
+      "witamina F"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "mikrouszkodzenia",
+      "oparzenia",
+      "skóra problematyczna",
+      "skóra trądzikowa",
+      "skóra zanieczyszczona",
+      "ukąszenia owadów",
+      "łojotok"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetne działanie antybakteryjne, przeciwłojotokowe, regenerujące i łagodzące. Dobrze odbudowuje barierę hydrolipidową przy niskiej cenie. Zawiera jednak fenoksyetanol, wykluczający użycie w ciąży.",
+        "video_id": "KZvAtlCIYc0",
+        "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-01",
+        "timestamp": "01:03"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "gorvita masc witaminowa",
     "brand": "Gorvita",
     "name": "Maść witaminowa",
@@ -64002,26 +64076,33 @@
     "ingredients": [
       "alantoina",
       "aloe vera",
+      "aloes (Aloe Vera)",
       "digliceryd",
       "ekstrakt z aloesu",
+      "fenoksyetanol",
+      "gliceryna",
       "kwas linolowy",
       "octan tokoferylu",
+      "olej sojowy",
       "palmitynian retinylu",
       "pantenol",
       "stearynian alkoholu",
       "tokoferol",
       "witamina A",
+      "witamina A (palmitynian retinylu)",
       "witamina E",
       "witamina F"
     ],
     "for": [
       "każdy rodzaj skóry",
+      "ochrona w trudnych warunkach atmosferycznych",
       "otarcia",
       "pod makijaż",
       "podrażnienia",
       "skóra potrzebująca regeneracji",
       "skóra sucha",
       "skóra wrażliwa",
+      "skóra wymagająca",
       "stany wymagające regeneracji i nawilżenia",
       "łuszczenie"
     ],
@@ -64043,6 +64124,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-11-09",
         "timestamp": "01:17"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Tworzy lekki, nieobciążający film okluzyjny zapobiegający ucieczce wody (TEWL). Jest stokroć lżejsza od tradycyjnej wazeliny czy lanoliny, a doskonale regeneruje i chroni skórę.",
+        "video_id": "KZvAtlCIYc0",
+        "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-01",
+        "timestamp": "06:59"
       }
     ],
     "verdict": "polecany",
@@ -64075,6 +64165,39 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-28",
         "timestamp": "02:15"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "gorvita retinol h",
+    "brand": "GorVita",
+    "name": "Retinol H",
+    "category": "maść",
+    "ingredients": [
+      "alantoina",
+      "fenoksyetanol",
+      "gliceryna",
+      "palmitynian retinylu (2000 j.m.)",
+      "pantenol",
+      "trójglicerydy"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "skóra podrażniona",
+      "uszkodzona bariera hydrolipidowa",
+      "zaczerwienienia"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Lżejsza konsystencja niż maść propolisowa, szybko się wchłania dając jedwabiste wykończenie. Rewelacyjnie odbudowuje barierę hydrolipidową i łagodzi podrażnienia w bardzo przystępnej cenie.",
+        "video_id": "KZvAtlCIYc0",
+        "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-01",
+        "timestamp": "05:13"
       }
     ],
     "verdict": "polecany",
@@ -67201,6 +67324,39 @@
       }
     ],
     "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "hebe professional radiant silk glow balm",
+    "brand": "Hebe Professional",
+    "name": "Radiant Silk Glow Balm",
+    "category": "balsam rozświetlający",
+    "ingredients": [
+      "Caprylic/Capric Triglyceride",
+      "Coco-Caprylate/Caprate",
+      "Hydrogenated Castor Oil/Sebacic Acid Copolymer",
+      "ekstrakt z aloesu",
+      "krzemionka",
+      "masło shea",
+      "mika",
+      "olej kokosowy",
+      "olej słonecznikowy",
+      "oliwa z oliwek",
+      "tribehenina"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Mimo zawartości wielu dobroczynnych składników pielęgnacyjnych, produkt zawiera kopolimer (akrylan), co według autora całkowicie go dyskwalifikuje.",
+        "video_id": "fMOPjgcLwwU",
+        "video_title": "THEY RELEASED A SILK BALM FOR THE FACE? LET'S FIND OUT❗️",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-01",
+        "timestamp": "02:00"
+      }
+    ],
+    "verdict": "odradzany",
     "conflict": false
   },
   {
@@ -83164,6 +83320,114 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-02-06",
         "timestamp": "08:56"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "jm solution cica made calming silver foil mask",
+    "brand": "JM Solution",
+    "name": "Cica Made Calming Silver Foil Mask",
+    "category": "maska",
+    "ingredients": [
+      "alantoina",
+      "arginina",
+      "azjatykozyd",
+      "beta-glukan",
+      "ekstrakt z wąkroty azjatyckiej",
+      "ektoina",
+      "hydroksyetylomocznik",
+      "kwas madekasowy",
+      "madekasozyd",
+      "pantenol",
+      "trehaloza"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "skóra podrażniona",
+      "uszkodzona bariera hydrolipidowa"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Genialne działanie nawadniające i kojące, technologia foliowa podbija temperaturę skóry ułatwiając wnikanie substancji regenerujących barierę hydrolipidową.",
+        "video_id": "eStxVj6r9D8",
+        "video_title": "LIDL❗️- WE’VE GOT SUCH TREASURES THERE, IT’S SHOCKING❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-01",
+        "timestamp": "04:55"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "jm solution multi hya waterfull aqua marine foil mask",
+    "brand": "JM Solution",
+    "name": "Multi Hya Waterfull Aqua Marine Foil Mask",
+    "category": "maska",
+    "ingredients": [
+      "alantoina",
+      "arginina",
+      "ceramidy (Ceramide NP, NS, AS, AP, EOP)",
+      "cholesterol",
+      "fitosfingozyna",
+      "kwas hialuronowy (różne formy)",
+      "trehaloza",
+      "woda morska"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "skóra odwodniona",
+      "skóra sucha"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny skład bogaty w wodę morską, liczne formy kwasu hialuronowego oraz ceramidy; zapewnia mocne nawilżenie i delikatny efekt glow.",
+        "video_id": "eStxVj6r9D8",
+        "video_title": "LIDL❗️- WE’VE GOT SUCH TREASURES THERE, IT’S SHOCKING❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-01",
+        "timestamp": "07:37"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "jm solution vita duo brightening gold foil mask",
+    "brand": "JM Solution",
+    "name": "Vita Duo Brightening Gold Foil Mask",
+    "category": "maska",
+    "ingredients": [
+      "betaina",
+      "biotyna",
+      "ekstrakt z rozmarynu",
+      "kwas askorbinowy (witamina C)",
+      "kwas foliowy",
+      "niacynamid",
+      "pirydoksyna HCl",
+      "ryboflawina",
+      "tiamina",
+      "witamina B12"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "przebarwienia",
+      "skóra poszarzała",
+      "skóra potrzebująca rozświetlenia"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny skład ukierunkowany na rozjaśnienie, rozświetlenie i regulację wydzielania sebum dzięki witaminom z grupy B i witaminie C.",
+        "video_id": "eStxVj6r9D8",
+        "video_title": "LIDL❗️- WE’VE GOT SUCH TREASURES THERE, IT’S SHOCKING❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-01",
+        "timestamp": "09:38"
       }
     ],
     "verdict": "polecany",
