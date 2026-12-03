@@ -14628,6 +14628,76 @@
       "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-01"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "peptydy",
+        "witamina C (kwas askorbinowy i inne pochodne poza tetraizopalmitynianem askorbylu)"
+      ],
+      "rule": "Nie należy łączyć ampułek peptydowych z żadną formą witaminy C inną niż tetraizopalmitynian askorbylu (forma tetra).",
+      "why": "Inne formy witaminy C destabilizują peptydy, wywołują reakcję krzyżowo-kontaktową i uszkadzają barierę hydrolipidową skóry.",
+      "timestamp": "06:33",
+      "video_id": "WkcxMnu5Elo",
+      "video_title": "MAX RESULTS❗️- YOU'LL SEE RESULTS AFTER JUST 1 USE❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "EDTA (Disodium EDTA)",
+        "tripeptyd miedziowy"
+      ],
+      "rule": "Kosmetyków zawierających EDTA nie wolno łączyć w jednej rutynie z tripeptydem miedziowym ani jego pochodnymi.",
+      "why": "EDTA jest chelatorem, który neutralizuje i wiąże jony miedzi, unieczynniając działanie peptydu miedziowego.",
+      "timestamp": "01:08",
+      "video_id": "WkcxMnu5Elo",
+      "video_title": "MAX RESULTS❗️- YOU'LL SEE RESULTS AFTER JUST 1 USE❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "peptydy",
+        "tetraizopalmitynian askorbylu"
+      ],
+      "rule": "Peptydy można łączyć wyłącznie z formą tetra witaminy C.",
+      "why": "Forma tetra nie koliduje z peptydami, a wzajemnie wzmacniają swoje działanie.",
+      "timestamp": "06:40",
+      "video_id": "WkcxMnu5Elo",
+      "video_title": "MAX RESULTS❗️- YOU'LL SEE RESULTS AFTER JUST 1 USE❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "krem Lirene PDRN Lifting Activator",
+        "peptyd miedziowy"
+      ],
+      "rule": "Krem Lirene PDRN można łączyć w rutynie z peptydami miedziowymi.",
+      "why": "Krem sam w sobie nie zawiera chelatorów (EDTA) ani peptydu miedziowego, więc nie koliduje z kosmetykami miedziowymi.",
+      "timestamp": "00:54",
+      "video_id": "WkcxMnu5Elo",
+      "video_title": "MAX RESULTS❗️- YOU'LL SEE RESULTS AFTER JUST 1 USE❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "peptyd miedziowy",
+        "peptydy miedziowe"
+      ],
+      "rule": "Nie można łączyć tego produktu w jednej rutynie z peptydem miedziowym.",
+      "why": "Autor wspomina o zakazie łączenia w jednej rutynie z peptydem miedziowym.",
+      "timestamp": "05:58",
+      "video_id": "hkzXp7yrR4Q",
+      "video_title": "I FOUND AN EFFECTIVE FACE SERUM UNDER 20 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
     }
   ],
   "routines": [
@@ -24554,6 +24624,37 @@
       "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-01"
+    },
+    {
+      "problem": "utrata jędrności, zmarszczki, regeneracja skóry",
+      "time_of_day": "wieczór",
+      "steps": [
+        "Oczyszczenie skóry twarzy żelem do mycia",
+        "Aplikacja toniku bez zawartości witaminy C",
+        "Aplikacja ampułki Bioliq Neuro Lifting na wilgotną od toniku skórę twarzy, szyi, dekoltu i pod oczy",
+        "Odczekanie do wchłonięcia ampułki w około 80-90%",
+        "Aplikacja kremu Lirene PDRN Lifting Activator na całą twarz, okolice oczu, szyję i dekolt"
+      ],
+      "notes": "Kurację ampułkami można stosować szokowo przez 7 dni z rzędu raz w miesiącu lub 2-3 razy w tygodniu jako stały stymulator. Nie ma potrzeby dokładania dodatkowego serum.",
+      "timestamp": "07:19",
+      "video_id": "WkcxMnu5Elo",
+      "video_title": "MAX RESULTS❗️- YOU'LL SEE RESULTS AFTER JUST 1 USE❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
+    },
+    {
+      "problem": "odbudowa bariery hydrolipidowej i nawilżenie",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "tonik",
+        "lipid repair serum with ceramides"
+      ],
+      "notes": "Stosuje się jako drugi etap po toniku.",
+      "timestamp": "02:39",
+      "video_id": "hkzXp7yrR4Q",
+      "video_title": "I FOUND AN EFFECTIVE FACE SERUM UNDER 20 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
     }
   ],
   "tips": [
@@ -40801,6 +40902,51 @@
       "video_title": "DON'T OVERPAY! 3 budget-friendly face creams worth buying!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-01"
+    },
+    {
+      "topic": "Używanie ampułek kosmetycznych",
+      "tip": "Ampułka powinna być zużyta w całości jednorazowo; nie należy dzielić jej na kilka aplikacji, ponieważ składniki aktywne wyparowują i tracą swoje właściwości.",
+      "timestamp": "04:02",
+      "video_id": "WkcxMnu5Elo",
+      "video_title": "MAX RESULTS❗️- YOU'LL SEE RESULTS AFTER JUST 1 USE❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
+    },
+    {
+      "topic": "Wydajność kremu Lirene PDRN",
+      "tip": "Krem ma luksusowo bogatą formułę i jest bardzo wydajny – wystarczy niewielka ilość na optymalne pokrycie całej twarzy, bez konieczności nakładania dużej warstwy.",
+      "timestamp": "01:56",
+      "video_id": "WkcxMnu5Elo",
+      "video_title": "MAX RESULTS❗️- YOU'LL SEE RESULTS AFTER JUST 1 USE❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
+    },
+    {
+      "topic": "Przeciwwskazania w składzie ampułek Bioliq",
+      "tip": "Ze względu na zawartość fenoksyetanolu ampułki nie są polecane dla kobiet w ciąży i karmiących piersią, a z uwagi na ekstrakt z miodu powinny uważać osoby uczulone na produkty pszczele.",
+      "timestamp": "05:22",
+      "video_id": "WkcxMnu5Elo",
+      "video_title": "MAX RESULTS❗️- YOU'LL SEE RESULTS AFTER JUST 1 USE❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
+    },
+    {
+      "topic": "Zasady pielęgnacji cery tłustej",
+      "tip": "Dla skóry tłustej stosowanie serum wymaga uprzedniego dbania o złuszczanie skóry twarzy, w przeciwnym razie składniki aktywne nie wnikną, a produkt spowoduje zapchanie.",
+      "timestamp": "07:22",
+      "video_id": "hkzXp7yrR4Q",
+      "video_title": "I FOUND AN EFFECTIVE FACE SERUM UNDER 20 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
+    },
+    {
+      "topic": "Kompatybilność z innymi składnikami",
+      "tip": "Serum można łączyć z witaminą C (z wyjątkiem tetra- i zapalmitinianu askorbilu), ceramidami czy okluzją.",
+      "timestamp": "09:05",
+      "video_id": "hkzXp7yrR4Q",
+      "video_title": "I FOUND AN EFFECTIVE FACE SERUM UNDER 20 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-02"
     }
   ]
 }

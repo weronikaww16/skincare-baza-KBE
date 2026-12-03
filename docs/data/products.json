@@ -37720,6 +37720,58 @@
     "conflict": false
   },
   {
+    "key": "bioliq neuro lifting ampuki neuro peptydowe",
+    "brand": "Bioliq",
+    "name": "Neuro Lifting Ampułki neuro-peptydowe",
+    "category": "serum",
+    "ingredients": [
+      "Acetyl Glutamine",
+      "Acetyl Hexapeptide-8",
+      "Argirelina 5%",
+      "Disodium EDTA",
+      "Oligopeptide-1",
+      "Oligopeptide-2",
+      "Polypeptide-1",
+      "Polypeptide-11",
+      "Polypeptide-9",
+      "Sodium PCA",
+      "Soluble Collagen",
+      "ekstrakt z miodu",
+      "fenoksyetanol",
+      "fermenty kwasu foliowego i Bacillus",
+      "gliceryna",
+      "glikogen",
+      "glikol butylenowy",
+      "hialuronian sodu",
+      "hydrolizowana elastyna",
+      "kompleks peptydów sygnałowych 3%",
+      "lecytyna",
+      "octan tokoferylu (witamina E)",
+      "postbiotyk 2%",
+      "propanediol",
+      "seryna"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "skóra wymagająca regeneracji i liftingu",
+      "utrata jędrności",
+      "zmarszczki mimiczne"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Silnie skoncentrowany booster liftingujący i stymulujący fibroblasty oraz produkcję kolagenu, z bogatym kompleksem peptydów i składników regenerujących barierę naskórkową.",
+        "video_id": "WkcxMnu5Elo",
+        "video_title": "MAX RESULTS❗️- YOU'LL SEE RESULTS AFTER JUST 1 USE❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-02",
+        "timestamp": "03:28"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "bioliq polipeptydowe serum do twarzy",
     "brand": "Bioliq",
     "name": "Polipeptydowe serum do twarzy",
@@ -51574,6 +51626,29 @@
     "conflict": false
   },
   {
+    "key": "dr irena eris harmonic uniqlab hydrate and energy",
+    "brand": "Dr Irena Eris",
+    "name": "Harmonic UniqLab Hydrate and Energy",
+    "category": "tonik",
+    "ingredients": [],
+    "for": [
+      "każdy typ skóry"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Polecany jako tonik nawilżający bez witaminy C do zastosowania pod ampułkę.",
+        "video_id": "WkcxMnu5Elo",
+        "video_title": "MAX RESULTS❗️- YOU'LL SEE RESULTS AFTER JUST 1 USE❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-02",
+        "timestamp": "07:29"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "dr irena eris kosmetyki dr irena eris z sieci douglas",
     "brand": "Dr Irena Eris",
     "name": "Kosmetyki Dr Irena Eris z sieci Douglas",
@@ -56216,6 +56291,60 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-11-21",
         "timestamp": "00:48"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "eveline cera mides derma solution lipid repair serum with ceramides",
+    "brand": "Eveline",
+    "name": "Cera Mides Derma Solution Lipid Repair Serum with Ceramides",
+    "category": "serum",
+    "ingredients": [
+      "allantoina",
+      "ceramidy",
+      "disodium EDTA",
+      "ekstrakt z korzenia lukrecji",
+      "ekstrakt z wąkroty azjatyckiej",
+      "estry masła shea",
+      "fenoksyetanol",
+      "fitosfingozyna",
+      "gliceryna",
+      "gliceryna humektant",
+      "glikol propylenowy",
+      "kwas cytrynowy",
+      "kwas poliglutaminowy",
+      "kwasy omega",
+      "masło shea",
+      "octan tokoferylu",
+      "olej konopny",
+      "olej sojowy",
+      "olej sówy",
+      "olejek z oliwek",
+      "palmitoyl hexapeptide-12",
+      "peptydy",
+      "skwalan",
+      "tribaksenina",
+      "trójglicerydy",
+      "witamina E",
+      "witaminy"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "odbudowa bariery hydrolipidowej",
+      "skóra sucha",
+      "skóra zniszczona"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Gęstsza formuła, świetnie nawilża, odżywia i odbudowuje barierę hydrolipidową, budżetowa cena w Hebe (ok. 17-20 zł).",
+        "video_id": "hkzXp7yrR4Q",
+        "video_title": "I FOUND AN EFFECTIVE FACE SERUM UNDER 20 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-02",
+        "timestamp": "01:29"
       }
     ],
     "verdict": "polecany",
@@ -98514,6 +98643,50 @@
       }
     ],
     "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "lirene dermoprogram pdrn lifting activator",
+    "brand": "Lirene Dermoprogram",
+    "name": "PDRN Lifting Activator",
+    "category": "krem",
+    "ingredients": [
+      "Acetyl Tetrapeptide-2",
+      "Hexapeptide-10",
+      "Hexapeptide-9",
+      "NMN (mononukleotyd nikotynamidowy)",
+      "Oligopeptide-24",
+      "PDRN",
+      "Palmitoyl Tripeptide-5",
+      "Pentapeptide-3",
+      "Tetrapeptide-11",
+      "Tetrapeptide-9",
+      "Tripeptide-38",
+      "kompleks antyoksydacyjny",
+      "kompleks peptydowy",
+      "kwas foliowy",
+      "melatonina"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "skóra problematyczna",
+      "skóra trądzikowa",
+      "skóra tłusta",
+      "utrata jędrności",
+      "zmarszczki"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Genialne działanie regenerujące, silnie nawilża, wygładza, daje efekt zblurowanej i sprężystej skóry. Bardzo wydajna, bogata formuła bez zawartości EDTA i tripeptydu miedziowego.",
+        "video_id": "WkcxMnu5Elo",
+        "video_title": "MAX RESULTS❗️- YOU'LL SEE RESULTS AFTER JUST 1 USE❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-02",
+        "timestamp": "00:24"
+      }
+    ],
+    "verdict": "polecany",
     "conflict": false
   },
   {
