@@ -14698,6 +14698,35 @@
       "video_title": "I FOUND AN EFFECTIVE FACE SERUM UNDER 20 PLN!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-02"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "kwasy",
+        "peelingi",
+        "retinoidy"
+      ],
+      "rule": "W trakcie stosowania produktów złuszczających z kwasami nie należy używać innych kwasów, peelingów ani retinoidów.",
+      "why": "Łączenie wielu silnych środków keratolitycznych prowadzi do nadmiernego złuszczenia i podrażnienia naskórka.",
+      "timestamp": "01:25",
+      "video_id": "z-By31QMztc",
+      "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "kwasy",
+        "retinoidy"
+      ],
+      "rule": "Kobietom w ciąży oraz matkom karmiącym piersią nie wolno stosować kwasów ani retinoidów.",
+      "why": "Składniki te są przeciwwskazane w okresie ciąży i laktacji.",
+      "timestamp": "04:11",
+      "video_id": "z-By31QMztc",
+      "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-03"
     }
   ],
   "routines": [
@@ -24655,6 +24684,20 @@
       "video_title": "I FOUND AN EFFECTIVE FACE SERUM UNDER 20 PLN!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-02"
+    },
+    {
+      "problem": "złuszczanie skóry ciała i wypryski na ciele",
+      "time_of_day": "wieczór",
+      "steps": [
+        "Aplikacja balsamu złuszczającego z kwasem salicylowym (np. YOUR KAYA) lub serum kwasowego (np. Neboa Smooth Renew) 3 noce pod rząd solo w tygodniu",
+        "W pozostałe noce oraz na co dzień stosowanie hipoalergicznego balsamu regenerującego barierę hydrolipidową"
+      ],
+      "notes": "Podczas nocy z kwasami obowiązuje zakaz stosowania innych peelingów i retinoidów na ciało.",
+      "timestamp": "05:35",
+      "video_id": "z-By31QMztc",
+      "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-03"
     }
   ],
   "tips": [
@@ -40947,6 +40990,24 @@
       "video_title": "I FOUND AN EFFECTIVE FACE SERUM UNDER 20 PLN!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-02"
+    },
+    {
+      "topic": "Częstotliwość stosowania produktów złuszczających",
+      "tip": "Mocne produkty kwasowe i złuszczające (sera, maski, balsamy z kwasami) stosuj solo przez 3 noce pod rząd w tygodniu, dając skórze czas na regenerację w pozostałe dni.",
+      "timestamp": "01:29",
+      "video_id": "z-By31QMztc",
+      "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-03"
+    },
+    {
+      "topic": "Sztuczny efekt wygładzenia w tanich maskach",
+      "tip": "Uważaj na maseczki dające natychmiastowy 'lifting' – obecność akrylanów w składzie tworzy powłoczkę dającą iluzję napięcia i gładkości, która całkowicie znika po umyciu twarzy.",
+      "timestamp": "08:41",
+      "video_id": "z-By31QMztc",
+      "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-03"
     }
   ]
 }

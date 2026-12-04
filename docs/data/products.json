@@ -18703,6 +18703,40 @@
     "conflict": false
   },
   {
+    "key": "be mel neuro kosmetyk seria neuro krem na dzien neuro krem na noc tonik serum krem pod oczy",
+    "brand": "be.Mel",
+    "name": "Neuro-kosmetyk (seria: neuro-krem na dzień, neuro-krem na noc, tonik, serum, krem pod oczy)",
+    "category": "krem",
+    "ingredients": [
+      "TiMOOD",
+      "Wonderage",
+      "melatonina",
+      "neuropeptydy",
+      "niacynamid",
+      "peptyd"
+    ],
+    "for": [
+      "działanie przeciwstarzeniowe",
+      "nawilżenie",
+      "odżywienie",
+      "regeneracja",
+      "wygładzenie"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetne, wyważone składy, skuteczne technologie i uczciwość polskiej marki; produkty są zdecydowanie warte swojej ceny.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "00:11"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "be mel neuro krem pod oczy z melatonina wonderage i masem shea",
     "brand": "be.Mel",
     "name": "Neuro-krem pod oczy z Melatoniną, Wonderage i Masłem Shea",
@@ -25444,6 +25478,57 @@
       }
     ],
     "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "bielenda dark spot remedium krem spf 50 kremo masc regenerujaco wyrownujaca koloryt",
+    "brand": "Bielenda",
+    "name": "Dark Spot Remedium (krem SPF 50, kremo-maść regenerująco-wyrównująca koloryt)",
+    "category": "krem",
+    "ingredients": [],
+    "for": [
+      "przebarwienia"
+    ],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Kompletnie beznadziejne składy, brak realnych szans na działanie deklarowane przez producenta.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "01:13"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "bielenda dark spot remedium precyzyjne serum rozjasniajaco redukujace przebarwienia",
+    "brand": "Bielenda",
+    "name": "Dark Spot Remedium Precyzyjne serum rozjaśniająco-redukujące przebarwienia",
+    "category": "serum",
+    "ingredients": [
+      "TXA",
+      "kwas traneksamowy",
+      "niacynamid"
+    ],
+    "for": [
+      "delikatne rozjaśnienie przebarwień",
+      "złuszczanie naskórka"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Jedyny produkt z serii Dark Spot Remedium o dobrym składzie; ma działanie złuszczające, choć autor zaznacza, że nie należy oczekiwać cudów w redukcji przebarwień.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "01:05"
+      }
+    ],
+    "verdict": "polecany",
     "conflict": false
   },
   {
@@ -38562,6 +38647,31 @@
     "conflict": false
   },
   {
+    "key": "biotaniqe lifting laserowy podniesienie owalu twarzy maseczka ampuka",
+    "brand": "Biotaniqe",
+    "name": "Lifting Laserowy / Podniesienie owalu twarzy Maseczka-ampułka",
+    "category": "maska",
+    "ingredients": [
+      "akrylany"
+    ],
+    "for": [
+      "cera dojrzała"
+    ],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Przerażający skład oparty na akrylanach; daje wyłącznie pozorny efekt gładkości (placebo), który znika po zmyciu, brak realnego liftingu i odnowy.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "08:28"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "biotaniqe maseczka ampuka nocna odnowa cery dojrzaej",
     "brand": "Biotaniqe",
     "name": "Maseczka-ampułka nocna odnowa cery dojrzałej",
@@ -45126,6 +45236,39 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-26",
         "timestamp": "05:39"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "celia satin touch puder sypki",
+    "brand": "Celia",
+    "name": "Satin Touch Puder sypki",
+    "category": "puder sypki",
+    "ingredients": [
+      "Magnesium Stearate",
+      "Mica",
+      "Silica",
+      "Synthetic Fluorphlogopite",
+      "Zea Mays Starch"
+    ],
+    "for": [
+      "fani matu",
+      "kobiety w ciąży",
+      "matki karmiące piersią",
+      "strefy podatne na wyświecanie",
+      "utrwalanie makijażu"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Produkt ma dobry skład bez składników przeciwstawnych, można go łączyć ze wszystkim, jest bezpieczny dla kobiet w ciąży i karmiących piersią oraz daje mocny, tradycyjny mat.",
+        "video_id": "3HOfyeSrNWo",
+        "video_title": "A NEW FACE POWDER FOR 26 PLN THAT ACTUALLY MATTIFIES?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-03",
+        "timestamp": "00:18"
       }
     ],
     "verdict": "polecany",
@@ -79603,6 +79746,33 @@
     "conflict": false
   },
   {
+    "key": "isana patki tonizujace vitamin c peeling zelowy w tubce",
+    "brand": "ISANA",
+    "name": "Płatki tonizujące Vitamin C / Peeling żelowy w tubce",
+    "category": "tonik",
+    "ingredients": [
+      "kwasy",
+      "witamina C"
+    ],
+    "for": [
+      "delikatne złuszczenie",
+      "odnowa i rozświetlenie naskórka"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Dobre składowo w stosunku do niskiej ceny; delikatnie złuszczają, odnawiają i rozświetlają naskórek.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "03:24"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "isana pyn do demakijazu oczu dwufazowy",
     "brand": "Isana",
     "name": "Płyn do demakijażu oczu dwufazowy",
@@ -82051,6 +82221,29 @@
       }
     ],
     "verdict": "neutralny",
+    "conflict": false
+  },
+  {
+    "key": "isana zel pod prysznic kraina sodyczy lemon cake kiwi smoothie",
+    "brand": "ISANA",
+    "name": "Żel pod prysznic (Kraina słodyczy, Lemon Cake, Kiwi Smoothie)",
+    "category": "żel do mycia",
+    "ingredients": [
+      "SLS"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Zawierają SLS, niszczą warstwę lipidową skóry, rozpuszczają cenne lipidy i powodują denaturację białek.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "04:36"
+      }
+    ],
+    "verdict": "odradzany",
     "conflict": false
   },
   {
@@ -121182,6 +121375,39 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-09-20",
         "timestamp": "00:00"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "neboa serum do ciaa smooth renew hydro boost nutri glow",
+    "brand": "Neboa",
+    "name": "Serum do ciała (Smooth Renew, Hydro Boost, Nutri Glow)",
+    "category": "serum",
+    "ingredients": [
+      "BHA",
+      "PHA",
+      "kwas hialuronowy",
+      "kwasy AHA",
+      "olej marula",
+      "olej z awokado",
+      "peptydy"
+    ],
+    "for": [
+      "nawilżenie",
+      "odżywienie i rozświetlenie skóry ciała",
+      "złuszczanie naskórka"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetna formuła łącząca właściwości balsamu i serum/peelingu; nie wymaga domykania innym balsamem.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "07:10"
       }
     ],
     "verdict": "polecany",
@@ -166426,6 +166652,35 @@
     "conflict": false
   },
   {
+    "key": "yope skin progress puder zuszczajacy krem normalizujacy maska galaretka zuszczajaca zel do mycia tonik",
+    "brand": "YOPE",
+    "name": "Skin Progress (puder złuszczający, krem normalizujący, maska-galaretka złuszczająca, żel do mycia, tonik)",
+    "category": "krem",
+    "ingredients": [
+      "glinka",
+      "niacynamid"
+    ],
+    "for": [
+      "cera z niedoskonałościami",
+      "nadmiar sebum",
+      "rozszerzone pory",
+      "trądzik"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetna seria pielęgnacyjna o czystych składach; rewelacyjnie reguluje gruczoły łojowe.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "02:13"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "yope skin progress acne control maska galaretka na noc z salicylanami",
     "brand": "Yope",
     "name": "Skin Progress Acne Control Maska-galaretka na noc z salicylanami",
@@ -168021,6 +168276,36 @@
     "conflict": false
   },
   {
+    "key": "your kaya hipoalergiczny balsam do ciaa",
+    "brand": "YOUR KAYA",
+    "name": "Hipoalergiczny balsam do ciała",
+    "category": "krem",
+    "ingredients": [
+      "gliceryna",
+      "masło shea",
+      "olej sojowy",
+      "pantenol"
+    ],
+    "for": [
+      "odbudowa bariery hydrolipidowej",
+      "skóra wrażliwa",
+      "sucha skóra"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny produkt na co dzień, regeneruje barierę hydrolipidową, nawilża i łagodzi podrażnienia.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "05:45"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "your kaya krem bb korygujacy zaczerwienienia",
     "brand": "Your KAYA",
     "name": "Krem BB korygujący zaczerwienienia",
@@ -168158,9 +168443,15 @@
       "Aqua",
       "Coco-Glucoside",
       "Glycerin",
-      "Propylene Glycol"
+      "Propylene Glycol",
+      "ekstrakt z kory dębu",
+      "ekstrakt z lukrecji",
+      "ekstrakt z prawoślazu",
+      "ekstrakt z szałwii"
     ],
     "for": [
+      "higiena intymna",
+      "skóra wrażliwa",
       "strefy intymne"
     ],
     "mentions": [
@@ -168172,6 +168463,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-25",
         "timestamp": "07:14"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Wysoka jakość, bardzo dobry, bezpieczny skład oparty na naturalnych ekstraktach.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "09:26"
       }
     ],
     "verdict": "polecany",
@@ -168318,7 +168618,10 @@
     "name": "Otulający balsam do ciała w piance",
     "category": "balsam",
     "ingredients": [],
-    "for": [],
+    "for": [
+      "nawilżenie",
+      "pielęgnacja ciała"
+    ],
     "mentions": [
       {
         "verdict": "polecany",
@@ -168328,6 +168631,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-04-02",
         "timestamp": "07:45"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo dobry skład, wielokrotnie sprawdzony i godny polecenia.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "06:14"
       }
     ],
     "verdict": "polecany",
@@ -168808,6 +169120,36 @@
         "channel": "Kacper Beauty Make-Up",
         "date": "2025-10-15",
         "timestamp": "00:43"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "your kaya wygadzajacy balsam do ciaa",
+    "brand": "YOUR KAYA",
+    "name": "Wygładzający balsam do ciała",
+    "category": "krem",
+    "ingredients": [
+      "kwas salicylowy",
+      "masło shea",
+      "mocznik",
+      "niacynamid"
+    ],
+    "for": [
+      "skóra skłonna do wyprysków",
+      "wygładzenie",
+      "złuszczanie ciała"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo dobry skład wygładzający i złuszczający skórę ciała z tendencją do wyprysków.",
+        "video_id": "z-By31QMztc",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-03",
+        "timestamp": "05:33"
       }
     ],
     "verdict": "polecany",
