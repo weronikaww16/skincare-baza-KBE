@@ -14727,6 +14727,79 @@
       "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-03"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "SVR Cicavit+ Pommade",
+        "peptydy",
+        "ceramidy",
+        "lipidy",
+        "trójpeptyd miedziowy"
+      ],
+      "rule": "Produkt można łączyć ze wszystkimi tymi składnikami w jednej rutynie pielęgnacyjnej.",
+      "why": "Formuła maści dobrze współpracuje z różnymi substancjami aktywnymi stosowanymi do odbudowy i pielęgnacji skóry.",
+      "timestamp": "09:16",
+      "video_id": "tv0wTfhMyZU",
+      "video_title": "THIS IS THE FACE CREAM POLAND HAS BEEN MISSING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "retinoidy",
+        "SVR Cicavit+ Pommade"
+      ],
+      "rule": "Można nałożyć produkt jako okluzję po 40 minutach od aplikacji retinoidów.",
+      "why": "Pozwala to złagodzić drażniące działanie retinoidów na twarzy, choć może nieco wydłużyć czas oczekiwania na ich pełne efekty.",
+      "timestamp": "09:30",
+      "video_id": "tv0wTfhMyZU",
+      "video_title": "THIS IS THE FACE CREAM POLAND HAS BEEN MISSING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "wosk pszczeli"
+      ],
+      "rule": "Osoby z alergią na produkty pszczele mają kategoryczny zakaz stosowania tego produktu.",
+      "why": "Produkt zawiera wosk pszczeli, który u alergików może wywołać silną reakcję uczuleniową.",
+      "timestamp": "05:35",
+      "video_id": "tv0wTfhMyZU",
+      "video_title": "THIS IS THE FACE CREAM POLAND HAS BEEN MISSING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "kwas glikolowy",
+        "inne kwasy i peelingi na dłonie"
+      ],
+      "rule": "W trakcie kuracji kremem złuszczającym z kwasem glikolowym nie należy stosować innych kwasów ani peelingów na dłonie.",
+      "why": "Krem pełni już rolę peelingu chemicznego.",
+      "timestamp": "01:43",
+      "video_id": "Nx7_UGPmfWU",
+      "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "retinal",
+        "kwasy",
+        "peelingi"
+      ],
+      "rule": "Zakaz stosowania maski z retinalem w trakcie kuracji kwasami, innymi retinoidami bądź peelingami.",
+      "why": "Może dojść do nadmiernego podrażnienia skóry przy łączeniu silnych substancji aktywnych i złuszczających.",
+      "timestamp": "06:45",
+      "video_id": "Nx7_UGPmfWU",
+      "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
     }
   ],
   "routines": [
@@ -24698,6 +24771,34 @@
       "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-03"
+    },
+    {
+      "problem": "podrażnienie i suchość przy kuracji retinoidami",
+      "time_of_day": "wieczór",
+      "steps": [
+        "Aplikacja retinoidu",
+        "Odczekanie 40 minut",
+        "Nałożenie cienkiej warstwy SVR Cicavit+ Pommade jako okluzji"
+      ],
+      "notes": "Zmniejsza ryzyko podrażnień i dyskomfortu, ale osłabia intensywność działania retinolu.",
+      "timestamp": "09:30",
+      "video_id": "tv0wTfhMyZU",
+      "video_title": "THIS IS THE FACE CREAM POLAND HAS BEEN MISSING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
+    },
+    {
+      "problem": "złuszczanie i rozjaśnianie skóry dłoni",
+      "time_of_day": "wieczór",
+      "steps": [
+        "Nałożyć krem złuszczający z kwasem glikolowym Uzdrovisco Peonia jako peeling nocny (stosować przez 3 noce pod rząd w tygodniu)"
+      ],
+      "notes": "W trakcie kuracji nie stosować innych kwasów i peelingów na dłonie.",
+      "timestamp": "01:39",
+      "video_id": "Nx7_UGPmfWU",
+      "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
     }
   ],
   "tips": [
@@ -41008,6 +41109,60 @@
       "video_title": "ROSSMANN❗️- WHAT TO BUY, WHAT TO AVOID❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-03"
+    },
+    {
+      "topic": "dozowanie",
+      "tip": "Wystarczy bardzo mała ilość maści (wielkości małej kropli) na całą twarz, szyję i dekolt; nałożenie większej ilości sprawi, że produkt się nie wchłonie.",
+      "timestamp": "08:47",
+      "video_id": "tv0wTfhMyZU",
+      "video_title": "THIS IS THE FACE CREAM POLAND HAS BEEN MISSING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
+    },
+    {
+      "topic": "wydobycie z opakowania",
+      "tip": "Przy pierwszych 2-3 użyciach tubkę trzeba mocno ścisnąć ze względu na gęstość formuły, później produkt wyciska się bez problemu.",
+      "timestamp": "08:31",
+      "video_id": "tv0wTfhMyZU",
+      "video_title": "THIS IS THE FACE CREAM POLAND HAS BEEN MISSING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
+    },
+    {
+      "topic": "ochrona przed mrozem",
+      "tip": "Maść idealnie nadaje się do ochrony twarzy na mrozie, śniegu i nartach przed negatywnym wpływem niskich temperatur i wiatru.",
+      "timestamp": "03:03",
+      "video_id": "tv0wTfhMyZU",
+      "video_title": "THIS IS THE FACE CREAM POLAND HAS BEEN MISSING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
+    },
+    {
+      "topic": "pielęgnacja pod oczami",
+      "tip": "W przypadku silnego przesuszenia skóry wokół oczu można nałożyć maść w śladowej ilości pod oczy, również przed makijażem.",
+      "timestamp": "10:45",
+      "video_id": "tv0wTfhMyZU",
+      "video_title": "THIS IS THE FACE CREAM POLAND HAS BEEN MISSING❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
+    },
+    {
+      "topic": "Aplikacja gęstych maseł do ciała",
+      "tip": "Bardzo gęste, renatłuszczające masła do ciała warto nakładać w niewielkiej ilości na wilgotną lub mokrą skórę, co ułatwia rozprowadzenie i rozcieńczenie bogatej formuły.",
+      "timestamp": "02:54",
+      "video_id": "Nx7_UGPmfWU",
+      "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
+    },
+    {
+      "topic": "Używanie mgiełek zapachowych na alkoholu",
+      "tip": "Mgiełki zapachowe oparte na alkoholu należy rozpylać na ubrania, a nie bezpośrednio na skórę.",
+      "timestamp": "03:42",
+      "video_id": "Nx7_UGPmfWU",
+      "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-05"
     }
   ]
 }

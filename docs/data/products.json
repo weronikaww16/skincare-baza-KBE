@@ -53971,6 +53971,34 @@
     "conflict": false
   },
   {
+    "key": "eqqual berry deep cera bakuchiol plumping serum",
+    "brand": "Eqqual Berry",
+    "name": "Deep Cera Bakuchiol Plumping Serum",
+    "category": "serum",
+    "ingredients": [
+      "bakuchiol",
+      "ceramidy",
+      "niacynamid",
+      "peptydy",
+      "terometanina",
+      "winyle"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Okropny skład zawierający m.in. winyle oraz terometaninę, beznadziejna jakość dająca jedynie efekt 'od mycia do mycia'.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "00:42"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "equilibra dezodorant aloe rosa aloe",
     "brand": "Equilibra",
     "name": "Dezodorant Aloe / Rosa Aloe",
@@ -77309,6 +77337,30 @@
     "conflict": false
   },
   {
+    "key": "isana mus do ciaa o zapachu kokosa",
+    "brand": "Isana",
+    "name": "Mus do ciała o zapachu kokosa",
+    "category": "krem",
+    "ingredients": [],
+    "for": [
+      "fani bogatych, gęstych formuł",
+      "sucha skóra"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Fenomenalny, bogaty, renatłuszczający skład dla fanów gęstych, treściwych maseł, pachnie prawdziwym kokosem.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "02:24"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "isana mydo easy dreams",
     "brand": "Isana",
     "name": "Mydło Easy Dreams",
@@ -81988,6 +82040,29 @@
       }
     ],
     "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "isana zestaw do kapieli gwiazdka sol zel pod prysznic",
+    "brand": "Isana",
+    "name": "Zestaw do kąpieli (gwiazdka, sól, żel pod prysznic)",
+    "category": "zestaw kosmetyków",
+    "ingredients": [
+      "bez SLS"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Zawiera żel pod prysznic bez SLS-u, kulę do kąpieli oraz sól w dobrej cenie.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "03:10"
+      }
+    ],
+    "verdict": "polecany",
     "conflict": false
   },
   {
@@ -135173,6 +135248,52 @@
     "conflict": false
   },
   {
+    "key": "pheym candy rose kremowy roz w sztyfcie do policzkow i ust",
+    "brand": "Pheym",
+    "name": "Candy Rose kremowy róż w sztyfcie do policzków i ust",
+    "category": "róż",
+    "ingredients": [
+      "akrylan"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Zawiera w składzie akrylan, nie nadaje się do użytku na skórę twarzy.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "04:00"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "pheym pheym box",
+    "brand": "Pheym",
+    "name": "Pheym.box",
+    "category": "zestaw kosmetyków",
+    "ingredients": [],
+    "for": [
+      "nastolatki"
+    ],
+    "mentions": [
+      {
+        "verdict": "neutralny",
+        "reason": "Ładnie zapakowany zestaw z fajnymi gadżetami i ładnymi zapachami, jednak zawiera róż w sztyfcie o złym składzie, który należy wyrzucić.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "03:40"
+      }
+    ],
+    "verdict": "neutralny",
+    "conflict": false
+  },
+  {
     "key": "phlov and less lavender setting spray",
     "brand": "Phlov",
     "name": "And Less Lavender Setting Spray",
@@ -142814,6 +142935,27 @@
     "conflict": false
   },
   {
+    "key": "skin1004 madagascar centella",
+    "brand": "Skin1004",
+    "name": "Madagascar Centella",
+    "category": "zestaw kosmetyków",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Okropne składy i produkty testowane na zwierzętach.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "04:25"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "skin79 resveratrol",
     "brand": "Skin79",
     "name": "Resveratrol",
@@ -150159,6 +150301,32 @@
     "conflict": false
   },
   {
+    "key": "svr cicavit wersja z hppi",
+    "brand": "SVR",
+    "name": "Cicavit+ (wersja z HPPI)",
+    "category": "krem",
+    "ingredients": [
+      "mikroplastik"
+    ],
+    "for": [
+      "podrażnienia",
+      "regeneracja skóry"
+    ],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Skład został zrujnowany dodaniem mikroplastiku, co pogorszyło działanie produktu.",
+        "video_id": "tv0wTfhMyZU",
+        "video_title": "THIS IS THE FACE CREAM POLAND HAS BEEN MISSING❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "00:09"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "svr cicavit creme hppi",
     "brand": "SVR",
     "name": "Cicavit+ Creme HPPI",
@@ -150386,6 +150554,56 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-11-01",
         "timestamp": "09:35"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "svr cicavit pommade",
+    "brand": "SVR",
+    "name": "Cicavit+ Pommade",
+    "category": "maść",
+    "ingredients": [
+      "ekstrakt z korzenia kurkumy",
+      "gliceryna",
+      "glukoza",
+      "kwas cytrynowy",
+      "kwas glukonowy",
+      "kwas linolowy",
+      "masło shea",
+      "olej kokosowy",
+      "olej rycynowy",
+      "olej ze słodkich migdałów",
+      "oligosacharydy alfa-glukanu",
+      "poliglicerydy",
+      "propanediol",
+      "ramnoza",
+      "tokoferol",
+      "woda",
+      "wosk pszczeli"
+    ],
+    "for": [
+      "ochrona przed mrozem i wiatrem",
+      "podrażnienia",
+      "przesuszone brodawki sutkowe",
+      "rumień",
+      "skóra dzieci",
+      "spierzchnięte usta",
+      "sucha skóra",
+      "uszkodzona bariera hydrolipidowa",
+      "zaczerwienienia",
+      "świąd"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Genialny, bogaty skład oparty w 99,9% na substancjach pochodzenia naturalnego, bez mikroplastików; tworzy stabilną okluzję, odbudowuje barierę hydrolipidową i intensywnie regeneruje.",
+        "video_id": "tv0wTfhMyZU",
+        "video_title": "THIS IS THE FACE CREAM POLAND HAS BEEN MISSING❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "02:34"
       }
     ],
     "verdict": "polecany",
@@ -158294,6 +158512,29 @@
     "conflict": false
   },
   {
+    "key": "trihee anti dandruff care szampon przeciwupiezowy",
+    "brand": "Trihee",
+    "name": "Anti-Dandruff Care Szampon Przeciwłupieżowy",
+    "category": "szampon",
+    "ingredients": [],
+    "for": [
+      "łupież"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Fenomenalny skład, łatwo dostępny od ręki w atrakcyjnej cenie, do stosowania dwa razy w tygodniu.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "00:13"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "trihee calm derm trichology serum agodzace do skory gowy",
     "brand": "Trihee",
     "name": "Calm Derm Trichology Serum łagodzące do skóry głowy",
@@ -158472,6 +158713,27 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-20",
         "timestamp": "04:18"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "trihee trichological care szampon oczyszczajacy",
+    "brand": "Trihee",
+    "name": "Trichological Care Szampon Oczyszczający",
+    "category": "szampon",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny szampon głęboko oczyszczający (tzw. rypacz) do stosowania raz w tygodniu, w atrakcyjnej cenie.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "00:07"
       }
     ],
     "verdict": "polecany",
@@ -159907,6 +160169,7 @@
     "name": "Gardenia Krem kolagenowy regenerujący do rąk",
     "category": "krem do rąk",
     "ingredients": [
+      "2% olej abisyński",
       "ekstrakt z gardenii",
       "kompleks odmładzający",
       "olej abisyński 2%"
@@ -159925,6 +160188,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-03-04",
         "timestamp": "06:04"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Globalnie odmładzający i regenerujący skórę dłoni, dobra technologia i składniki.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "01:47"
       }
     ],
     "verdict": "polecany",
@@ -160598,13 +160870,15 @@
     "name": "Peonia Krem przeciwzmarszczkowy i rozjaśniający do rąk",
     "category": "krem do rąk",
     "ingredients": [
+      "2% kwas glikolowy",
       "ekstrakt z peonii",
       "kwas glikolowy 2%"
     ],
     "for": [
       "martwy naskórek",
       "przebarwienia na dłoniach",
-      "starzejąca się skóra dłoni"
+      "starzejąca się skóra dłoni",
+      "zmarszczki na dłoniach"
     ],
     "mentions": [
       {
@@ -160615,6 +160889,41 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-03-04",
         "timestamp": "04:57"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Krem złuszczający do rąk o świetnym składzie, do stosowania jako peeling nocny, stymulujący produkcję kolagenu.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "01:34"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "uzdrovisco peonia maska przeciwzmarszczkowa i wygadzajaca",
+    "brand": "Uzdrovisco",
+    "name": "Peonia Maska przeciwzmarszczkowa i wygładzająca",
+    "category": "maska",
+    "ingredients": [
+      "ekstrakt z peonii",
+      "retinal"
+    ],
+    "for": [
+      "osoby początkujące z retinoidami"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetna maska z retinalem w bio-nośnikach, idealna na początek wprowadzania retinoidów do pielęgnacji.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "06:43"
       }
     ],
     "verdict": "polecany",
@@ -161433,6 +161742,7 @@
     "name": "Tuberoza Krem wygładzający i nawilżający do rąk",
     "category": "krem do rąk",
     "ingredients": [
+      "2% betaina",
       "betaina 2%",
       "ekstrakt z tuberozy",
       "kompleks nawadniający"
@@ -161451,6 +161761,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-03-04",
         "timestamp": "07:28"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Specjalistyczny, zaawansowany technologicznie krem do rąk na co dzień.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "01:52"
       }
     ],
     "verdict": "polecany",
@@ -161468,6 +161787,7 @@
       "humektant",
       "lecytyna",
       "masło shea",
+      "neuro-peptyd BTX",
       "neuropeptydy BTX",
       "nici napinające",
       "olej ze słodkich migdałów",
@@ -161476,6 +161796,8 @@
       "trójglicerydy"
     ],
     "for": [
+      "cera dojrzała",
+      "cera wrażliwa",
       "każdy typ skóry",
       "skóra dojrzała",
       "skóra problematyczna",
@@ -161492,6 +161814,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-09-04",
         "timestamp": "00:48"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Działa jak lifting w kremie, stymuluje produkcję kolagenu, elastyny i fibroblastów, silnie regeneruje w doskonałej cenie.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "06:55"
       }
     ],
     "verdict": "polecany",
@@ -167558,6 +167889,48 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-25",
         "timestamp": "02:16"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "yope zimowa magia seria pojedynczych produktow",
+    "brand": "Yope",
+    "name": "Zimowa magia seria pojedynczych produktów",
+    "category": "zestaw kosmetyków",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Możliwość zakupu każdego produktu osobno (mgiełka do wnętrz, mydło/żel, krem do rąk o świetnym składzie, masełko do ciała).",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "08:05"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "yope zimowa magia zestaw swiateczny",
+    "brand": "Yope",
+    "name": "Zimowa magia Zestaw świąteczny",
+    "category": "zestaw kosmetyków",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Atrakcyjny zestaw o przyjemnym waniliowo-kwiatowym zapachu, zawiera produkty do ciała i mgiełkę.",
+        "video_id": "Nx7_UGPmfWU",
+        "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-05",
+        "timestamp": "07:41"
       }
     ],
     "verdict": "polecany",
