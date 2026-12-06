@@ -14800,6 +14800,38 @@
       "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-05"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Peptydy (Coda Lab Eye Lifting Capsule Serum)",
+        "Witamina C (formy inne niż tetraizopalmitynian askorbylu)"
+      ],
+      "rule": "Nie należy łączyć tego produktu z żadną formą witaminy C poza tetraizopalmitynianem askorbylu (tetra).",
+      "why": "Produkt jest mocno nasycony peptydami, które mogą wchodzić w niepożądane interakcje z większością form witaminy C.",
+      "timestamp": "07:16",
+      "video_id": "kTEAgNG5YqE",
+      "video_title": "ROSSMANN❗️- MAX WRINKLE EFFECT❗️- THE RESULTS WILL SURPRISE YOU!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-06"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "Peptydy (Coda Lab Eye Lifting Capsule Serum)",
+        "Tetraizopalmitynian askorbylu (witamina C w formie tetra)",
+        "Peptydy miedziowe",
+        "Ceramidy",
+        "Retinoidy",
+        "Kwasy"
+      ],
+      "rule": "Serum można bezpiecznie łączyć z witaminą C w formie tetra, peptydami miedziowymi, ceramidami oraz w kuracjach z kwasami czy retinoidami.",
+      "why": "Składniki te współgrają ze sobą i potęgują regenerację oraz odbudowę bariery hydrolipidowej.",
+      "timestamp": "07:26",
+      "video_id": "kTEAgNG5YqE",
+      "video_title": "ROSSMANN❗️- MAX WRINKLE EFFECT❗️- THE RESULTS WILL SURPRISE YOU!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-06"
     }
   ],
   "routines": [
@@ -24799,6 +24831,20 @@
       "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-05"
+    },
+    {
+      "problem": "zmarszczki mimiczne, utrata jędrności, cienie i zmarszczki wokół oczu",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "Aplikacja serum Coda Lab Eye Lifting Capsule Serum",
+        "Aplikacja serum Kacper Skin V-Lifting Procedure (z wolufiliną)"
+      ],
+      "notes": "Połączenie to daje efekt 'Photoshopa' – maksymalne wygładzenie, nawilżenie, rozświetlenie i poprawę gęstości skóry, zwłaszcza w okolicy oczu.",
+      "timestamp": "08:44",
+      "video_id": "kTEAgNG5YqE",
+      "video_title": "ROSSMANN❗️- MAX WRINKLE EFFECT❗️- THE RESULTS WILL SURPRISE YOU!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-06"
     }
   ],
   "tips": [
@@ -41163,6 +41209,24 @@
       "video_title": "ROSSMANN❗️- WHAT TO BUY AND WHAT TO AVOID?!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-05"
+    },
+    {
+      "topic": "zastosowanie serum pod oczy na całą twarz",
+      "tip": "Mimo że produkt dedykowany jest pod oczy, ze względu na dużą pojemność (20 ml) i krótki termin PAO (6 miesięcy) warto aplikować go na całą twarz, szyję i dekolt, aby zdążyć go zużyć.",
+      "timestamp": "01:02",
+      "video_id": "kTEAgNG5YqE",
+      "video_title": "ROSSMANN❗️- MAX WRINKLE EFFECT❗️- THE RESULTS WILL SURPRISE YOU!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-06"
+    },
+    {
+      "topic": "lepkie wykończenie kosmetyku",
+      "tip": "Lekko kleiste i lepkie wykończenie wynikające z dużej zawartości kwasu hialuronowego szybko znika po zaaplikowaniu kolejnego produktu pielęgnacyjnego.",
+      "timestamp": "08:04",
+      "video_id": "kTEAgNG5YqE",
+      "video_title": "ROSSMANN❗️- MAX WRINKLE EFFECT❗️- THE RESULTS WILL SURPRISE YOU!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-06"
     }
   ]
 }

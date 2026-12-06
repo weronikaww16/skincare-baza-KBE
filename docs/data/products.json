@@ -48193,6 +48193,46 @@
     "conflict": false
   },
   {
+    "key": "coda lab eye lifting capsule serum",
+    "brand": "Coda Lab",
+    "name": "Eye Lifting Capsule Serum",
+    "category": "serum",
+    "ingredients": [
+      "Acetyl Tetrapeptide-5",
+      "Argireline (Acetyl Hexapeptide-8)",
+      "Centella Asiatica Ferment Filtrate",
+      "Egzosomy (Lactobacillus extracellular vesicles)",
+      "Kofeina",
+      "Kompleks EGF",
+      "Kwas hialuronowy (w trzech formach)",
+      "Oligopeptide-1",
+      "Pantenol",
+      "SNAP-8 (Acetyl Octapeptide-3)",
+      "Superoxide Dismutase"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "kobiety w ciąży i karmiące piersią",
+      "oznaki zmęczenia",
+      "skóra odwodniona",
+      "utrwalone zmarszczki",
+      "zmarszczki mimiczne"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Czysty, zaawansowany skład bogaty w peptydy, egzosomy i antyoksydanty; świetna wydajna konsystencja. W cenie promocyjnej (ok. 50 zł) jest bardzo opłacalny, szczególnie w połączeniu z wolufiliną.",
+        "video_id": "kTEAgNG5YqE",
+        "video_title": "ROSSMANN❗️- MAX WRINKLE EFFECT❗️- THE RESULTS WILL SURPRISE YOU!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-06",
+        "timestamp": "02:35"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "codage kosmetyki",
     "brand": "Codage",
     "name": "Kosmetyki",
@@ -87648,6 +87688,33 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-25",
         "timestamp": "03:47"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "kacper skin v lifting procedure serum z kompleksem volufiline 5",
+    "brand": "Kacper Skin",
+    "name": "V-Lifting Procedure (Serum z kompleksem Volufiline 5%)",
+    "category": "serum",
+    "ingredients": [
+      "Volufiline 5%"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "utrata jędrności i elastyczności",
+      "zmarszczki mimiczne"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Genialnie uzupełnia działanie serum peptydowego z Coda Lab, dając maksymalny efekt wypełnienia, wygładzenia zmarszczek mimicznych i ujędrnienia skóry.",
+        "video_id": "kTEAgNG5YqE",
+        "video_title": "ROSSMANN❗️- MAX WRINKLE EFFECT❗️- THE RESULTS WILL SURPRISE YOU!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-06",
+        "timestamp": "08:38"
       }
     ],
     "verdict": "polecany",
