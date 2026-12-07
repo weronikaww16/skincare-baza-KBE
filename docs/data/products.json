@@ -20217,6 +20217,30 @@
     "conflict": false
   },
   {
+    "key": "bell glow era volume mascara",
+    "brand": "Bell",
+    "name": "Glow Era Volume Mascara",
+    "category": "mascara",
+    "ingredients": [
+      "PVP",
+      "VP/Hexadecene Copolymer"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Szlag autora jasny trafi, bo chociaż produkt ma fajny tusz do rzęs, to ze względu na obecność PVP i VP/Hexadecene Copolymer autor go nie poleca, ponieważ nie interesuje go wygląd na rzęsach, lecz to, co produkt robi z rzęsami i mieszkami włosowymi, a on dba o swoje mieszki włosowe.",
+        "video_id": "X4ZWAZJ2ON8",
+        "video_title": "DID THEY RELEASE A NEW MASCARA AT BIEDRONKA?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-07",
+        "timestamp": "02:16"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "bell hold me lip scrub",
     "brand": "Bell",
     "name": "Hold Me Lip Scrub",
@@ -52045,6 +52069,53 @@
     "conflict": false
   },
   {
+    "key": "dr ceuracle vegan kombucha tea essence in gel mask",
+    "brand": "Dr. Ceuracle",
+    "name": "Vegan Kombucha Tea Essence in Gel Mask",
+    "category": "maska",
+    "ingredients": [
+      "adenozyna",
+      "allantoina",
+      "ceramid NP",
+      "ekstrakt z gardenii",
+      "ekstrakt z kakao",
+      "ekstrakt z kombuchy",
+      "ekstrakt z kurkumy",
+      "ekstrakt z zielonej herbaty",
+      "gliceryna",
+      "glikol",
+      "glutation",
+      "heksanodiol",
+      "metylopropanodiol",
+      "niacynamid",
+      "olej kokosowy",
+      "olej ryżowy",
+      "pantenol",
+      "saccharomyces/ferment filtrate",
+      "trehaloza",
+      "uwodorniona lecytyna"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "odwodniona skóra",
+      "skóra z przebarwieniami",
+      "starzejąca się skóra"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Intensywny booster nawilżający i odżywczy o rewelacyjnym składzie i świetnych długofalowych efektach w cenie ok. 15 zł.",
+        "video_id": "DB-TQbkyNgA",
+        "video_title": "BIEDRONKA - RUN FOR THIS TREASURE❗️- WHILE IT'S STILL AVAILABLE.",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-07",
+        "timestamp": "01:17"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "dr hauschka kredka do brwi brown 02",
     "brand": "Dr. Hauschka",
     "name": "Kredka do brwi Brown 02",
@@ -59530,6 +59601,41 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-16",
         "timestamp": "06:31"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "farmapol cremobaza 45 wcierka keratolityczna do skory gowy z pochodna mocznika",
+    "brand": "Farmapol",
+    "name": "Cremobaza 45% Wcierka keratolityczna do skóry głowy z pochodną mocznika",
+    "category": "wcierka",
+    "ingredients": [
+      "amonium laktaty",
+      "arginina",
+      "glikol propylenowy",
+      "hydroksyetylomocznik",
+      "karbomer",
+      "pirokton olaminy",
+      "pochodna mocznika"
+    ],
+    "for": [
+      "przetłuszczające się włosy",
+      "sucha skóra głowy",
+      "wzrost nowych włosów",
+      "łupież",
+      "łuszczenie"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Ma świetny skład, niską cenę, jest hitem, działa złuszczająco, nawilżająco i przeciwbakteryjnie.",
+        "video_id": "_icVF_zrSok",
+        "video_title": "THE FIRST PHARMACY COSMETIC THAT I CAN RECOMMEND!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-07",
+        "timestamp": "03:19"
       }
     ],
     "verdict": "polecany",

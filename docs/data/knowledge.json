@@ -14832,6 +14832,48 @@
       "video_title": "ROSSMANN❗️- MAX WRINKLE EFFECT❗️- THE RESULTS WILL SURPRISE YOU!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-06"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "produkt Dr. Ceuracle",
+        "wszystko"
+      ],
+      "rule": "Produkt nie ma fenoksyetanolu, może być używany w ciąży i łączyć się ze wszystkim.",
+      "why": "Nie zawiera składników konfliktowych.",
+      "timestamp": "08:38",
+      "video_id": "DB-TQbkyNgA",
+      "video_title": "BIEDRONKA - RUN FOR THIS TREASURE❗️- WHILE IT'S STILL AVAILABLE.",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-07"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "ceramidy",
+        "maska"
+      ],
+      "rule": "Pięknie się łączy z ceramidami.",
+      "why": "Daje genialną pielęgnację i odżywienie.",
+      "timestamp": "08:50",
+      "video_id": "DB-TQbkyNgA",
+      "video_title": "BIEDRONKA - RUN FOR THIS TREASURE❗️- WHILE IT'S STILL AVAILABLE.",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-07"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "preparaty keratolityczne",
+        "preparaty keratolityczne"
+      ],
+      "rule": "Nie można łączyć preparatów keratolitycznych.",
+      "why": "Doprowadzi to do zniszczenia bariery hydrolipidowej. Kupujecie jeden produkt keratolityczny, zużywacie go i przechodzicie na następny.",
+      "timestamp": "01:27",
+      "video_id": "_icVF_zrSok",
+      "video_title": "THE FIRST PHARMACY COSMETIC THAT I CAN RECOMMEND!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-07"
     }
   ],
   "routines": [
@@ -24845,6 +24887,42 @@
       "video_title": "ROSSMANN❗️- MAX WRINKLE EFFECT❗️- THE RESULTS WILL SURPRISE YOU!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-06"
+    },
+    {
+      "problem": "odwodnienie, starzenie, poszarzała skóra",
+      "time_of_day": "wieczór",
+      "steps": [
+        "mycie twarzy",
+        "tonik nawilżający",
+        "maska na 8 minut",
+        "wklepanie esencji",
+        "serum",
+        "krem"
+      ],
+      "notes": "Maska daje efekt totalnego nawilżenia i rozjaśnienia; można stosować raz w tygodniu jako intensywny rytuał.",
+      "timestamp": "10:42",
+      "video_id": "DB-TQbkyNgA",
+      "video_title": "BIEDRONKA - RUN FOR THIS TREASURE❗️- WHILE IT'S STILL AVAILABLE.",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-07"
+    },
+    {
+      "problem": "sucha skóra głowy, łupież, łuszczenie",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "umyć skórę głowy szamponem",
+        "wytrzeć skórę głowy ręcznikiem",
+        "nałożyć żelową formulację wcierki",
+        "zostawić na 30 minut",
+        "spłukać wodą",
+        "umyć skórę głowy jeszcze raz szamponem"
+      ],
+      "notes": "Przy pierwszym użyciu zaleca się zrobić próbę na 5 minut, aby zaobserwować reakcję skóry. Stosować raz w tygodniu.",
+      "timestamp": "12:15",
+      "video_id": "_icVF_zrSok",
+      "video_title": "THE FIRST PHARMACY COSMETIC THAT I CAN RECOMMEND!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-07"
     }
   ],
   "tips": [
@@ -41227,6 +41305,33 @@
       "video_title": "ROSSMANN❗️- MAX WRINKLE EFFECT❗️- THE RESULTS WILL SURPRISE YOU!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-06"
+    },
+    {
+      "topic": "częstotliwość stosowania",
+      "tip": "Maska jest na tyle intensywna, że nie trzeba stosować jej codziennie; wystarczy raz w tygodniu lub 2 razy w miesiącu.",
+      "timestamp": "01:53",
+      "video_id": "DB-TQbkyNgA",
+      "video_title": "BIEDRONKA - RUN FOR THIS TREASURE❗️- WHILE IT'S STILL AVAILABLE.",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-07"
+    },
+    {
+      "topic": "kolejność nakładania",
+      "tip": "Po zdjęciu maski wklepujesz esencję, a następnie możesz nałożyć serum i krem.",
+      "timestamp": "03:44",
+      "video_id": "DB-TQbkyNgA",
+      "video_title": "BIEDRONKA - RUN FOR THIS TREASURE❗️- WHILE IT'S STILL AVAILABLE.",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-07"
+    },
+    {
+      "topic": "Czas pierwszego zastosowania wcierki",
+      "tip": "Przy pierwszym użyciu rekomenduje się zrobić próbę na 5 minut, ponieważ produkt ma wysokie stężenie pochodnej mocznika.",
+      "timestamp": "02:02",
+      "video_id": "_icVF_zrSok",
+      "video_title": "THE FIRST PHARMACY COSMETIC THAT I CAN RECOMMEND!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-07"
     }
   ]
 }
