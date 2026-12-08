@@ -14874,6 +14874,34 @@
       "video_title": "THE FIRST PHARMACY COSMETIC THAT I CAN RECOMMEND!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-07"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "witamina C w formie SAP",
+        "peptydy"
+      ],
+      "rule": "Nie należy łączyć witaminy C w formie SAP z peptydami w jednej rutynie pielęgnacyjnej.",
+      "why": "Formy SAP witaminy C nie łączy się z peptydami; można ją natomiast zestawiać z ceramidami lub inną formą witaminy C.",
+      "timestamp": "03:26",
+      "video_id": "rMpxs6gbNdI",
+      "video_title": "I CAN'T BELIEVE WHAT JUST HAPPENED",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-08"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "retinol",
+        "kwasy złuszczające i peelingi"
+      ],
+      "rule": "Przy kuracji retinolem nie należy stosować kwasów ani peelingów.",
+      "why": "Retinoidy same w sobie złuszczają naskórek, więc dodatkowe peelingi lub kwasy są niewskazane.",
+      "timestamp": "05:05",
+      "video_id": "rMpxs6gbNdI",
+      "video_title": "I CAN'T BELIEVE WHAT JUST HAPPENED",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-08"
     }
   ],
   "routines": [
@@ -24923,6 +24951,20 @@
       "video_title": "THE FIRST PHARMACY COSMETIC THAT I CAN RECOMMEND!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-07"
+    },
+    {
+      "problem": "sucha skóra, trądzik",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "nałożenie toniku Some By Mi Beta Panthenol Repair Toner",
+        "połączenie z serami aktywnymi, np. z mleking, mleky way lub serum coda"
+      ],
+      "notes": "Tonik świetnie nawilża i nie wymaga natychmiastowego nakładania kolejnych porcji esencji czy gęstych produktów.",
+      "timestamp": "06:40",
+      "video_id": "CZdHhHsFSGk",
+      "video_title": "BIEDRONKA - THIS IS SUCH A HIT IN THIS STORE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-08"
     }
   ],
   "tips": [
@@ -41332,6 +41374,51 @@
       "video_title": "THE FIRST PHARMACY COSMETIC THAT I CAN RECOMMEND!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-07"
+    },
+    {
+      "topic": "Weryfikacja składu serum Bioliq w sklepie",
+      "tip": "Przed zakupem należy sprawdzić skład (INCI) na kartoniku: jeśli widnieje tam składnik BHT, jest to stara formuła, której nie należy kupować. Wersja bez BHT to nowa, ulepszona formuła.",
+      "timestamp": "02:55",
+      "video_id": "rMpxs6gbNdI",
+      "video_title": "I CAN'T BELIEVE WHAT JUST HAPPENED",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-08"
+    },
+    {
+      "topic": "Fotoprotekcja przy retinoidach",
+      "tip": "Podczas kuracji retinoidami obowiązkowe jest codzienne stosowanie kremu z filtrem SPF 50.",
+      "timestamp": "05:10",
+      "video_id": "rMpxs6gbNdI",
+      "video_title": "I CAN'T BELIEVE WHAT JUST HAPPENED",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-08"
+    },
+    {
+      "topic": "Przeciwwskazania do retinoidów",
+      "tip": "Retinoidy są przeciwwskazane u kobiet w ciąży oraz matek karmiących piersią.",
+      "timestamp": "05:12",
+      "video_id": "rMpxs6gbNdI",
+      "video_title": "I CAN'T BELIEVE WHAT JUST HAPPENED",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-08"
+    },
+    {
+      "topic": "Sposób aplikacji toniku",
+      "tip": "Nalewać tonik na dłoń i wklepującymi ruchami nakładać na twarz, zamiast używać wacików.",
+      "timestamp": "02:39",
+      "video_id": "CZdHhHsFSGk",
+      "video_title": "BIEDRONKA - THIS IS SUCH A HIT IN THIS STORE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-08"
+    },
+    {
+      "topic": "Ilość produktu",
+      "tip": "Wydobywać odpowiednią, niewielką ilość produktu do pokrycia twarzy, nie ma sensu nakładać go w dużych ilościach.",
+      "timestamp": "08:46",
+      "video_id": "CZdHhHsFSGk",
+      "video_title": "BIEDRONKA - THIS IS SUCH A HIT IN THIS STORE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-08"
     }
   ]
 }

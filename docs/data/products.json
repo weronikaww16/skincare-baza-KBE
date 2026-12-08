@@ -37881,6 +37881,69 @@
     "conflict": false
   },
   {
+    "key": "bioliq odmadzajace serum z retinolem nowa wersja",
+    "brand": "Bioliq",
+    "name": "Odmładzające serum z retinolem (nowa wersja)",
+    "category": "serum",
+    "ingredients": [
+      "glikol kaprylowy",
+      "olej canola",
+      "olej z pestek malin",
+      "olej z pestek winogron",
+      "retinoid HPR (Hydroxypinacolone Retinoate)",
+      "retinol (0,3%)",
+      "skwalan",
+      "witamina E (Tocopheryl Acetate, Tocopherol)"
+    ],
+    "for": [
+      "działanie przeciwstarzeniowe",
+      "każdy typ skóry",
+      "osoby po stężeniach 0,1% i 0,25% retinolu",
+      "regulacja wydzielania sebum",
+      "rozszerzone pory",
+      "trądzik",
+      "utrata jędrności i elastyczności",
+      "zmarszczki"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Usunięcie BHT, wzorowy skład, lekka formuła suchego olejku z transporterami przenikania, świetna baza lipidowa oraz połączenie czystego retinolu 0,3% z HPR i antyoksydantami.",
+        "video_id": "rMpxs6gbNdI",
+        "video_title": "I CAN'T BELIEVE WHAT JUST HAPPENED",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-08",
+        "timestamp": "02:01"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "bioliq odmadzajace serum z retinolem stara wersja z bht",
+    "brand": "Bioliq",
+    "name": "Odmładzające serum z retinolem (stara wersja z BHT)",
+    "category": "serum",
+    "ingredients": [
+      "BHT",
+      "retinol"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Stara wersja formuły zawierająca niepożądany składnik BHT.",
+        "video_id": "rMpxs6gbNdI",
+        "video_title": "I CAN'T BELIEVE WHAT JUST HAPPENED",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-08",
+        "timestamp": "02:53"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "bioliq polipeptydowe serum do twarzy",
     "brand": "Bioliq",
     "name": "Polipeptydowe serum do twarzy",
@@ -37975,6 +38038,29 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-01-07",
         "timestamp": "00:46"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "bioliq serum z witamina c sap",
+    "brand": "Bioliq",
+    "name": "Serum z witaminą C SAP",
+    "category": "serum",
+    "ingredients": [
+      "witamina C (forma SAP)"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Dobre serum dostępne m.in. w korzystnym cenowo zestawie z serum z retinolem.",
+        "video_id": "rMpxs6gbNdI",
+        "video_title": "I CAN'T BELIEVE WHAT JUST HAPPENED",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-08",
+        "timestamp": "03:25"
       }
     ],
     "verdict": "polecany",
@@ -87426,6 +87512,33 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-30",
         "timestamp": "07:11"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "kacper skin retinoid protocol",
+    "brand": "Kacper Skin",
+    "name": "Retinoid Protocol",
+    "category": "serum",
+    "ingredients": [
+      "retinal lipokapsułkowany",
+      "retinoid HPR"
+    ],
+    "for": [
+      "początkujący (wersja nr 1)",
+      "zaawansowani (wersja nr 2)"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Autorski produkt oparty na połączeniu retinalu lipokapsułkowanego i HPR jako alternatywa dla czystego retinolu.",
+        "video_id": "rMpxs6gbNdI",
+        "video_title": "I CAN'T BELIEVE WHAT JUST HAPPENED",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-08",
+        "timestamp": "01:34"
       }
     ],
     "verdict": "polecany",
@@ -145970,6 +146083,55 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-28",
         "timestamp": "01:52"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "some by mi beta panthenol repair toner",
+    "brand": "Some By Mi",
+    "name": "Beta Panthenol Repair Toner",
+    "category": "tonik",
+    "ingredients": [
+      "1,2-heksanediol",
+      "alantoina",
+      "beta-sitosterol",
+      "bifida ferment lysate",
+      "dipropylenenoglikol",
+      "ekstrakt z melona",
+      "ekstrakt z wąkroty azjatyckiej",
+      "fitosterol",
+      "gliceryna",
+      "glukoza",
+      "ksylitol",
+      "kwasy hialuronowe",
+      "lactobacillus ferment lysate",
+      "metylopropanediol",
+      "niacynamid",
+      "olejek makadamia",
+      "pantenol",
+      "pochodna lecytyny",
+      "propanediol",
+      "woda",
+      "zagęstnik"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "skóra mieszana",
+      "skóra sucha",
+      "skóra trądzikowa",
+      "skóra tłuszczowa"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny skład z kwasem hialuronowym, pantenolem, fitosterolami i kwasem cytrynowym; bardzo dobrze nawilża, nawadnia i odświeża skórę twarzy.",
+        "video_id": "CZdHhHsFSGk",
+        "video_title": "BIEDRONKA - THIS IS SUCH A HIT IN THIS STORE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-08",
+        "timestamp": "01:46"
       }
     ],
     "verdict": "polecany",
