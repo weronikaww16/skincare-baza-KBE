@@ -83266,6 +83266,50 @@
     "conflict": false
   },
   {
+    "key": "iunik beta glucan power moisture serum",
+    "brand": "iUNIK",
+    "name": "Beta-Glucan Power Moisture Serum",
+    "category": "serum",
+    "ingredients": [
+      "trometamina"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Formuła została zmieniona na gorszą – obecnie zawiera w składzie trometaminę.",
+        "video_id": "av2u0kadLhw",
+        "video_title": "BIEDRONKA - SUCH A TREASURE IN THIS STORE, IT'S SHOCKING!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-09",
+        "timestamp": "08:55"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "iunik kremy do twarzy z serii iunik",
+    "brand": "iUNIK",
+    "name": "Kremy do twarzy z serii iUNIK",
+    "category": "krem",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Okropny skład, produkty niewarte zakupu.",
+        "video_id": "av2u0kadLhw",
+        "video_title": "BIEDRONKA - SUCH A TREASURE IN THIS STORE, IT'S SHOCKING!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-09",
+        "timestamp": "08:50"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "iunik propolis vitamin synergy serum",
     "brand": "iUNIK",
     "name": "Propolis Vitamin Synergy Serum",
@@ -83299,6 +83343,50 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-07-27",
         "timestamp": "00:18"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "iunik tea tree relief serum",
+    "brand": "iUNIK",
+    "name": "Tea Tree Relief Serum",
+    "category": "serum",
+    "ingredients": [
+      "adenozyna",
+      "alantoina",
+      "betaina",
+      "dipotassium glycyrrhizinate (lukrecja)",
+      "ekstrakt z brokuła",
+      "ekstrakt z wąkrotki azjatyckiej",
+      "etyloheksylogliceryna",
+      "gliceryna",
+      "glikol butylenowy",
+      "guma ksantanowa",
+      "heksanediol",
+      "hialuronian sodu",
+      "niacynamid",
+      "sok z wąkrotki azjatyckiej",
+      "woda z liści drzewa herbacianego"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "skóra odwodniona",
+      "skóra podrażniona i naczynkowa",
+      "skóra problematyczna",
+      "skóra trądzikowa",
+      "skóra tłusta"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Znakomity i bezpieczny skład bez akrylanów i disodium EDTA; zawiera bogactwo substancji łagodzących, nawadniających, seboregulujących i stymulujących produkcję kolagenu.",
+        "video_id": "av2u0kadLhw",
+        "video_title": "BIEDRONKA - SUCH A TREASURE IN THIS STORE, IT'S SHOCKING!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-09",
+        "timestamp": "01:40"
       }
     ],
     "verdict": "polecany",

@@ -14902,6 +14902,37 @@
       "video_title": "I CAN'T BELIEVE WHAT JUST HAPPENED",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-08"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "iUNIK Tea Tree Relief Serum",
+        "peptydy",
+        "ceramidy",
+        "lipidy",
+        "witamina C Tetra"
+      ],
+      "rule": "Serum z drzewem herbacianym można łączyć z peptydami (w tym miedziowymi i sygnałowymi), ceramidami, lipidami oraz pochodną witaminy C w formie Tetra.",
+      "why": "Składniki te harmonijnie współpracują, wzmacniają barierę naskórkową i nie wywołują podrażnień.",
+      "timestamp": "06:28",
+      "video_id": "av2u0kadLhw",
+      "video_title": "BIEDRONKA - SUCH A TREASURE IN THIS STORE, IT'S SHOCKING!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-09"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "ekstrakt z drzewa herbacianego",
+        "kwas askorbinowy / etylowany kwas askorbinowy"
+      ],
+      "rule": "Nie należy łączyć serum z drzewem herbacianym z czystym kwasem askorbinowym ani etylowanym kwasem askorbinowym.",
+      "why": "Takie połączenie może mieć potencjalnie silne działanie drażniące dla skóry.",
+      "timestamp": "06:36",
+      "video_id": "av2u0kadLhw",
+      "video_title": "BIEDRONKA - SUCH A TREASURE IN THIS STORE, IT'S SHOCKING!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-09"
     }
   ],
   "routines": [
@@ -41419,6 +41450,33 @@
       "video_title": "BIEDRONKA - THIS IS SUCH A HIT IN THIS STORE!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-08"
+    },
+    {
+      "topic": "Termin ważności po otwarciu (PAO)",
+      "tip": "Serum iUNIK Tea Tree Relief po otwarciu należy zużyć w ciągu 12 miesięcy.",
+      "timestamp": "08:11",
+      "video_id": "av2u0kadLhw",
+      "video_title": "BIEDRONKA - SUCH A TREASURE IN THIS STORE, IT'S SHOCKING!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-09"
+    },
+    {
+      "topic": "Dostępność w sklepie",
+      "tip": "Dostępność kosmetyków w Biedronce można sprawdzić w aplikacji mobilnej sklepu lub szukać na specjalnym standzie z produktami K-Beauty.",
+      "timestamp": "08:37",
+      "video_id": "av2u0kadLhw",
+      "video_title": "BIEDRONKA - SUCH A TREASURE IN THIS STORE, IT'S SHOCKING!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-09"
+    },
+    {
+      "topic": "Stosowanie serum pod makijaż",
+      "tip": "Serum nadaje się zarówno do pielęgnacji porannej (świetnie sprawdza się pod makijaż), jak i wieczornej.",
+      "timestamp": "07:05",
+      "video_id": "av2u0kadLhw",
+      "video_title": "BIEDRONKA - SUCH A TREASURE IN THIS STORE, IT'S SHOCKING!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-09"
     }
   ]
 }
