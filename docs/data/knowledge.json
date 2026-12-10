@@ -14933,6 +14933,47 @@
       "video_title": "BIEDRONKA - SUCH A TREASURE IN THIS STORE, IT'S SHOCKING!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-09"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Esencja tonizująca Eveline",
+        "tripeptyd miedziowy"
+      ],
+      "rule": "Nie łączyć esencji z peptydami miedziowymi w jednej rutynie pielęgnacyjnej.",
+      "why": "Produkt zawiera chelator (Disodium EDTA), który wchodzi w niekorzystną interakcję z tripeptydem miedziowym.",
+      "timestamp": "03:09",
+      "video_id": "1tb3LKFc9g4",
+      "video_title": "BIEDRONKA - ANOTHER HIDDEN GEM AT THIS STORE! 😍",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-10"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Esencja tonizująca Eveline",
+        "kwas askorbinowy / inne formy witaminy C (poza tetraizopalmitynianem askorbylu)"
+      ],
+      "rule": "Nie łączyć esencji w jednej rutynie z formami witaminy C innymi niż tetraizopalmitynian askorbylu.",
+      "why": "Esencja zawiera peptydy, których nie powinno się łączyć z niektórymi formami witaminy C.",
+      "timestamp": "03:22",
+      "video_id": "1tb3LKFc9g4",
+      "video_title": "BIEDRONKA - ANOTHER HIDDEN GEM AT THIS STORE! 😍",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-10"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "fenoksyetanol"
+      ],
+      "rule": "Produkt nie jest zalecany dla kobiet w ciąży oraz matek karmiących piersią.",
+      "why": "W składzie kosmetyku znajduje się fenoksyetanol (Phenoxyethanol).",
+      "timestamp": "06:26",
+      "video_id": "1tb3LKFc9g4",
+      "video_title": "BIEDRONKA - ANOTHER HIDDEN GEM AT THIS STORE! 😍",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-10"
     }
   ],
   "routines": [
@@ -41477,6 +41518,33 @@
       "video_title": "BIEDRONKA - SUCH A TREASURE IN THIS STORE, IT'S SHOCKING!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-09"
+    },
+    {
+      "topic": "Odświeżenie i zmiękczenie makijażu",
+      "tip": "Mgiełkę można zaaplikować z większej odległości na gotowy, przypudrowany makijaż, aby zdjąć nadmierną suchość, zmiękczyć warstwę pudru i nadać cerze naturalny, promienny efekt 'glass skin'.",
+      "timestamp": "09:32",
+      "video_id": "1tb3LKFc9g4",
+      "video_title": "BIEDRONKA - ANOTHER HIDDEN GEM AT THIS STORE! 😍",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-10"
+    },
+    {
+      "topic": "Nawilżenie skóry ciała przy kuracji retinoidami",
+      "tip": "Esencja świetnie sprawdza się do spryskania ciała przed nałożeniem balsamu, co ułatwia nawodnienie wymagającej skóry bez konieczności mozolnego wsmarowywania tradycyjnych serów.",
+      "timestamp": "08:35",
+      "video_id": "1tb3LKFc9g4",
+      "video_title": "BIEDRONKA - ANOTHER HIDDEN GEM AT THIS STORE! 😍",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-10"
+    },
+    {
+      "topic": "Aplikacja mgiełki a przeznaskórkowa utrata wody (TEWL)",
+      "tip": "Spryskanie twarzy mgiełką na wcześniej nałożoną pielęgnację i krem z filtrem nie wywołuje utraty wody z naskórka, ponieważ skóra jest już zabezpieczona warstwą emolientową.",
+      "timestamp": "07:43",
+      "video_id": "1tb3LKFc9g4",
+      "video_title": "BIEDRONKA - ANOTHER HIDDEN GEM AT THIS STORE! 😍",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-10"
     }
   ]
 }
