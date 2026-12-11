@@ -118968,6 +118968,40 @@
     "conflict": false
   },
   {
+    "key": "nam baked bronzer",
+    "brand": "NAM",
+    "name": "Baked Bronzer",
+    "category": "bronzer",
+    "ingredients": [
+      "barwnik",
+      "dimethicone",
+      "ethylhexylglycerin",
+      "krzemian",
+      "krzemionka",
+      "magnesium aluminum silicate",
+      "magnesium myristate",
+      "mika",
+      "phenoxyethanol",
+      "woda"
+    ],
+    "for": [
+      "nieodpowiedni dla kobiet w ciąży i matek karmiących piersią"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Produkt ma bardzo dobry i czysty skład bez talku, plastików i winyli, jednak ze względu na obecność fenoksyetanolu nie jest odpowiedni dla kobiet w ciąży i karmiących piersią",
+        "video_id": "DsR-mDH6ThE",
+        "video_title": "FINALLY, A GEM AT ROSSMANN?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-11",
+        "timestamp": "02:09"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "nam bronzery w sztyfcie",
     "brand": "Nam",
     "name": "bronzery w sztyfcie",
@@ -124512,6 +124546,152 @@
         "channel": "Kacper Beauty Make-Up",
         "date": "2025-10-14",
         "timestamp": "01:39"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "niuqi best wishes collection baza redukujaca zaczerwienienia",
+    "brand": "NIUQI",
+    "name": "Best Wishes Collection Baza redukująca zaczerwienienia",
+    "category": "baza pod makijaż",
+    "ingredients": [
+      "akrylany"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Zły skład zawierający akrylany.",
+        "video_id": "SoQInOA5fhE",
+        "video_title": "NEW AT BIEDRONKA❗️- RUN AND GET IT IF YOU LOVE THIS LOOK!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-11",
+        "timestamp": "01:36"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "niuqi best wishes collection brazer",
+    "brand": "NIUQI",
+    "name": "Best Wishes Collection Brązer",
+    "category": "brązer",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Produkt o dobrym składzie.",
+        "video_id": "SoQInOA5fhE",
+        "video_title": "NEW AT BIEDRONKA❗️- RUN AND GET IT IF YOU LOVE THIS LOOK!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-11",
+        "timestamp": "02:10"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "niuqi best wishes collection korektor",
+    "brand": "NIUQI",
+    "name": "Best Wishes Collection Korektor",
+    "category": "korektor",
+    "ingredients": [
+      "akrylany"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Niekorzystny skład zawierający akrylany.",
+        "video_id": "SoQInOA5fhE",
+        "video_title": "NEW AT BIEDRONKA❗️- RUN AND GET IT IF YOU LOVE THIS LOOK!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-11",
+        "timestamp": "01:45"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "niuqi best wishes collection matujacy puder sypki do twarzy",
+    "brand": "NIUQI",
+    "name": "Best Wishes Collection Matujący puder sypki do twarzy",
+    "category": "puder",
+    "ingredients": [
+      "etyloheksylogliceryna",
+      "fenoksyetanol",
+      "krzemionka (Silica)",
+      "krzemionka sferyczna",
+      "octan tokoferylu (witamina E)",
+      "olej słonecznikowy (Helianthus Annuus Seed Oil)",
+      "olejek bawełniany",
+      "skrobia kukurydziana (Zea Mays Corn Starch)",
+      "woda"
+    ],
+    "for": [
+      "skóra tłusta",
+      "skóra łojotokowa",
+      "strefa T przy skórze mieszanej"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Zapewnia efekt wygładzenia i blur, utrwala makijaż oraz ma bardzo dobry skład bez talku, akrylanów, parabenów i parafiny.",
+        "video_id": "SoQInOA5fhE",
+        "video_title": "NEW AT BIEDRONKA❗️- RUN AND GET IT IF YOU LOVE THIS LOOK!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-11",
+        "timestamp": "01:00"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "niuqi best wishes collection podkad",
+    "brand": "NIUQI",
+    "name": "Best Wishes Collection Podkład",
+    "category": "podkład",
+    "ingredients": [
+      "akrylany"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Obecność akrylanów w składzie.",
+        "video_id": "SoQInOA5fhE",
+        "video_title": "NEW AT BIEDRONKA❗️- RUN AND GET IT IF YOU LOVE THIS LOOK!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-11",
+        "timestamp": "01:41"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "niuqi best wishes collection roz do policzkow",
+    "brand": "NIUQI",
+    "name": "Best Wishes Collection Róż do policzków",
+    "category": "róż",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Posiada dobry skład.",
+        "video_id": "SoQInOA5fhE",
+        "video_title": "NEW AT BIEDRONKA❗️- RUN AND GET IT IF YOU LOVE THIS LOOK!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-11",
+        "timestamp": "02:10"
       }
     ],
     "verdict": "polecany",
