@@ -14974,6 +14974,62 @@
       "video_title": "BIEDRONKA - ANOTHER HIDDEN GEM AT THIS STORE! 😍",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-10"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "produkty pochodzenia pszczelego",
+        "Honey",
+        "Royal Jelly"
+      ],
+      "rule": "Osoby ze stwierdzonym uczuleniem na składniki pochodzenia pszczelego kategorycznie nie powinny stosować produktów z miodem i mleczkiem pszczelim.",
+      "why": "Mogą wywołać silne reakcje alergiczne i podrażnienia.",
+      "timestamp": "05:17",
+      "video_id": "90lRPEYHS6g",
+      "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-12"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "Phenoxyethanol"
+      ],
+      "rule": "Kobiety w ciąży i karmiące piersią powinny unikać produktów z fenoksyetanolem.",
+      "why": "Jest to substancja kategorycznie zakazana dla kobiet w ciąży i matek karmiących piersią.",
+      "timestamp": "07:58",
+      "video_id": "90lRPEYHS6g",
+      "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-12"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "krem Bielenda Honey Glaze pod oczy",
+        "peptydy miedziowe"
+      ],
+      "rule": "Krem pod oczy Bielenda Honey Glaze można łączyć z peptydami miedziowymi.",
+      "why": "Produkt nie zawiera chelatora Disodium EDTA, który mógłby dezaktywować peptydy miedziowe.",
+      "timestamp": "08:30",
+      "video_id": "90lRPEYHS6g",
+      "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-12"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "krem Bielenda Honey Glaze pod oczy",
+        "witamina C"
+      ],
+      "rule": "Krem można bez przeszkód łączyć z innymi formami witaminy C w jednej rutynie.",
+      "why": "Formuła kremu nie zawiera peptydów wchodzących w niepożądane interakcje z witaminą C.",
+      "timestamp": "08:40",
+      "video_id": "90lRPEYHS6g",
+      "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-12"
     }
   ],
   "routines": [
@@ -25037,6 +25093,19 @@
       "video_title": "BIEDRONKA - THIS IS SUCH A HIT IN THIS STORE!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-08"
+    },
+    {
+      "problem": "sucha, odwodniona skóra wokół oczu, cienie i zmarszczki",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "Aplikacja odżywczego kremu pod oczy rano (świetnie współgra pod korektor) lub na noc metodą stemplowania/wklepywania palcem"
+      ],
+      "notes": "Krem pozostawia bogatą, odżywczą warstwę, zapobiegając zagnieceniom i przesuszeniu skóry o poranku.",
+      "timestamp": "10:14",
+      "video_id": "90lRPEYHS6g",
+      "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-12"
     }
   ],
   "tips": [
@@ -41590,6 +41659,24 @@
       "video_title": "NEW AT BIEDRONKA❗️- RUN AND GET IT IF YOU LOVE THIS LOOK!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-11"
+    },
+    {
+      "topic": "PDRN w kosmetykach",
+      "tip": "PDRN w kosmetykach drogeryjnych to chwyt marketingowy – nie cofa trwale zmarszczek ani nie odmładza, daje jedynie powierzchowną warstwę i pozorne uczucie nawilżenia.",
+      "timestamp": "00:18",
+      "video_id": "90lRPEYHS6g",
+      "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-12"
+    },
+    {
+      "topic": "Aplikacja kremu pod oczy za pomocą chłodzącej kulki",
+      "tip": "Nie należy przesuwać ani ciągnąć metalowej kulki aplikatora po skórze pod okiem, ponieważ rozciąga to delikatną skórę i pogłębia zmarszczki; należy aplikować krem metodą stemplowania (góra-dół) lub wklepywać opuszkami palców.",
+      "timestamp": "08:58",
+      "video_id": "90lRPEYHS6g",
+      "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-12"
     }
   ]
 }

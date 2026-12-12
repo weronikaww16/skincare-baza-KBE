@@ -27004,6 +27004,97 @@
     "conflict": false
   },
   {
+    "key": "bielenda honey glaze odzywczy krem pod oczy",
+    "brand": "Bielenda",
+    "name": "Honey Glaze Odżywczy krem pod oczy",
+    "category": "krem",
+    "ingredients": [
+      "Beta-Carotene",
+      "Beta-Sitosterol",
+      "Caprylic/Capric Triglyceride",
+      "Ceramide AP",
+      "Ceramide EOP",
+      "Ceramide NP",
+      "Ceramide NS",
+      "Honey",
+      "Hydrolyzed Milk Protein",
+      "Pollen Extract",
+      "Royal Jelly",
+      "Sodium Acetylated Hyaluronate",
+      "cholesterol",
+      "olej makadamia",
+      "olej sojowy",
+      "skwalan",
+      "tokoferol",
+      "wosk candelilla"
+    ],
+    "for": [
+      "każdy typ skóry wokół oczu",
+      "skóra atopowa",
+      "skóra dojrzała",
+      "skóra odwodniona",
+      "skóra sucha"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bogata, masełkowa, odżywcza i regenerująca formuła; zaawansowany kompleks ceramidowy w bazie z cholesterolem, brak chelatorów typu Disodium EDTA; świetny pod korektor i na noc.",
+        "video_id": "90lRPEYHS6g",
+        "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-12",
+        "timestamp": "03:15"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "bielenda honey glaze pianka do demakijazu",
+    "brand": "Bielenda",
+    "name": "Honey Glaze Pianka do demakijażu",
+    "category": "pianka do demakijażu",
+    "ingredients": [
+      "Trisodium EDTA",
+      "akrylany"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Zawiera Trisodium EDTA, który rozwala barierę hydrolipidową, oraz akrylany.",
+        "video_id": "90lRPEYHS6g",
+        "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-12",
+        "timestamp": "01:25"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "bielenda honey glaze patki pady nasaczone tonikiem",
+    "brand": "Bielenda",
+    "name": "Honey Glaze Płatki / Pady nasączone tonikiem",
+    "category": "tonik",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Mają dobry skład pod względem receptury w porównaniu z resztą serii.",
+        "video_id": "90lRPEYHS6g",
+        "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-12",
+        "timestamp": "02:02"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "bielenda hydro lipidium barierowe maso do ciaa",
     "brand": "Bielenda",
     "name": "Hydro Lipidium barierowe masło do ciała",
