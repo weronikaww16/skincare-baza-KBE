@@ -6254,6 +6254,27 @@
     "conflict": false
   },
   {
+    "key": "aa wings of color magda pieczonka",
+    "brand": "AA Wings of Color",
+    "name": "Magda Pieczonka",
+    "category": "paleta do makijażu twarzy",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Wskazana jako piękna i wartościowa pod względem składu paleta.",
+        "video_id": "2MS3AutK51c",
+        "video_title": "New at HEBE - IS IT WORTH IT?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-13",
+        "timestamp": "02:32"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "aa wings of color magda pieczonka paleta",
     "brand": "AA Wings of Color",
     "name": "Magda Pieczonka Paleta",
@@ -19571,6 +19592,57 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-21",
         "timestamp": "03:40"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "bebio cosmetics naturalny balsam do ciaa nawilzajacy niebieski",
+    "brand": "beBIO Cosmetics",
+    "name": "Naturalny balsam do ciała Nawilżający (niebieski)",
+    "category": "balsam do ciała",
+    "ingredients": [
+      "kwas hialuronowy"
+    ],
+    "for": [
+      "skóra potrzebująca lekkiego nawilżenia latem"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny, czysty skład i dobrze wchłaniająca się formuła; idealny na okres letni.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "02:49"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "bebio cosmetics naturalny balsam do ciaa regenerujacy rozowy",
+    "brand": "beBIO Cosmetics",
+    "name": "Naturalny balsam do ciała Regenerujący (różowy)",
+    "category": "balsam do ciała",
+    "ingredients": [
+      "kwas hialuronowy"
+    ],
+    "for": [
+      "skóra wymagająca mocniejszego nawilżenia i regeneracji",
+      "sucha skóra"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Czysty, rewelacyjny skład, mocniej i skuteczniej nawilża skórę niż wersja niebieska.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "02:49"
       }
     ],
     "verdict": "polecany",
@@ -57811,6 +57883,15 @@
         "channel": "Kacper Beauty Make-Up",
         "date": "2026-01-06",
         "timestamp": "05:53"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Wskazana jako przykład udanej, dobrej składowo palety do twarzy.",
+        "video_id": "2MS3AutK51c",
+        "video_title": "New at HEBE - IS IT WORTH IT?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-13",
+        "timestamp": "02:24"
       }
     ],
     "verdict": "polecany",
@@ -64984,6 +65065,41 @@
     "conflict": false
   },
   {
+    "key": "gosh paleta do makijazu twarzy roz bronzer puder rozswietlacz",
+    "brand": "Gosh",
+    "name": "Paleta do makijażu twarzy (róż, bronzer, puder, rozświetlacz)",
+    "category": "paleta do makijażu twarzy",
+    "ingredients": [
+      "Dehydroacetic Acid",
+      "Ethylhexylglycerin",
+      "Hydrogenated Polydecene",
+      "Hydrogenated Styrene/Isoprene Copolymer",
+      "Mica",
+      "Octyldodecyl Stearoyl Stearate",
+      "Polyglyceryl-3 Diisostearate",
+      "Silica",
+      "Stearic Acid",
+      "Tin Oxide",
+      "Tocopherol",
+      "Zea Mays Starch",
+      "Zinc Stearate"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Obecność Hydrogenated Styrene/Isoprene Copolymer (akrylanu/polimeru syntetycznego), przez który autor odradza zakup.",
+        "video_id": "2MS3AutK51c",
+        "video_title": "New at HEBE - IS IT WORTH IT?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-13",
+        "timestamp": "00:07"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "gosh second skin exosome foundation",
     "brand": "GOSH",
     "name": "Second Skin Exosome Foundation",
@@ -65012,6 +65128,43 @@
         "channel": "Kacper Beauty Make-Up",
         "date": "2026-10-21",
         "timestamp": "00:00"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "gosh shine bright mascara",
+    "brand": "Gosh",
+    "name": "Shine Bright Mascara",
+    "category": "tusz do rzęs",
+    "ingredients": [
+      "Aqua",
+      "Ascorbyl Palmitate",
+      "CI 77499 / Iron Oxides",
+      "Copernicia Cerifera (Carnauba) Wax",
+      "Galactoarabinan",
+      "Glyceryl Stearate",
+      "Microcrystalline Wax",
+      "Ozokerite",
+      "Palmitic Acid",
+      "Sodium Laureth-12 Sulfate",
+      "Stearic Acid",
+      "Styrene/Acrylates/Ammonium Methacrylate Copolymer",
+      "Tetrasodium EDTA",
+      "olej rycynowy",
+      "witamina E"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Produkt określony jako bubel z przerażającym składem; autor nie nałożyłby go na rzęsy ze względu na obecność niepożądanych składników takich jak kopolimer akrylowy, detergent i EDTA.",
+        "video_id": "TOvXiDj4Cws",
+        "video_title": "THE RECORD-BREAKER OF MASCARAS😱",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-13",
+        "timestamp": "01:52"
       }
     ],
     "verdict": "odradzany",
@@ -68071,6 +68224,27 @@
     "conflict": false
   },
   {
+    "key": "heiki heiki clay paste jasna biaa",
+    "brand": "Heiki Heiki",
+    "name": "Clay Paste (jasna/biała)",
+    "category": "pasta do stylizacji włosów",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Rewelacyjny, bezpieczny skład bez akrylanów i skażonego alkoholu; mocno utrwala i intensywnie pachnie.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "00:17"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "heiki heiki density shampoo szampon z adenozyna i mikroalgami",
     "brand": "Heiki Heiki",
     "name": "Density Shampoo – Szampon z adenozyną i mikroalgami",
@@ -68212,6 +68386,27 @@
       }
     ],
     "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "heiki heiki texturizing paste ciemna",
+    "brand": "Heiki Heiki",
+    "name": "Texturizing Paste (ciemna)",
+    "category": "pasta do stylizacji włosów",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Ma zły, beznadziejny skład; autor zdecydowanie odradza zakup.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "00:10"
+      }
+    ],
+    "verdict": "odradzany",
     "conflict": false
   },
   {
@@ -69223,6 +69418,198 @@
         "channel": "Kacper Beauty Make-Up",
         "date": "2026-05-29",
         "timestamp": "03:57"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "hermonic uniqlab enzymatic peeling",
+    "brand": "Hērmonic UniqLab",
+    "name": "Enzymatic Peeling",
+    "category": "peeling enzymatyczny",
+    "ingredients": [],
+    "for": [
+      "osoby niestosujące kwasów ani retinoidów"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetne rozwiązanie złuszczające dla osób, które nie stosują kwasów ani retinoidów.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "04:06"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "hermonic uniqlab fill repair night cream rich",
+    "brand": "Hērmonic UniqLab",
+    "name": "Fill & Repair Night Cream Rich",
+    "category": "krem na noc",
+    "ingredients": [
+      "przeciwutleniacze"
+    ],
+    "for": [
+      "skóra odwodniona",
+      "skóra potrzebująca regeneracji i ochrony antyoksydacyjnej"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny skład, działanie antyoksydacyjne, chroni przed utratą wody (TEWL) i wolnymi rodnikami; silnie nawilża, regeneruje i daje efekt wypełnienia (plumping) bez uczucia tłustego smalcu.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "07:05"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "hermonic uniqlab hydra energy toner",
+    "brand": "Hērmonic UniqLab",
+    "name": "Hydra & Energy Toner",
+    "category": "tonik do twarzy",
+    "ingredients": [],
+    "for": [
+      "odwodniona skóra"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny skład, doskonale nawadnia i nawilża skórę.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "04:08"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "hermonic uniqlab multi lifting golden serum",
+    "brand": "Hērmonic UniqLab",
+    "name": "Multi Lifting Golden Serum",
+    "category": "serum",
+    "ingredients": [
+      "złoto"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Wysoka cena (około 100 zł) w stosunku do bardzo ubogiego składu; płaci się głównie za estetykę złota, lepszym zamiennikiem ze znacznie bogatszym składem jest baza/serum Bielenda 24K Gold.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "05:28"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "hermonic uniqlab osmo gel cleanser",
+    "brand": "Hērmonic UniqLab",
+    "name": "Osmo Gel Cleanser",
+    "category": "żel do demakijażu",
+    "ingredients": [],
+    "for": [
+      "demakijaż",
+      "zmywanie filtrów SPF"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Rewelacyjnie rozpuszcza makijaż i filtry SPF, przygotowując skórę do dalszego oczyszczania (nie sprawdza się jako samodzielny żel do mycia twarzy).",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "04:10"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "hermonic uniqlab relax smooth eye mask day night",
+    "brand": "Hērmonic UniqLab",
+    "name": "Relax & Smooth Eye Mask day/night",
+    "category": "krem pod oczy / maska pod oczy",
+    "ingredients": [],
+    "for": [
+      "cienie i przesuszenie pod oczami",
+      "oznaki starzenia",
+      "skóra pod oczami"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Genialny, luksusowy produkt pod oczy; pięknie rozświetla, głęboko nawilża, działa przeciwstarzeniowo, stymuluje skórę i nie podrażnia.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "05:03"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "hermonic uniqlab shape lift day cream spf 20 rich",
+    "brand": "Hērmonic UniqLab",
+    "name": "Shape & Lift Day Cream SPF 20 Rich",
+    "category": "krem na dzień / SPF",
+    "ingredients": [
+      "akrylany"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Zawiera w składzie akrylany, przez co autor kategorycznie go skreśla i odradza nakładanie na twarz.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "06:55"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "hermonic uniqlab time perfecting cc cream spf 30",
+    "brand": "Hērmonic UniqLab",
+    "name": "Time Perfecting CC Cream SPF 30",
+    "category": "krem CC / makijaż",
+    "ingredients": [],
+    "for": [
+      "dojrzała skóra",
+      "makijaż z pielęgnacją",
+      "sucha skóra"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bogata, odżywcza formuła dająca piękny wygląd skórze bez wchodzenia w zmarszczki; zapewnia pielęgnację i ochronę.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "08:26"
       }
     ],
     "verdict": "polecany",
@@ -127819,6 +128206,29 @@
       }
     ],
     "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "onlybio hair in balance perfume mist np one more bite",
+    "brand": "OnlyBio",
+    "name": "Hair in Balance Perfume Mist (np. One More Bite)",
+    "category": "mgiełka zapachowa",
+    "ingredients": [
+      "skażony alkohol"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "neutralny",
+        "reason": "Zawiera skażony alkohol, przez co nie nadaje się na włosy ani skórę, ale bardzo ładnie pachnie i świetnie sprawdza się jako odświeżacz psikany na ubrania.",
+        "video_id": "9r1h4O1gzZw",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-13",
+        "timestamp": "00:52"
+      }
+    ],
+    "verdict": "neutralny",
     "conflict": false
   },
   {
