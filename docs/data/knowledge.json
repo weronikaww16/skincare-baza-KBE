@@ -15030,6 +15030,47 @@
       "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-12"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "maska z kofeiną/kolagenem",
+        "peptydy"
+      ],
+      "rule": "Maski można bez przeszkód łączyć w pielęgnacji z peptydami (w tym z peptydami miedziowymi).",
+      "why": "Skład masek nie koliduje z działaniem peptydów i wspiera regenerację skóry.",
+      "timestamp": "03:51",
+      "video_id": "3KzOWVQBcLg",
+      "video_title": "ACTION❗️- RUN TO GET THIS TREASURE FOR ONLY THREE ZLOTYS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-14"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "maska z kofeiną/kolagenem",
+        "ceramidy"
+      ],
+      "rule": "Maski można bezpiecznie łączyć ze składnikami lipidowymi i ceramidami.",
+      "why": "Składniki te wzajemnie uzupełniają nawilżenie i odbudowę bariery naskórkowej.",
+      "timestamp": "03:53",
+      "video_id": "3KzOWVQBcLg",
+      "video_title": "ACTION❗️- RUN TO GET THIS TREASURE FOR ONLY THREE ZLOTYS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-14"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "phenoxyethanol"
+      ],
+      "rule": "Produktów zawierających fenoksyetanol nie powinny stosować kobiety w ciąży ani karmiące piersią.",
+      "why": "Jest to substancja konserwująca niezalecana dla kobiet w ciąży i matek karmiących.",
+      "timestamp": "02:37",
+      "video_id": "3KzOWVQBcLg",
+      "video_title": "ACTION❗️- RUN TO GET THIS TREASURE FOR ONLY THREE ZLOTYS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-14"
     }
   ],
   "routines": [
@@ -25106,6 +25147,37 @@
       "video_title": "ROSSMANN - LUXURY UNDER-EYE CARE FOR 25 PLN?",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-12"
+    },
+    {
+      "problem": "cienie, obrzęki i oznaki zmęczenia wokół oczu",
+      "time_of_day": "rano",
+      "steps": [
+        "Nałożenie mokrej maski na całą okolicę oczu na dokładnie 8 minut",
+        "Zdjęcie płatków, gdy są jeszcze wilgotne",
+        "Wklepanie pozostałej na skórze esencji",
+        "Aplikacja serum pod oczy lub domknięcie pielęgnacji kremem pod oczy (np. z resweratrolem i hesperydyną)"
+      ],
+      "notes": "Nie należy przetrzymywać płatków dłużej (np. 15-30 minut), aby nie wywołać odwodnienia.",
+      "timestamp": "04:05",
+      "video_id": "3KzOWVQBcLg",
+      "video_title": "ACTION❗️- RUN TO GET THIS TREASURE FOR ONLY THREE ZLOTYS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-14"
+    },
+    {
+      "problem": "osuszanie i tonizowanie skóry bez podrażnień",
+      "time_of_day": "rano i wieczór",
+      "steps": [
+        "Umycie twarzy żelem lub zmycie maseczki",
+        "Delikatne przyłożenie ręczniczka bambusowego do skóry twarzy bez pocierania w celu osuszenia",
+        "Opcjonalnie: przecięcie ręczniczka na pół, nasączenie tonikiem lub esencją i nałożenie jako kompres/płatki na przesuszone strefy"
+      ],
+      "notes": "Autor odradza pocieranie twarzy tradycyjnymi ręcznikami lub nietrwałym papierem toaletowym/ręcznikiem papierowym.",
+      "timestamp": "01:45",
+      "video_id": "x7txM3zgdr8",
+      "video_title": "ROSSMANN - THIS HIT IS FINALLY IN POLAND❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-14"
     }
   ],
   "tips": [
@@ -41704,6 +41776,51 @@
       "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-13"
+    },
+    {
+      "topic": "czas aplikacji płatków pod oczy",
+      "tip": "Płatki pod oczy należy trzymać maksymalnie 8 minut i zdejmować je, gdy są jeszcze wilgotne; trzymanie ich przez 15-30 minut powoduje wyciąganie wilgoci ze skóry i pogłębianie zmarszczek z odwodnienia.",
+      "timestamp": "04:05",
+      "video_id": "3KzOWVQBcLg",
+      "video_title": "ACTION❗️- RUN TO GET THIS TREASURE FOR ONLY THREE ZLOTYS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-14"
+    },
+    {
+      "topic": "kompleksowa pielęgnacja powiek",
+      "tip": "Warto wybierać maski obejmujące całą okolicę oka, w tym górną powiekę, ponieważ pozwala to kompleksowo zaopiekować się wiotczejącą skórą powiek, a nie tylko dolną doliną łez.",
+      "timestamp": "08:24",
+      "video_id": "3KzOWVQBcLg",
+      "video_title": "ACTION❗️- RUN TO GET THIS TREASURE FOR ONLY THREE ZLOTYS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-14"
+    },
+    {
+      "topic": "Osuszanie twarzy",
+      "tip": "Twarzy po myciu nie należy trzeć, lecz osuszać wyłącznie poprzez delikatne przykładanie materiału do skóry, aby chronić barierę hydrolipidową przed naruszeniem.",
+      "timestamp": "01:45",
+      "video_id": "x7txM3zgdr8",
+      "video_title": "ROSSMANN - THIS HIT IS FINALLY IN POLAND❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-14"
+    },
+    {
+      "topic": "Maseczka z płatków (DIY pad mask)",
+      "tip": "Bambusowy ręczniczek można przeciąć na pół, nasączyć tonikiem lub esencją i zaaplikować na twarz w formie nawilżających kompresów.",
+      "timestamp": "02:07",
+      "video_id": "x7txM3zgdr8",
+      "video_title": "ROSSMANN - THIS HIT IS FINALLY IN POLAND❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-14"
+    },
+    {
+      "topic": "Zastosowanie w podróży",
+      "tip": "Ręczniczki bambusowe świetnie sprawdzają się na wyjazdach nie tylko do twarzy, ale także do osuszania skóry głowy.",
+      "timestamp": "04:58",
+      "video_id": "x7txM3zgdr8",
+      "video_title": "ROSSMANN - THIS HIT IS FINALLY IN POLAND❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-14"
     }
   ]
 }
