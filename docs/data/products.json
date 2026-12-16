@@ -18890,6 +18890,49 @@
     "conflict": false
   },
   {
+    "key": "beauty dept glow balm with honey",
+    "brand": "Beauty Dept",
+    "name": "Glow Balm with Honey",
+    "category": "balsam",
+    "ingredients": [
+      "alkohol cetearylowy",
+      "bisabolol",
+      "ceramid NG",
+      "ekstrakt z kurkumy",
+      "ekstrakt z miodu",
+      "masło shea",
+      "olej jojoba",
+      "olej kokosowy",
+      "olej słonecznikowy",
+      "olej z marchewki",
+      "olej ze słodkich migdałów",
+      "witamina E (tokoferol)",
+      "wosk"
+    ],
+    "for": [
+      "skóra atopowa",
+      "skóra pod oczami",
+      "skóra sucha",
+      "spierzchnięte usta",
+      "suche dłonie",
+      "suche skórki przy paznokciach",
+      "suche stopy"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo niska cena (6,99 zł), ogromna wydajność, bogaty skład regenerujący barierę hydrolipidową, brak fenoksyetanolu oraz wielofunkcyjne zastosowanie okluzyjne.",
+        "video_id": "szm_C2OB9ro",
+        "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-15",
+        "timestamp": "01:03"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "beauty jar peeling do ciaa doo bai choco boom i dragon s kisses",
     "brand": "Beauty Jar",
     "name": "Peeling do ciała Doo-Bai Choco Boom i Dragon's Kisses",
@@ -58365,6 +58408,44 @@
     "conflict": false
   },
   {
+    "key": "eveline cosmetics wonder match translucent loose setting powder with amethyst dust",
+    "brand": "Eveline Cosmetics",
+    "name": "Wonder Match Translucent Loose Setting Powder with Amethyst Dust",
+    "category": "puder do twarzy",
+    "ingredients": [
+      "Amethyst Powder",
+      "Dimethicone",
+      "Ethylhexylglycerin",
+      "Mica",
+      "Phenoxyethanol",
+      "Phenyl Trimethicone",
+      "Silica",
+      "Synthetic Fluorphlogopite",
+      "Tocopherol"
+    ],
+    "for": [
+      "skóra atopowa",
+      "skóra dojrzała",
+      "skóra lekko mieszana",
+      "skóra normalna",
+      "skóra odwodniona",
+      "skóra sucha"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny, genialny skład; puder pięknie rozświetla, daje luksusowe jedwabiste wykończenie bez efektu matu, nawilża cerę i utrzymuje podkład przez wiele godzin.",
+        "video_id": "D92H-deWOhs",
+        "video_title": "THE BEST DRUGSTORE POWDER FOR MATURE SKIN!",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-15",
+        "timestamp": "00:12"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "eveline cosmetics zen szen koreanski rytua odnowy esencja tonizujaca",
     "brand": "Eveline Cosmetics",
     "name": "Zen-Szen Koreański Rytuał Odnowy Esencja Tonizująca",
@@ -64327,6 +64408,47 @@
         "channel": "Kacper Beauty Make-Up",
         "date": "2026-01-08",
         "timestamp": "01:30"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "glam shop gloss stain",
+    "brand": "Glam Shop",
+    "name": "Gloss Stain",
+    "category": "błyszczyk do ust",
+    "ingredients": [
+      "dimetikon",
+      "fenoksyetanol",
+      "hialuronian sodu",
+      "izododekan",
+      "krzemian",
+      "krzemionka",
+      "kwas cytrynowy",
+      "lecytyna",
+      "maltodekstryna",
+      "mika",
+      "olej rycynowy",
+      "trójglicerydy",
+      "witamina B12",
+      "witamina E",
+      "wosk syntetyczny"
+    ],
+    "for": [
+      "nie dla kobiet w ciąży",
+      "nie dla matek karmiących piersią",
+      "ochrona przed odwodnieniem i wysuszeniem ust"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Produkt ma świetny skład, chroni usta przed wysuszeniem i odwodnieniem, jednak z powodu obecności fenoksyetanolu nie jest odpowiedni dla kobiet w ciąży i karmiących.",
+        "video_id": "BRPXLH6whaM",
+        "video_title": "SHE CREATED ANOTHER GREAT COSMETIC!",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-15",
+        "timestamp": "02:39"
       }
     ],
     "verdict": "polecany",

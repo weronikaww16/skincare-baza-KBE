@@ -15071,6 +15071,52 @@
       "video_title": "ACTION❗️- RUN TO GET THIS TREASURE FOR ONLY THREE ZLOTYS❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-14"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "balsam okluzyjny",
+        "retinol",
+        "kwasy"
+      ],
+      "rule": "Nie nakładać tego okluzyjnego balsamu w połączeniu z retinolem i kwasami.",
+      "why": "Retinolu i kwasów nie powinno się zamykać silną okluzją z takiego produktu.",
+      "timestamp": "07:14",
+      "video_id": "szm_C2OB9ro",
+      "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "balsam okluzyjny",
+        "peptyd miedziowy",
+        "ceramidy",
+        "lipidy",
+        "peptydy"
+      ],
+      "rule": "Balsam można bezpiecznie łączyć z peptydem miedziowym, ceramidami, lipidami oraz wszelkimi peptydami.",
+      "why": "Balsam pełni funkcję ochronnej okluzji domykającej składniki aktywne.",
+      "timestamp": "07:01",
+      "video_id": "szm_C2OB9ro",
+      "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "ekstrakt z miodu",
+        "produkty pochodzenia pszczelego"
+      ],
+      "rule": "Osoby uczulone na produkty pochodzenia pszczelego nie powinny stosować tego produktu.",
+      "why": "Produkt zawiera ekstrakt z miodu, który może wywołać reakcję alergiczną u osób uczulonych.",
+      "timestamp": "04:01",
+      "video_id": "szm_C2OB9ro",
+      "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-15"
     }
   ],
   "routines": [
@@ -25178,6 +25224,49 @@
       "video_title": "ROSSMANN - THIS HIT IS FINALLY IN POLAND❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-14"
+    },
+    {
+      "problem": "regeneracja ust",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "Aplikacja serum naprawczego na usta",
+        "Nałożenie balsamu Glow Balm jako warstwy okluzyjnej"
+      ],
+      "notes": "Zapewnia domknięcie nawilżenia i regenerację naskórka ust.",
+      "timestamp": "06:35",
+      "video_id": "szm_C2OB9ro",
+      "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-15"
+    },
+    {
+      "problem": "suche dłonie i stopy",
+      "time_of_day": "wieczór",
+      "steps": [
+        "Aplikacja balsamu na skórę dłoni lub stóp",
+        "Założenie bawełnianych rękawiczek lub skarpetek na noc"
+      ],
+      "notes": "Intensywnie regeneruje przesuszoną skórę w nocy.",
+      "timestamp": "06:41",
+      "video_id": "szm_C2OB9ro",
+      "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-15"
+    },
+    {
+      "problem": "pielęgnacja skóry pod oczami",
+      "time_of_day": "wieczór",
+      "steps": [
+        "Nałożenie serum pod oczy",
+        "Aplikacja kremu pod oczy",
+        "Wklepanie odrobiny balsamu Glow Balm jako okluzji"
+      ],
+      "notes": "Rano skóra wokół oczu jest wygładzona, dociążona i zregenerowana.",
+      "timestamp": "09:12",
+      "video_id": "szm_C2OB9ro",
+      "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-15"
     }
   ],
   "tips": [
@@ -41821,6 +41910,24 @@
       "video_title": "ROSSMANN - THIS HIT IS FINALLY IN POLAND❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-14"
+    },
+    {
+      "topic": "dozowanie produktu",
+      "tip": "Balsam należy nakładać w minimalnej ilości; nie aplikować grubych warstw, aby uniknąć nadmiernego przetłuszczenia.",
+      "timestamp": "07:23",
+      "video_id": "szm_C2OB9ro",
+      "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-15"
+    },
+    {
+      "topic": "skóra tłusta i trądzikowa",
+      "tip": "Przy cerze tłustej, trądzikowej i problematycznej nie nakładać balsamu na całą twarz – można go stosować jedynie pod oczy.",
+      "timestamp": "06:51",
+      "video_id": "szm_C2OB9ro",
+      "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-15"
     }
   ]
 }
