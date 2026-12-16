@@ -18890,6 +18890,42 @@
     "conflict": false
   },
   {
+    "key": "beauty dept airy under eye patches",
+    "brand": "Beauty Dept",
+    "name": "Airy under eye patches",
+    "category": "płatki pod oczy",
+    "ingredients": [
+      "Aqua",
+      "Ethyl Ascorbic Acid",
+      "alantoina",
+      "gliceryna",
+      "glukomannan",
+      "glukoza",
+      "hialuronian sodu",
+      "kofeina",
+      "niacynamid"
+    ],
+    "for": [
+      "cienie pod oczami",
+      "oznaki zmęczenia",
+      "suchość skóry pod oczami",
+      "utrata nawilżenia"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny skład pełen silnych humektantów (glukoza, glukomannan, gliceryna), dobre działanie nawilżające i rozjaśniające, stabilnie trzymają się skóry i kosztują około 10 zł.",
+        "video_id": "8okcZqNKdnA",
+        "video_title": "ACTION - UNDER-EYE HIT FOR 11 ZŁOTY!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-16",
+        "timestamp": "01:28"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "beauty dept glow balm with honey",
     "brand": "Beauty Dept",
     "name": "Glow Balm with Honey",
@@ -82720,6 +82756,29 @@
       }
     ],
     "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "isana truskawkowe patki pod oczy w ksztacie serduszek",
+    "brand": "Isana",
+    "name": "Truskawkowe płatki pod oczy w kształcie serduszek",
+    "category": "płatki pod oczy",
+    "ingredients": [],
+    "for": [
+      "skóra pod oczami"
+    ],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Działają znacznie słabiej niż płatki z Action i zbyt szybko wysychają na skórze (maksymalnie po 3–4 minutach).",
+        "video_id": "8okcZqNKdnA",
+        "video_title": "ACTION - UNDER-EYE HIT FOR 11 ZŁOTY!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-16",
+        "timestamp": "10:58"
+      }
+    ],
+    "verdict": "odradzany",
     "conflict": false
   },
   {

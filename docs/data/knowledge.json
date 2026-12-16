@@ -15117,6 +15117,48 @@
       "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-15"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Ethyl Ascorbic Acid (witamina C)",
+        "peptydy"
+      ],
+      "rule": "Nie należy łączyć płatków z etylowaną witaminą C z peptydami w jednej rutynie pielęgnacyjnej.",
+      "why": "Ta forma witaminy C destabilizuje peptydy i może prowadzić do reakcji krzyżowo-kontaktowej. Jedyną formą witaminy C dozwoloną do łączenia z peptydami jest forma tetra (Tetrahexyldecyl Ascorbate).",
+      "timestamp": "07:43",
+      "video_id": "8okcZqNKdnA",
+      "video_title": "ACTION - UNDER-EYE HIT FOR 11 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-16"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "Ethyl Ascorbic Acid",
+        "niacynamid"
+      ],
+      "rule": "Etylowany kwas askorbinowy można bezpiecznie stosować z niacynamidem, jeśli stężenie witaminy C jest niewielkie i formuła jest stabilna.",
+      "why": "W tym produkcie stężenie kwasu etylowanego jest małe, a baza dobrze zrównoważona, dzięki czemu składniki te nie wchodzą w konflikt.",
+      "timestamp": "06:06",
+      "video_id": "8okcZqNKdnA",
+      "video_title": "ACTION - UNDER-EYE HIT FOR 11 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-16"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "płatki Beauty Dept (z witaminą C i niacynamidem)",
+        "ceramidy"
+      ],
+      "rule": "Płatki pod oczy z etylowaną witaminą C najlepiej łączyć z prostą bazą regenerującą opartą na ceramidach.",
+      "why": "Ceramidy stanowią bezpieczną, neutralną bazę, która nie koliduje ze składnikami aktywnymi esencji.",
+      "timestamp": "08:14",
+      "video_id": "8okcZqNKdnA",
+      "video_title": "ACTION - UNDER-EYE HIT FOR 11 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-16"
     }
   ],
   "routines": [
@@ -25267,6 +25309,23 @@
       "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-15"
+    },
+    {
+      "problem": "cienie, zmęczenie i odwodniona skóra pod oczami",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "Oczyszczenie skóry twarzy",
+        "Aplikacja płatków pod oczy na maksymalnie 8 minut",
+        "Zdjęcie jeszcze wilgotnych płatków i wklepanie pozostałości esencji",
+        "Nałożenie serum (np. ceramidowego lub hialuronowego)",
+        "Zaaplikowanie kremu pod oczy"
+      ],
+      "notes": "Nie należy trzymać płatków przez 20-30 minut wbrew zaleceniom producenta, ponieważ wysychając, wyciągają wilgoć ze skóry.",
+      "timestamp": "02:41",
+      "video_id": "8okcZqNKdnA",
+      "video_title": "ACTION - UNDER-EYE HIT FOR 11 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-16"
     }
   ],
   "tips": [
@@ -41928,6 +41987,24 @@
       "video_title": "ACTION - RUN AND GET THIS GOLDEN TREASURE FOR 6 ZŁOTY!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-15"
+    },
+    {
+      "topic": "Czas aplikacji płatków pod oczy",
+      "tip": "Płatki należy nakładać na maksymalnie 8 minut i zdejmować je, dopóki są jeszcze całkowicie mokre. Pozostawienie ich na 20–30 minut prowadzi do odparowania wody i przesuszenia naskórka.",
+      "timestamp": "02:41",
+      "video_id": "8okcZqNKdnA",
+      "video_title": "ACTION - UNDER-EYE HIT FOR 11 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-16"
+    },
+    {
+      "topic": "Zabezpieczenie esencji w słoiczku",
+      "tip": "Nie wyrzucaj wewnętrznego plastikowego wieczka ze słoiczka – chroni ono esencję przed wysychaniem i ulatnianiem się składników aktywnych.",
+      "timestamp": "09:44",
+      "video_id": "8okcZqNKdnA",
+      "video_title": "ACTION - UNDER-EYE HIT FOR 11 ZŁOTY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-16"
     }
   ]
 }
