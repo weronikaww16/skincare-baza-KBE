@@ -20368,6 +20368,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-10-27",
         "timestamp": "01:52"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Wzorowy skład bez zbędnych i szkodliwych substancji, wysoka jakość w cenie regularnej (25 zł); wymaga przypudrowania pudrem matującym do efektu matu.",
+        "video_id": "ojBGX-bphBc",
+        "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-17",
+        "timestamp": "03:45"
       }
     ],
     "verdict": "polecany",
@@ -60049,6 +60058,29 @@
     "conflict": false
   },
   {
+    "key": "fami love yope perfumowana mgieka do ciaa i wosow",
+    "brand": "Fami Love (Yope)",
+    "name": "Perfumowana mgiełka do ciała i włosów",
+    "category": "mgiełka",
+    "ingredients": [
+      "alkohol"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "neutralny",
+        "reason": "Ładne zapachy i dobra polska marka, ale ze względu na obecność alkoholu nadaje się wyłącznie na ubrania, a nie na skórę czy włosy.",
+        "video_id": "ojBGX-bphBc",
+        "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-17",
+        "timestamp": "05:26"
+      }
+    ],
+    "verdict": "neutralny",
+    "conflict": false
+  },
+  {
     "key": "farmaceris a sensibiotic serum",
     "brand": "Farmaceris",
     "name": "A Sensibiotic Serum",
@@ -84088,6 +84120,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-12-09",
         "timestamp": "08:55"
+      },
+      {
+        "verdict": "odradzany",
+        "reason": "Zawiera trometaminę, która narusza barierę hydrolipidową skóry.",
+        "video_id": "ojBGX-bphBc",
+        "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-17",
+        "timestamp": "08:36"
       }
     ],
     "verdict": "odradzany",
@@ -84173,6 +84214,7 @@
       "hialuronian sodu",
       "niacynamid",
       "sok z wąkrotki azjatyckiej",
+      "tea tree",
       "woda z liści drzewa herbacianego"
     ],
     "for": [
@@ -84192,6 +84234,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-12-09",
         "timestamp": "01:40"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Ma dobry, bezpieczny skład.",
+        "video_id": "ojBGX-bphBc",
+        "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-17",
+        "timestamp": "08:33"
       }
     ],
     "verdict": "polecany",
@@ -106612,6 +106663,29 @@
     "conflict": false
   },
   {
+    "key": "miraculum mgieka zapachowa np cinnamon amber pumpkin spice",
+    "brand": "Miraculum",
+    "name": "Mgiełka zapachowa (np. Cinnamon Amber, Pumpkin Spice)",
+    "category": "mgiełka",
+    "ingredients": [
+      "alkohol"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "neutralny",
+        "reason": "Przyjemne, sezonowe zapachy i poręczne opakowanie, jednak baza alkoholowa sprawia, że należy aplikować je tylko na ubrania.",
+        "video_id": "ojBGX-bphBc",
+        "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-17",
+        "timestamp": "06:54"
+      }
+    ],
+    "verdict": "neutralny",
+    "conflict": false
+  },
+  {
     "key": "miraculum oto plankton balsam pod oczy z witamina c",
     "brand": "Miraculum",
     "name": "Oto Plankton balsam pod oczy z witaminą C",
@@ -125557,6 +125631,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-11-07",
         "timestamp": "02:28"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Dobry skład, daje ładny efekt wygładzonej i rozświetlonej skóry; minusem jest wąska gama kolorystyczna.",
+        "video_id": "ojBGX-bphBc",
+        "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-17",
+        "timestamp": "00:07"
       }
     ],
     "verdict": "polecany",
@@ -125756,6 +125839,31 @@
         "channel": "Kacper Beauty Make-Up",
         "date": "2025-10-14",
         "timestamp": "06:53"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "niuqi lip gloss coffee edition",
+    "brand": "Niuqi",
+    "name": "Lip Gloss Coffee Edition",
+    "category": "błyszczyk do ust",
+    "ingredients": [
+      "emolienty"
+    ],
+    "for": [
+      "suche usta"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Wzorowy, bezpieczny skład, dobra formuła emolientowa i bogata gama kolorystyczna.",
+        "video_id": "ojBGX-bphBc",
+        "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-17",
+        "timestamp": "01:52"
       }
     ],
     "verdict": "polecany",
@@ -126060,6 +126168,29 @@
     "conflict": false
   },
   {
+    "key": "niuqi skin adapt podkad dopasowujacy",
+    "brand": "Niuqi",
+    "name": "Skin Adapt Podkład dopasowujący",
+    "category": "podkład",
+    "ingredients": [
+      "akrylany"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Zawiera akrylany i nie ma dobrego składu.",
+        "video_id": "ojBGX-bphBc",
+        "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-17",
+        "timestamp": "00:12"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "niuqi smooth pressed powder blur effect",
     "brand": "Niuqi",
     "name": "Smooth Pressed Powder Blur Effect",
@@ -126138,6 +126269,30 @@
         "channel": "Kacper Beauty Make-Up",
         "date": "2025-10-14",
         "timestamp": "05:08"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "niuviu by so flow szampon nawilzajacy wygadzajacy",
+    "brand": "Niuviu by so flow",
+    "name": "Szampon (nawilżający / wygładzający)",
+    "category": "szampon",
+    "ingredients": [],
+    "for": [
+      "włosy puszące się",
+      "włosy suche"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "W przeciwieństwie do innych produktów z tej serii, szampony mają dobre składy (brak akrylanów i alkoholu izopropylowego) i delikatnie oczyszczają.",
+        "video_id": "ojBGX-bphBc",
+        "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-17",
+        "timestamp": "08:43"
       }
     ],
     "verdict": "polecany",

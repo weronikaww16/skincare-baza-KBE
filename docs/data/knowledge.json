@@ -15159,6 +15159,32 @@
       "video_title": "ACTION - UNDER-EYE HIT FOR 11 ZŁOTY!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-16"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "trometamina"
+      ],
+      "rule": "Należy unikać trometaminy w produktach do pielęgnacji twarzy.",
+      "why": "Składnik ten narusza barierę hydrolipidową skóry.",
+      "timestamp": "08:36",
+      "video_id": "ojBGX-bphBc",
+      "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-17"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "alkohol"
+      ],
+      "rule": "Nie aplikować mgiełek na bazie alkoholu na włosy ani bezpośrednio na skórę.",
+      "why": "Alkohol niszczy łuskę włosa, powodując przesuszenie, powstawanie siana oraz łamliwość.",
+      "timestamp": "05:54",
+      "video_id": "ojBGX-bphBc",
+      "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-17"
     }
   ],
   "routines": [
@@ -25326,6 +25352,20 @@
       "video_title": "ACTION - UNDER-EYE HIT FOR 11 ZŁOTY!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-16"
+    },
+    {
+      "problem": "suche usta",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "Aplikacja serum nawilżającego, które wnika w głąb warg",
+        "Nałożenie emolientowego błyszczyka do ust"
+      ],
+      "notes": "Taka technika maksymalizuje nawilżenie i regenerację suchych ust.",
+      "timestamp": "02:10",
+      "video_id": "ojBGX-bphBc",
+      "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-17"
     }
   ],
   "tips": [
@@ -42005,6 +42045,42 @@
       "video_title": "ACTION - UNDER-EYE HIT FOR 11 ZŁOTY!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-16"
+    },
+    {
+      "topic": "Kolor błyszczyka",
+      "tip": "Efekt kolorystyczny błyszczyka zależy od naturalnego odcienia czerwieni wargowej, dlatego u każdego produkt może wyglądać inaczej.",
+      "timestamp": "03:15",
+      "video_id": "ojBGX-bphBc",
+      "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-17"
+    },
+    {
+      "topic": "Matowienie podkładu Bell Easy Mat",
+      "tip": "Podkład sam w sobie nie daje pełnego matu – aby uzyskać efekt matowej cery, należy go przypudrować pudrem matującym.",
+      "timestamp": "03:47",
+      "video_id": "ojBGX-bphBc",
+      "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-17"
+    },
+    {
+      "topic": "Aplikacja mgiełek zapachowych z alkoholem",
+      "tip": "Mgiełki perfumowane z alkoholem najlepiej aplikować wyłącznie na odzież, aby odświeżyć zapach w ciągu dnia bez niszczenia włosów i wysuszania skóry.",
+      "timestamp": "05:40",
+      "video_id": "ojBGX-bphBc",
+      "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-17"
+    },
+    {
+      "topic": "Działanie szamponu do włosów",
+      "tip": "Głównym zadaniem szamponu jest oczyszczenie skóry głowy i usunięcie brudu; wygładzenia, blasku i nawilżenia należy oczekiwać od odżywek, a nie od szamponu.",
+      "timestamp": "09:12",
+      "video_id": "ojBGX-bphBc",
+      "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-17"
     }
   ]
 }
