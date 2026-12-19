@@ -18969,6 +18969,50 @@
     "conflict": false
   },
   {
+    "key": "beauty dept hydrating face sheet mask with birch juice",
+    "brand": "Beauty Dept",
+    "name": "Hydrating Face Sheet Mask with Birch Juice",
+    "category": "maska",
+    "ingredients": [
+      "betaina",
+      "ekstrakt z herbaty",
+      "ekstrakt z mięty",
+      "gliceryna",
+      "glikol butylenowy",
+      "glikol dipropylenowy",
+      "guma ksantanowa",
+      "olejek eukaliptusowy",
+      "poligliceryl-10 izostearynian",
+      "sok z brzozy",
+      "woda"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "skóra bardzo wrażliwa (z zachowaniem ostrożności)",
+      "skóra dojrzała",
+      "skóra mieszana",
+      "skóra odwodniona",
+      "skóra problematyczna",
+      "skóra sucha",
+      "skóra trądzikowa",
+      "skóra tłusta",
+      "skóra łojotokowa"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo niska cena (4,49 zł), prosty i minimalistyczny skład bez zbędnych zapychaczy, skuteczne działanie nawilżające, wygładzające i rozświetlające skórę.",
+        "video_id": "0BM0A4fy0Mg",
+        "video_title": "ACTION - GREAT PRODUCT FOR 4.49!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-18",
+        "timestamp": "01:21"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "beauty jar peeling do ciaa doo bai choco boom i dragon s kisses",
     "brand": "Beauty Jar",
     "name": "Peeling do ciała Doo-Bai Choco Boom i Dragon's Kisses",
@@ -26987,6 +27031,32 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-11-11",
         "timestamp": "00:25"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "bielenda glow show glitter queen ultra rozswietlajacy spray",
+    "brand": "Bielenda",
+    "name": "Glow Show Glitter Queen Ultra Rozświetlający Spray",
+    "category": "rozświetlacz w sprayu",
+    "ingredients": [
+      "Alcohol Denat.",
+      "akrylan (VP/Dimethylaminoethylmethacrylate Copolymer)",
+      "kompozycje zapachowe",
+      "krzemionka"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Zawiera na pierwszym miejscu Alcohol Denat, który niszczy barierę hydrolipidową skóry, oraz akrylaty kamuflujące jego negatywne działanie.",
+        "video_id": "GyeiinN5KpM",
+        "video_title": "NEW HIGHLIGHTERS AT ROSSMANN! - IS IT WORTH IT?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-18",
+        "timestamp": "01:05"
       }
     ],
     "verdict": "odradzany",
@@ -66693,6 +66763,43 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-25",
         "timestamp": "00:11"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "hairy tale cosmetics me tale stymulujacy szampon trychologiczny",
+    "brand": "Hairy Tale Cosmetics",
+    "name": "me:tale Stymulujący szampon trychologiczny",
+    "category": "szampon",
+    "ingredients": [
+      "Acetyl Tetrapeptide-3",
+      "Lauryl Glucoside",
+      "Polysorbate 20",
+      "Sodium Coco Sulfate",
+      "butylene glycol",
+      "dekstran",
+      "gliceryna",
+      "kofeina",
+      "propanediol"
+    ],
+    "for": [
+      "skóra głowy przetłuszczająca się",
+      "skóra głowy łojotokowa",
+      "skóra normalna i bezproblemowa",
+      "stymulacja wzrostu włosów",
+      "wypadanie włosów"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny, bogaty skład z kofeiną i peptydem, doskonałe domywanie pozostałości kosmetyków do stylizacji, przygotowanie skóry pod wcierki oraz pobudzenie mikrokrążenia bez bycia agresywnym rypaczem.",
+        "video_id": "D7t0TNKsM4k",
+        "video_title": "THIS HAIR SHAMPOO IS LIKE NO OTHER",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-18",
+        "timestamp": "01:28"
       }
     ],
     "verdict": "polecany",
@@ -122163,6 +122270,27 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-07-28",
         "timestamp": "06:06"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "neboa glow rozswietlacz w formie serum do ciaa",
+    "brand": "Neboa",
+    "name": "Glow rozświetlacz w formie serum do ciała",
+    "category": "serum rozświetlające do ciała",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Produkt ma czysty skład bez alkoholu; autor zachęca do zakupu, jeśli jeszcze uda się go znaleźć w drogerii Rossmann.",
+        "video_id": "GyeiinN5KpM",
+        "video_title": "NEW HIGHLIGHTERS AT ROSSMANN! - IS IT WORTH IT?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-18",
+        "timestamp": "02:00"
       }
     ],
     "verdict": "polecany",

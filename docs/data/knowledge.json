@@ -15185,6 +15185,76 @@
       "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-17"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "maska nawilżająca z sokiem z brzozy",
+        "peptydy"
+      ],
+      "rule": "Maskę nawilżającą można łączyć z peptydami w jednej rutynie.",
+      "why": "Połączenie podbija działanie antyoksydacyjne i odmładzające.",
+      "timestamp": "07:29",
+      "video_id": "0BM0A4fy0Mg",
+      "video_title": "ACTION - GREAT PRODUCT FOR 4.49!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-18"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "maska nawilżająca z sokiem z brzozy",
+        "witamina C (Tetra)"
+      ],
+      "rule": "Maskę nawilżającą można łączyć z witaminą C w formie tetraizopalmitynianu askorbylu.",
+      "why": "Połączenie wzmacnia działanie antyoksydacyjne oraz stymulację produkcji kolagenu.",
+      "timestamp": "07:38",
+      "video_id": "0BM0A4fy0Mg",
+      "video_title": "ACTION - GREAT PRODUCT FOR 4.49!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-18"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "maska nawilżająca z sokiem z brzozy",
+        "ceramidy"
+      ],
+      "rule": "Maskę nawilżającą można łączyć z ceramidami.",
+      "why": "Pozwala to podbić działanie regenerujące, odbudowujące i naprawcze bariery hydrolipidowej.",
+      "timestamp": "07:46",
+      "video_id": "0BM0A4fy0Mg",
+      "video_title": "ACTION - GREAT PRODUCT FOR 4.49!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-18"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "olejek eukaliptusowy",
+        "ekstrakt z mięty"
+      ],
+      "rule": "Osoby z cerą bardzo wrażliwą powinny zachować ostrożność przy produktach zawierających olejek eukaliptusowy i miętę.",
+      "why": "Składniki te mogą potencjalnie wywołać podrażnienie lub pieczenie skóry reaktywnej.",
+      "timestamp": "00:43",
+      "video_id": "0BM0A4fy0Mg",
+      "video_title": "ACTION - GREAT PRODUCT FOR 4.49!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-18"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "kofeina",
+        "Acetyl Tetrapeptide-3"
+      ],
+      "rule": "Kofeina bardzo dobrze współdziała z peptydem Acetyl Tetrapeptide-3 w stymulacji mieszków włosowych.",
+      "why": "Połączenie tych substancji pobudza mikrokrążenie, uruchamia kontakt okołomieszkowy oraz regeneruje mikrobiom skóry głowy.",
+      "timestamp": "06:54",
+      "video_id": "D7t0TNKsM4k",
+      "video_title": "THIS HAIR SHAMPOO IS LIKE NO OTHER",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-18"
     }
   ],
   "routines": [
@@ -25366,6 +25436,39 @@
       "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-17"
+    },
+    {
+      "problem": "odwodnienie, utrata blasku, potrzeba nawilżenia",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "nałożenie maski w płacie na oczyszczoną skórę",
+        "pozostawienie maski na około 8 minut",
+        "zdjęcie maski",
+        "nałożenie serum",
+        "nałożenie kremu w celu domknięcia pielęgnacji (lub sam krem bezpośrednio po masce)"
+      ],
+      "notes": "Nie należy trzymać maski zbyt długo – 8 minut w zupełności wystarczy do uzyskania efektu nawilżenia i glow.",
+      "timestamp": "09:20",
+      "video_id": "0BM0A4fy0Mg",
+      "video_title": "ACTION - GREAT PRODUCT FOR 4.49!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-18"
+    },
+    {
+      "problem": "dokładne oczyszczenie skóry głowy i pobudzenie wzrostu włosów",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "Pierwsze mycie skóry głowy i natychmiastowe spłukanie szamponu",
+        "Drugie mycie – spienienie szamponu i pozostawienie go na skórze głowy na 1 do 1,5 minuty",
+        "Dokładne spłukanie piany",
+        "Aplikacja wcierek do skóry głowy"
+      ],
+      "notes": "Po 1-1,5 minuty odczuwalne jest przyjemne rozgrzanie skóry głowy; po takim myciu wcierki wchłaniają się znacznie efektywniej.",
+      "timestamp": "08:52",
+      "video_id": "D7t0TNKsM4k",
+      "video_title": "THIS HAIR SHAMPOO IS LIKE NO OTHER",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-18"
     }
   ],
   "tips": [
@@ -42081,6 +42184,42 @@
       "video_title": "BIEDRONKA❗️- COSMETICS SO GOOD YOU'LL WANT TO BUY THEM ALL!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-17"
+    },
+    {
+      "topic": "Reakcja skóry wrażliwej na olejki eteryczne",
+      "tip": "Jeżeli po nałożeniu maski z zawartością olejku eukaliptusowego lub mięty skóra zacznie piec, należy ją natychmiast zdjąć i zmyć.",
+      "timestamp": "00:43",
+      "video_id": "0BM0A4fy0Mg",
+      "video_title": "ACTION - GREAT PRODUCT FOR 4.49!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-18"
+    },
+    {
+      "topic": "Niskie stężenia olejków eterycznych w kosmetykach",
+      "tip": "Niewielkie stężenie olejku eukaliptusowego w masce jest bezpieczniejsze dla bariery naskórkowej, a jednocześnie zachowuje działanie przeciwbakteryjne bez wywoływania silnych podrażnień.",
+      "timestamp": "04:35",
+      "video_id": "0BM0A4fy0Mg",
+      "video_title": "ACTION - GREAT PRODUCT FOR 4.49!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-18"
+    },
+    {
+      "topic": "Czas działania kofeiny na skórze głowy",
+      "tip": "Kofeina nie wymaga trzymania na głowie przez 40-60 minut; badania wykazują, że wystarczy od 1 do 3 minut kontaktu ze skórą głowy, aby pobudzić mikrokrążenie i stymulować mieszek włosowy.",
+      "timestamp": "05:22",
+      "video_id": "D7t0TNKsM4k",
+      "video_title": "THIS HAIR SHAMPOO IS LIKE NO OTHER",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-18"
+    },
+    {
+      "topic": "Ostrożność przy bardzo wrażliwej skórze głowy",
+      "tip": "Przy bardzo reaktywnej i wrażliwej skórze głowy należy zachować ostrożność, ponieważ produkt może wywołać przejściowe zaczerwienienie.",
+      "timestamp": "03:11",
+      "video_id": "D7t0TNKsM4k",
+      "video_title": "THIS HAIR SHAMPOO IS LIKE NO OTHER",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-18"
     }
   ]
 }
