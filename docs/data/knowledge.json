@@ -15255,6 +15255,48 @@
       "video_title": "THIS HAIR SHAMPOO IS LIKE NO OTHER",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-18"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "Płatki tonizujące Honey Glaze",
+        "peptydy miedzi",
+        "ceramidy",
+        "ektoina"
+      ],
+      "rule": "Płatki tonizujące można bez przeszkód łączyć z peptydami, ceramidami czy ektoiną.",
+      "why": "Połączenie to świetnie podbija efekt 'glow' i wzmacnia regenerację skóry.",
+      "timestamp": "04:47",
+      "video_id": "yBwemlaRk58",
+      "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-19"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "produkty pszczele (miód, propolis, mleczko pszczele)"
+      ],
+      "rule": "Unikać stosowania w przypadku alergii na produkty pszczele.",
+      "why": "Mogą wywołać reakcję alergiczną u osób uczulonych.",
+      "timestamp": "01:31",
+      "video_id": "yBwemlaRk58",
+      "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-19"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "Phenoxyethanol"
+      ],
+      "rule": "Kobiety w ciąży oraz karmiące piersią nie powinny stosować produktów zawierających ten składnik.",
+      "why": "Składnik niezalecany dla kobiet ciężarnych i karmiących ze względów bezpieczeństwa.",
+      "timestamp": "04:23",
+      "video_id": "yBwemlaRk58",
+      "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-19"
     }
   ],
   "routines": [
@@ -25469,6 +25511,38 @@
       "video_title": "THIS HAIR SHAMPOO IS LIKE NO OTHER",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-18"
+    },
+    {
+      "problem": "suche partie twarzy / odwodnienie",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "Przyłożenie płatka tonizującego na przesuszony obszar na 3 minuty jako kompres",
+        "Zdjęcie płatka",
+        "Aplikacja serum",
+        "Aplikacja kremu"
+      ],
+      "notes": "Pozwala to mocno zregenerować i zrewitalizować przesuszone miejsca.",
+      "timestamp": "04:59",
+      "video_id": "yBwemlaRk58",
+      "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-19"
+    },
+    {
+      "problem": "sucha i poszarzała skóra pod oczami",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "Przecięcie płatka na pół",
+        "Nałożenie połówek pod oczy na 8 minut (omijając ruchomą powiekę)",
+        "Zdjęcie płatków",
+        "Aplikacja serum, kremu do twarzy lub kremu pod oczy"
+      ],
+      "notes": "Można stosować codziennie; silnie rozjaśnia, nawilża i rozświetla okolicę oka.",
+      "timestamp": "05:50",
+      "video_id": "yBwemlaRk58",
+      "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-19"
     }
   ],
   "tips": [
@@ -42220,6 +42294,24 @@
       "video_title": "THIS HAIR SHAMPOO IS LIKE NO OTHER",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-18"
+    },
+    {
+      "topic": "Ekonomiczne użycie płatków pod oczy",
+      "tip": "Aby zaoszczędzić produkt, przetnij jeden okrągły płatek nożyczkami na pół i nałóż połówki pod oczy na około 8 minut.",
+      "timestamp": "05:50",
+      "video_id": "yBwemlaRk58",
+      "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-19"
+    },
+    {
+      "topic": "Sposób aplikacji toniku w płatku na twarz",
+      "tip": "Nie pocieraj skóry płatkiem, aby nie uszkodzić bariery hydrolipidowej. Zamiast tego delikatnie wklepuj/stempluj nim esencję w skórę twarzy.",
+      "timestamp": "05:18",
+      "video_id": "yBwemlaRk58",
+      "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-19"
     }
   ]
 }

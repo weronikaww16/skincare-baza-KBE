@@ -27314,6 +27314,76 @@
     "conflict": false
   },
   {
+    "key": "bielenda honey glaze cudowny tonik",
+    "brand": "Bielenda",
+    "name": "Honey Glaze Cudowny tonik",
+    "category": "tonik",
+    "ingredients": [
+      "Acrylates"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Obecność akrylanów w składzie.",
+        "video_id": "yBwemlaRk58",
+        "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-19",
+        "timestamp": "07:34"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "bielenda honey glaze krem pod oczy",
+    "brand": "Bielenda",
+    "name": "Honey Glaze Krem pod oczy",
+    "category": "krem",
+    "ingredients": [],
+    "for": [
+      "skóra pod oczami"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Jeden z zaledwie dwóch produktów z serii Honey Glaze o dobrym składzie; świetnie uzupełnia działanie płatków.",
+        "video_id": "yBwemlaRk58",
+        "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-19",
+        "timestamp": "06:51"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "bielenda honey glaze multibalsam",
+    "brand": "Bielenda",
+    "name": "Honey Glaze Multibalsam",
+    "category": "krem",
+    "ingredients": [
+      "Paraffinum Liquidum",
+      "akrylany"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Niepożądane składniki w składzie, w tym akrylany oraz ciekła parafina.",
+        "video_id": "yBwemlaRk58",
+        "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-19",
+        "timestamp": "07:38"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "bielenda honey glaze odzywczy krem pod oczy",
     "brand": "Bielenda",
     "name": "Honey Glaze Odżywczy krem pod oczy",
@@ -27365,6 +27435,7 @@
     "name": "Honey Glaze Pianka do demakijażu",
     "category": "pianka do demakijażu",
     "ingredients": [
+      "Tetrasodium EDTA",
       "Trisodium EDTA",
       "akrylany"
     ],
@@ -27378,6 +27449,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-12-12",
         "timestamp": "01:25"
+      },
+      {
+        "verdict": "odradzany",
+        "reason": "Obecność tetrasodium EDTA w składzie.",
+        "video_id": "yBwemlaRk58",
+        "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-19",
+        "timestamp": "07:29"
       }
     ],
     "verdict": "odradzany",
@@ -27399,6 +27479,41 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-12-12",
         "timestamp": "02:02"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "bielenda honey glaze regenerujaco nawilzajace patki tonizujace",
+    "brand": "Bielenda",
+    "name": "Honey Glaze Regenerująco-nawilżające płatki tonizujące",
+    "category": "tonik",
+    "ingredients": [
+      "cholesterol",
+      "ekstrakt z pyłku pszczelego",
+      "gliceryna",
+      "hydrolizowane proteiny mleczne",
+      "kompleks ceramidów (Ceramide NP, NS, EOP, AP)",
+      "miód",
+      "mleczko pszczele (Royal Jelly)",
+      "trehaloza"
+    ],
+    "for": [
+      "odwodniona skóra",
+      "skóra pod oczami",
+      "sucha skóra",
+      "uszkodzona bariera hydrolipidowa"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny, bogaty skład odbudowujący barierę hydrolipidową, silnie nawilżający i rozświetlający; produkt wielofunkcyjny, doskonały także jako płatki pod oczy.",
+        "video_id": "yBwemlaRk58",
+        "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-19",
+        "timestamp": "01:00"
       }
     ],
     "verdict": "polecany",
