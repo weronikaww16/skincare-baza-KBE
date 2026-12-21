@@ -10711,5 +10711,13 @@
     "date": "2026-12-19",
     "status": "done",
     "summary": "Film przedstawia recenzję i szczegółową analizę składu płatków tonizujących z serii Honey Glaze marki Bielenda. Autor omawia ich wszechstronne zastosowanie na twarz oraz pod oczy, a także zestawia je z innymi kosmetykami z tej samej linii, z których większość odradza ze względu na gorsze składy."
+  },
+  "kDZOA5Y5_hg": {
+    "title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+    "channel": "Kacper Skin Ekspert",
+    "date": "2026-12-20",
+    "attempts": 1,
+    "status": "failed",
+    "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=900)"
   }
 }
