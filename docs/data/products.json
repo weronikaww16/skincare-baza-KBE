@@ -52671,6 +52671,56 @@
     "conflict": false
   },
   {
+    "key": "dr irena eris hermonic fill repair night cream rich",
+    "brand": "Dr Irena Eris (Hérmonic)",
+    "name": "Fill & Repair Night Cream Rich",
+    "category": "krem",
+    "ingredients": [
+      "kompleks antyoksydacyjny",
+      "składniki stymulujące kolagen, elastynę, kwas hialuronowy i fibroblasty"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "podrażnienia",
+      "skóra wymagająca regeneracji i odnowy",
+      "zmarszczki"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Zaawansowany technologicznie krem na noc; silnie regeneruje, wymiata wolne rodniki, stymuluje odnowę komórkową, dobrze się wchłania i nie pozostawia tłustej mazi.",
+        "video_id": "tazU5nUWYOM",
+        "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-21",
+        "timestamp": "08:44"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "dr irena eris hermonic kremy na dzien z serii hermonic",
+    "brand": "Dr Irena Eris (Hérmonic)",
+    "name": "Kremy na dzień z serii Hérmonic",
+    "category": "krem",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Autor ocenia ich skład jako bardzo zły ('przeokropny skład').",
+        "video_id": "tazU5nUWYOM",
+        "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-21",
+        "timestamp": "08:41"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "dr ceuracle vegan kombucha tea essence in gel mask",
     "brand": "Dr. Ceuracle",
     "name": "Vegan Kombucha Tea Essence in Gel Mask",
@@ -61433,6 +61483,27 @@
     "conflict": false
   },
   {
+    "key": "fluff balsamy musy i smietanki do ciaa w tym matcha latte",
+    "brand": "Fluff",
+    "name": "Balsamy, musy i śmietanki do ciała (w tym Matcha Latte)",
+    "category": "balsam do ciała",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "neutralny",
+        "reason": "Produkty są wycofywane z asortymentu drogerii i trafiają na wyprzedaż",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "06:00"
+      }
+    ],
+    "verdict": "neutralny",
+    "conflict": false
+  },
+  {
     "key": "fluff banana bliss",
     "brand": "Fluff",
     "name": "Banana Bliss",
@@ -66537,6 +66608,75 @@
     "conflict": false
   },
   {
+    "key": "hairmate after dark gold dust puder",
+    "brand": "Hairmate",
+    "name": "After Dark Gold Dust Puder",
+    "category": "puder do włosów",
+    "ingredients": [
+      "drobinki"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Jedyny produkt z serii o dobrym, czystym składzie bez niepożądanych dodatków",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "04:14"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "hairmate after dark olejki",
+    "brand": "Hairmate",
+    "name": "After Dark Olejki",
+    "category": "olejek do włosów",
+    "ingredients": [
+      "akrylany"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Zawierają akrylany w składzie",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "04:38"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "hairmate after dark stick sztyfty",
+    "brand": "Hairmate",
+    "name": "After Dark Stick / sztyfty",
+    "category": "sztyft do stylizacji włosów",
+    "ingredients": [
+      "PVP"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Zawierają PVP w składzie",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "04:34"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "hairmate checkmate",
     "brand": "HAIRMATE",
     "name": "CHECKMATE",
@@ -69892,6 +70032,51 @@
       }
     ],
     "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "huum pudry do kapieli",
+    "brand": "Huum",
+    "name": "Pudry do kąpieli",
+    "category": "puder do kąpieli",
+    "ingredients": [],
+    "for": [
+      "relaks",
+      "sucha skóra"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Fenomenalne działanie, silnie nawilżają i pielęgnują skórę (efekt nawilżenia zostaje nawet po umyciu żelem pod prysznicem), relaksujące, pięknie pachną",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "01:56"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "huum zele pod prysznic",
+    "brand": "Huum",
+    "name": "Żele pod prysznic",
+    "category": "żel do mycia",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Nie wysuszają skóry, mają przepiękne zapachy, proste minimalistyczne składy i są wydajne; dostępne na wyprzedaży",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "00:51"
+      }
+    ],
+    "verdict": "polecany",
     "conflict": false
   },
   {
@@ -80779,6 +80964,33 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-30",
         "timestamp": "08:44"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "isana pure pianka do mycia twarzy",
+    "brand": "Isana",
+    "name": "Pure Pianka do mycia twarzy",
+    "category": "pianka do mycia twarzy",
+    "ingredients": [
+      "niacynamid",
+      "pantenol"
+    ],
+    "for": [
+      "każdy rodzaj skóry",
+      "skóra wrażliwa"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Skład pozostał bez zmian, nie uległ pogorszeniu, zmianie uległo jedynie opakowanie (butelka stała się szersza)",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "00:08"
       }
     ],
     "verdict": "polecany",
@@ -113820,6 +114032,36 @@
     "conflict": false
   },
   {
+    "key": "miya cosmetics myageblocker odzywczy krem regenerujacy",
+    "brand": "Miya Cosmetics",
+    "name": "myAGEblocker Odżywczy krem regenerujący",
+    "category": "krem",
+    "ingredients": [
+      "egzosomy",
+      "kompleks antyoksydacyjny",
+      "kompleks peptydów"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "oznaki zmęczenia",
+      "szary koloryt",
+      "zmarszczki"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Zawiera innowacyjne egzosomy i peptydy; silnie regeneruje, chroni przed wolnymi rodnikami, wyrównuje koloryt i dodaje blasku bez zapychania porów.",
+        "video_id": "tazU5nUWYOM",
+        "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-21",
+        "timestamp": "05:35"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "miya cosmetics mybbbalm witaminowy krem bb spf 30",
     "brand": "Miya Cosmetics",
     "name": "myBBbalm Witaminowy krem BB SPF 30",
@@ -113871,6 +114113,66 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-27",
         "timestamp": "03:42"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "miya cosmetics myenergizer krem z witamina c redukujacy slady zmeczenia",
+    "brand": "Miya Cosmetics",
+    "name": "myENERGIZER Krem z witaminą C redukujący ślady zmęczenia",
+    "category": "krem do twarzy",
+    "ingredients": [
+      "ekstrakt z ananasa",
+      "ekstrakt z matchy i kurkumy",
+      "trawa cytrynowa",
+      "witamina C (Ethyl Ascorbic Acid)",
+      "witamina E"
+    ],
+    "for": [
+      "skóra zmęczona",
+      "szary koloryt"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo dobrze rozświetla skórę, szybko redukuje oznaki zmęczenia i poprawia koloryt, jednak zostaje wycofany ze sprzedaży",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "07:38"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "miya cosmetics myeyehero nawilzajacy krem pod oczy",
+    "brand": "Miya Cosmetics",
+    "name": "myEYEhero Nawilżający krem pod oczy",
+    "category": "krem pod oczy",
+    "ingredients": [
+      "kofeina",
+      "masło shea",
+      "witamina B5",
+      "witamina E",
+      "wyciąg z kwiatów jeżówki elektrycznej"
+    ],
+    "for": [
+      "cienie pod oczami",
+      "opuchnięcia"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bezpieczny, dobry, podstawowy krem pod oczy dający lekkie rozświetlenie i nawilżenie, obecny na rynku od lat; produkt wycofywany na wyprzedaży",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "06:56"
       }
     ],
     "verdict": "polecany",
@@ -114018,7 +114320,9 @@
       "dipeptyd",
       "dipeptyd (Dipeptide Diaminobutyroyl Benzylamide Diacetate)",
       "kwas GABA (Aminobutyric Acid)",
+      "kwas GABA (kwas gamma-aminomasłowy)",
       "metylopropanediol",
+      "neuropeptydy",
       "witamina E"
     ],
     "for": [
@@ -114027,7 +114331,8 @@
       "utrata elastyczności",
       "z wyjątkiem kobiet w ciąży i karmiących",
       "zmarszczki",
-      "zmarszczki mimiczne"
+      "zmarszczki mimiczne",
+      "zmarszczki mimiczne i utrwalone"
     ],
     "mentions": [
       {
@@ -114047,6 +114352,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-29",
         "timestamp": "10:28"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo silne działanie przeciwzmarszczkowe i rozkurczające zmarszczki mimiczne dzięki neuropeptydom i kwasowi GABA (nieodpowiedni w ciąży, podczas laktacji oraz dla bardzo wrażliwej cery).",
+        "video_id": "tazU5nUWYOM",
+        "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-21",
+        "timestamp": "04:32"
       }
     ],
     "verdict": "polecany",
@@ -122857,6 +123171,55 @@
     "conflict": false
   },
   {
+    "key": "neboa olejek silikonowy z drobinkami golden glow",
+    "brand": "Neboa",
+    "name": "Olejek silikonowy z drobinkami Golden Glow",
+    "category": "olejek do włosów",
+    "ingredients": [
+      "drobinki",
+      "silikony"
+    ],
+    "for": [
+      "końcówki włosów"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Jedyny produkt z nowej serii Golden Glow o dobrym składzie",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "03:36"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "neboa perfumy do wosow",
+    "brand": "Neboa",
+    "name": "Perfumy do włosów",
+    "category": "perfumy do włosów",
+    "ingredients": [
+      "alkohol"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "neutralny",
+        "reason": "Są na bazie alkoholu, więc nie nadają się bezpośrednio na włosy ani skórę, ale ładnie pachną i można ich bezpiecznie używać do spryskiwania ubrań",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "03:13"
+      }
+    ],
+    "verdict": "neutralny",
+    "conflict": false
+  },
+  {
     "key": "neboa phyto keratin glow odzywka wygadzajaca",
     "brand": "Neboa",
     "name": "Phyto Keratin Glow odżywka wygładzająca",
@@ -122983,6 +123346,29 @@
       }
     ],
     "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "neboa seria do wosow golden glow szampon spray",
+    "brand": "Neboa",
+    "name": "Seria do włosów Golden Glow (szampon, spray)",
+    "category": "szampon / spray do włosów",
+    "ingredients": [
+      "akrylany"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Zawierają w składzie akrylany (tragedia składowa mimo ładnego wyglądu)",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "03:30"
+      }
+    ],
+    "verdict": "odradzany",
     "conflict": false
   },
   {
@@ -156703,6 +157089,35 @@
     "conflict": false
   },
   {
+    "key": "topa dermo men anti age skin barrier krem nawilzajacy 40 krem wzmacniajacy 50",
+    "brand": "Tołpa",
+    "name": "Dermo Men Anti Age & Skin Barrier (krem nawilżający 40+ / krem wzmacniający 50+)",
+    "category": "krem",
+    "ingredients": [
+      "kompleks antyoksydacyjny",
+      "torf tołpa"
+    ],
+    "for": [
+      "cera odwodniona",
+      "każdy typ skóry",
+      "osłabiona bariera naskórkowa",
+      "zmarszczki"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Lekkie, niekomedogenne formuły silnie regenerujące i odbudowujące barierę hydrolipidową; bogaty kompleks antyoksydacyjny wymiatający wolne rodniki; odpowiednie również dla kobiet (odradzane jedynie przy uczuleniu na torf).",
+        "video_id": "tazU5nUWYOM",
+        "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-21",
+        "timestamp": "02:25"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "topa dermo men porost wosow szampon",
     "brand": "Tołpa",
     "name": "Dermo Men Porost Włosów Szampon",
@@ -159388,6 +159803,30 @@
     "conflict": false
   },
   {
+    "key": "topa white on sensitive mineral white pasta do zebow",
+    "brand": "Tołpa",
+    "name": "White ON Sensitive & Mineral White pasta do zębów",
+    "category": "pasta do zębów",
+    "ingredients": [],
+    "for": [
+      "wrażliwe dziąsła",
+      "wrażliwe zęby"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo dobry skład: bez fluoru, SLS, parabenów i akrylanów; skutecznie doczyszcza zęby i jest odpowiednia dla wrażliwych zębów i dziąseł",
+        "video_id": "kDZOA5Y5_hg",
+        "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "08:29"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "topa wrinkle resist serum peptydowe",
     "brand": "Tołpa",
     "name": "Wrinkle Resist serum peptydowe",
@@ -161856,6 +162295,36 @@
     "conflict": false
   },
   {
+    "key": "uzdrovisco gardenia serum na gebokie zmarszczki krem pod oczy krem na dzien krem na noc",
+    "brand": "Uzdrovisco",
+    "name": "Gardenia (serum na głębokie zmarszczki, krem pod oczy, krem na dzień, krem na noc)",
+    "category": "serum / krem",
+    "ingredients": [
+      "ekstrakt z gardenii",
+      "kompleks peptydowy",
+      "stymulatory 20 kolagenów"
+    ],
+    "for": [
+      "cera dojrzała i wrażliwa",
+      "skóra potrzebująca regeneracji",
+      "utrata jędrności",
+      "zmarszczki"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Zaawansowana technologicznie seria ze stymulatorami kolagenu i silnym antyoksydantem zmiatającym wolne rodniki; intensywnie nawilża i regeneruje skórę (uwaga jedynie przy alergiach na wyciągi roślinne).",
+        "video_id": "tazU5nUWYOM",
+        "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-21",
+        "timestamp": "00:15"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "uzdrovisco gardenia krem kolagenowy na zmarszczki na dzien",
     "brand": "Uzdrovisco",
     "name": "Gardenia - Krem kolagenowy na zmarszczki na dzień",
@@ -162733,6 +163202,33 @@
     "conflict": false
   },
   {
+    "key": "uzdrovisco peonia maska",
+    "brand": "Uzdrovisco",
+    "name": "Peonia Maska",
+    "category": "maska",
+    "ingredients": [
+      "retinaldehyd"
+    ],
+    "for": [
+      "początek kuracji przeciwstarzeniowej",
+      "zmarszczki",
+      "złuszczanie skóry"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetna opcja wprowadzająca do złuszczania i odnowy skóry dla osób obawiających się kwasów i tradycyjnych retinoidów; zawiera aktywny retinaldehyd.",
+        "video_id": "tazU5nUWYOM",
+        "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-21",
+        "timestamp": "07:18"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "uzdrovisco peonia maska przeciwzmarszczkowa i wygadzajaca",
     "brand": "Uzdrovisco",
     "name": "Peonia Maska przeciwzmarszczkowa i wygładzająca",
@@ -163371,6 +163867,35 @@
     "conflict": false
   },
   {
+    "key": "uzdrovisco roza 50 60 krem ceramidowy wygadzajacy na zmarszczki na dzien i na noc",
+    "brand": "Uzdrovisco",
+    "name": "Róża 50+ / 60+ Krem ceramidowy wygładzający / na zmarszczki na dzień i na noc",
+    "category": "krem",
+    "ingredients": [
+      "7 ceramidów",
+      "bio-stymulator młodości",
+      "ekstrakt z róży"
+    ],
+    "for": [
+      "cera dojrzała i sucha",
+      "zaburzona bariera hydrolipidowa",
+      "zmarszczki"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Skutecznie odbudowuje zaburzoną barierę hydrolipidową, stymuluje produkcję kolagenu, elastyny i fibroblastów oraz łagodzi skórę.",
+        "video_id": "tazU5nUWYOM",
+        "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-21",
+        "timestamp": "01:21"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "uzdrovisco seria z retinalem",
     "brand": "Uzdrovisco",
     "name": "Seria z retinalem",
@@ -163617,6 +164142,7 @@
       "lecytyna",
       "masło shea",
       "neuro-peptyd BTX",
+      "neuro-peptydy BTX",
       "neuropeptydy BTX",
       "nici napinające",
       "olej ze słodkich migdałów",
@@ -163628,11 +164154,14 @@
       "cera dojrzała",
       "cera wrażliwa",
       "każdy typ skóry",
+      "nierówna faktura skóry",
       "skóra dojrzała",
       "skóra problematyczna",
       "skóra trądzikowa",
       "skóra tłusta",
-      "skóra wrażliwa"
+      "skóra wrażliwa",
+      "utrata jędrności",
+      "zmarszczki"
     ],
     "mentions": [
       {
@@ -163652,6 +164181,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-12-05",
         "timestamp": "06:55"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Zaawansowana formuła z egzosomami i neuropeptydami BTX dająca efekt liftingu i wyrównania struktury skóry; całoroczna, może być stosowana na noc jako krem.",
+        "video_id": "tazU5nUWYOM",
+        "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-21",
+        "timestamp": "06:49"
       }
     ],
     "verdict": "polecany",

@@ -15297,6 +15297,104 @@
       "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-19"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Ethyl Ascorbic Acid (pochodna witaminy C)",
+        "peptydy"
+      ],
+      "rule": "Nie należy łączyć kremu z Ethyl Ascorbic Acid z peptydami w jednej rutynie pielęgnacyjnej",
+      "why": "Forma ta nie łączy się z żadnymi peptydami w jednej rutynie",
+      "timestamp": "07:41",
+      "video_id": "kDZOA5Y5_hg",
+      "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-22"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Uzdrovisco seria Róża",
+        "witamina C (inna niż tetraizopalmitynian askorbylu)"
+      ],
+      "rule": "Nie łączyć produktów z serii Uzdrovisco Róża z formami witaminy C innymi niż tetraizopalmitynian askorbylu.",
+      "why": "Formy kwasowe witaminy C mogą wchodzić w niepożądane interakcje ze składnikami aktywnymi i peptydami.",
+      "timestamp": "02:12",
+      "video_id": "tazU5nUWYOM",
+      "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-21"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Tołpa Dermo Men Anti Age",
+        "witamina C (inna niż tetraizopalmitynian askorbylu)"
+      ],
+      "rule": "Nie łączyć kremów Tołpa Men z witaminą C w innej postaci niż tetraizopalmitynian askorbylu.",
+      "why": "Tetraizopalmitynian askorbylu to jedyna forma witaminy C, która nie destabilizuje peptydów obecnych w formule.",
+      "timestamp": "03:17",
+      "video_id": "tazU5nUWYOM",
+      "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-21"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "kwas GABA (kwas gamma-aminomasłowy)",
+        "ciąża i laktacja"
+      ],
+      "rule": "Krem Miya neuroNIGHT jest bezwzględnie zakazany dla kobiet w ciąży i karmiących piersią.",
+      "why": "Produkt zawiera kwas gamma-aminomasłowy (neuroprzekaźnik GABA).",
+      "timestamp": "04:42",
+      "video_id": "tazU5nUWYOM",
+      "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-21"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Miya neuroNIGHT",
+        "witamina C (inna niż tetraizopalmitynian askorbylu)"
+      ],
+      "rule": "Nie łączyć kremu neuroNIGHT z witaminą C inną niż tetraizopalmitynian askorbylu.",
+      "why": "Tetraizopalmitynian askorbylu jako jedyna forma witaminy C nie wchodzi w negatywną interakcję z zawartymi w kremie peptydami.",
+      "timestamp": "05:22",
+      "video_id": "tazU5nUWYOM",
+      "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-21"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Uzdrovisco Maska Tuberoza",
+        "witamina C (inna niż tetraizopalmitynian askorbylu)"
+      ],
+      "rule": "Nie stosować maski Tuberoza równolegle z witaminą C inną niż forma tetra.",
+      "why": "Inne formy witaminy C mogą doprowadzić do destabilizacji neuropeptydów i wywołać reakcję krzyżowo-kontaktową.",
+      "timestamp": "07:49",
+      "video_id": "tazU5nUWYOM",
+      "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-21"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Uzdrovisco Maska Peonia",
+        "kwasy złuszczające, peelingi, inne retinoidy"
+      ],
+      "rule": "W trakcie kuracji maską Peonia bezwzględnie nie wolno stosować kwasów, peelingów (mechanicznych i enzymatycznych) ani innych retinoidów.",
+      "why": "Maska zawiera aktywny retinaldehyd – jednoczesne złuszczanie innymi silnymi substancjami grozi silnym podrażnieniem skóry.",
+      "timestamp": "07:20",
+      "video_id": "tazU5nUWYOM",
+      "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-21"
     }
   ],
   "routines": [
@@ -25543,6 +25641,22 @@
       "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-19"
+    },
+    {
+      "problem": "złuszczanie naskórka i odnowa skóry dojrzałej / ze zmarszczkami",
+      "time_of_day": "wieczór",
+      "steps": [
+        "Oczyścić dokładnie skórę twarzy",
+        "Nałożyć maskę Uzdrovisco Peonia solo (bez nakładania wcześniej toniku ani serum)",
+        "Stosować aplikację przez 3 noce z rzędu w tygodniu",
+        "Rano każdorazowo nałożyć krem z filtrem SPF 50"
+      ],
+      "notes": "Kurację przeprowadzać wyłącznie w sezonie od września do końca kwietnia. Całkowity zakaz stosowania innych peelingów i kwasów w trakcie używania maski.",
+      "timestamp": "07:58",
+      "video_id": "tazU5nUWYOM",
+      "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-21"
     }
   ],
   "tips": [
@@ -42312,6 +42426,60 @@
       "video_title": "ROSSMANN - GOLD THAT WORKS AFTER JUST 1 USE!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-19"
+    },
+    {
+      "topic": "Wycofywanie i przeceny w Rossmannie",
+      "tip": "Wyprzedaże i wycofywanie serii nie pojawiają się we wszystkich sklepach jednocześnie – zależy to od planogramu danego lokalu, jego wielkości i terminów rotacji towaru.",
+      "timestamp": "06:26",
+      "video_id": "kDZOA5Y5_hg",
+      "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-22"
+    },
+    {
+      "topic": "Perfumy z alkoholem",
+      "tip": "Perfumowanych mgiełek z alkoholem nie należy aplikować bezpośrednio na skórę ani na włosy (ze względu na ryzyko wysuszenia), można natomiast bezpiecznie psikać nimi ubrania.",
+      "timestamp": "03:17",
+      "video_id": "kDZOA5Y5_hg",
+      "video_title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-22"
+    },
+    {
+      "topic": "Bariera hydrolipidowa",
+      "tip": "Bez prawidłowo odbudowanej bariery hydrolipidowej skóra nigdy nie osiągnie optymalnego nawodnienia ani redukcji zmarszczek, niezależnie od stosowanej pielęgnacji przeciwstarzeniowej.",
+      "timestamp": "01:35",
+      "video_id": "tazU5nUWYOM",
+      "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-21"
+    },
+    {
+      "topic": "Kosmetyki męskie i podział wiekowy",
+      "tip": "Kosmetyki z oznaczeniem 'men' oraz etykietami wieku (np. 40+, 50+) to chwyt marketingowy – skóra nie zna płci ani metryki, a produkty należy dobierać wyłącznie pod kątem jej aktualnych potrzeb.",
+      "timestamp": "02:25",
+      "video_id": "tazU5nUWYOM",
+      "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-21"
+    },
+    {
+      "topic": "Skóra odwodniona i lekka konsystencja kremu",
+      "tip": "W przypadku bardzo suchej i odwodnionej cery, na lekki krem przeciwzmarszczkowy można dołożyć dodatkowy produkt okluzyjny, aby zabezpieczyć nawilżenie.",
+      "timestamp": "03:57",
+      "video_id": "tazU5nUWYOM",
+      "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-21"
+    },
+    {
+      "topic": "Złuszczanie a skuteczność kosmetyków",
+      "tip": "Regularne złuszczanie skóry jest kluczowe – bez usunięcia martwych komórek naskórka składniki aktywne z kremów nie wnikną w głąb skóry i mogą przyczyniać się do powstawania zaskórników.",
+      "timestamp": "06:27",
+      "video_id": "tazU5nUWYOM",
+      "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-21"
     }
   ]
 }

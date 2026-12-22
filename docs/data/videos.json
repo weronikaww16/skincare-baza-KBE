@@ -10715,9 +10715,15 @@
   "kDZOA5Y5_hg": {
     "title": "ROSSMANN - WHAT’S WORTH BUYING AND WHAT’S NOT?",
     "channel": "Kacper Skin Ekspert",
-    "date": "2026-12-20",
-    "attempts": 1,
-    "status": "failed",
-    "error": "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=900)"
+    "date": "2026-12-22",
+    "status": "done",
+    "summary": "Autor przedstawia przegląd kosmetyków dostępnych w drogerii Rossmann, w tym produkty wyprzedawane i nowości. Ocenia ich składy, formuły oraz omawia wycofywane serie i bestsellery pod kątem bezpieczeństwa i skuteczności składników."
+  },
+  "tazU5nUWYOM": {
+    "title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
+    "channel": "Kacper Skin Ekspert",
+    "date": "2026-12-21",
+    "status": "done",
+    "summary": "Film przedstawia zaawansowane technologicznie kosmetyki przeciwstarzeniowe (anti-aging) dostępne w drogeriach Rossmann. Autor omawia produkty marek Uzdrovisco, Tołpa, Miya Cosmetics oraz Dr Irena Eris (Hérmonic), wskazując ich wpływ na syntezę kolagenu, barierę hydrolipidową i redukcję zmarszczek oraz podając zasady łączenia ich z innymi składnikami aktywnymi."
   }
 }
