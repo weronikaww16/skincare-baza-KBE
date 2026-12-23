@@ -15395,6 +15395,20 @@
       "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-21"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Disodium EDTA",
+        "Peptydy miedziowe"
+      ],
+      "rule": "Nie należy łączyć produktów zawierających Disodium EDTA z peptydami miedziowymi w jednej rutynie pielęgnacyjnej.",
+      "why": "Disodium EDTA jest chelatorem, który neutralizuje działanie jonów miedzi zawartych w peptydach miedziowych (z innymi peptydami można łączyć).",
+      "timestamp": "05:44",
+      "video_id": "F9fDMgjp3lM",
+      "video_title": "DINO❗️- YOU NEED TO RUN TO THE STORE FOR THIS MIRACLE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-23"
     }
   ],
   "routines": [
@@ -25657,6 +25671,22 @@
       "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-21"
+    },
+    {
+      "problem": "suchość, cienie, zmarszczki i utrata jędrności pod oczami",
+      "time_of_day": "rano",
+      "steps": [
+        "Nałożenie płatków hydrożelowych na oczyszczoną skórę pod oczami na maksymalnie 8 minut",
+        "Zdjęcie płatków, gdy są jeszcze wilgotne",
+        "Wklepanie pozostałości esencji w skórę wokół oczu",
+        "Nałożenie serum i kremu pod oczy lub samego kremu pod oczy w celu domknięcia nawilżenia"
+      ],
+      "notes": "Nie należy trzymać płatków dłużej niż 8 minut, aby nie dopuścić do ich wyschnięcia.",
+      "timestamp": "08:04",
+      "video_id": "F9fDMgjp3lM",
+      "video_title": "DINO❗️- YOU NEED TO RUN TO THE STORE FOR THIS MIRACLE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-23"
     }
   ],
   "tips": [
@@ -42480,6 +42510,33 @@
       "video_title": "ROSSMANN - WHAT TO BUY FOR WRINKLES?",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-21"
+    },
+    {
+      "topic": "Czas trzymania płatków pod oczy",
+      "tip": "Płatki hydrożelowe należy trzymać maksymalnie 8 minut i zdejmować je, gdy są jeszcze mokre. Zbyt długie trzymanie sprawia, że wysychające płatki odparowują wilgoć i zaczynają wyciągać wodę z naskórka, powodując odwodnienie.",
+      "timestamp": "07:51",
+      "video_id": "F9fDMgjp3lM",
+      "video_title": "DINO❗️- YOU NEED TO RUN TO THE STORE FOR THIS MIRACLE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-23"
+    },
+    {
+      "topic": "Aplikacja płatków na inne obszary twarzy",
+      "tip": "Płatki nawilżające z aminokwasami można nakładać nie tylko pod oczy, ale także na czoło lub bruzdy nosowo-wargowe na 8 minut w celu wygładzenia głębszych zmarszczek.",
+      "timestamp": "07:44",
+      "video_id": "F9fDMgjp3lM",
+      "video_title": "DINO❗️- YOU NEED TO RUN TO THE STORE FOR THIS MIRACLE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-23"
+    },
+    {
+      "topic": "stosowanie",
+      "tip": "Serum można stosować zarówno na dzień, jak i na noc.",
+      "timestamp": "02:19",
+      "video_id": "vnPXQLbWIEI",
+      "video_title": "RUN TO THE PHARMACY FOR THIS EFFECTIVE PRODUCT!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-22"
     }
   ]
 }

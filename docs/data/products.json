@@ -27341,7 +27341,9 @@
     "brand": "Bielenda",
     "name": "Honey Glaze Krem pod oczy",
     "category": "krem",
-    "ingredients": [],
+    "ingredients": [
+      "Miód"
+    ],
     "for": [
       "skóra pod oczami"
     ],
@@ -27354,6 +27356,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-12-19",
         "timestamp": "06:51"
+      },
+      {
+        "verdict": "neutralny",
+        "reason": "Użyty przez autora do zamknięcia pielęgnacji po aplikacji płatków pod oczy.",
+        "video_id": "F9fDMgjp3lM",
+        "video_title": "DINO❗️- YOU NEED TO RUN TO THE STORE FOR THIS MIRACLE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-23",
+        "timestamp": "09:32"
       }
     ],
     "verdict": "polecany",
@@ -54301,6 +54312,40 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-11-01",
         "timestamp": "10:59"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "enilome cbd serum regenerujace",
+    "brand": "Enilome",
+    "name": "CBD Serum Regenerujące",
+    "category": "serum",
+    "ingredients": [
+      "hialuronian sodu",
+      "kanabidiol",
+      "olej avocado",
+      "olej konopny",
+      "probityki",
+      "sok z jaconu"
+    ],
+    "for": [
+      "atopowa",
+      "podrażniona",
+      "przesuszona",
+      "skóra z zaburzoną barierą hydrolipidową",
+      "zaczerwieniona"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Genialne serum, które regeneruje, nawilża, wycisza podrażnienia, nie kosztuje dużo i ma świetny skład z CBD.",
+        "video_id": "vnPXQLbWIEI",
+        "video_title": "RUN TO THE PHARMACY FOR THIS EFFECTIVE PRODUCT!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-22",
+        "timestamp": "01:11"
       }
     ],
     "verdict": "polecany",
@@ -165003,6 +165048,87 @@
       }
     ],
     "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "verdenik pure calm hydrozelowe patki pod oczy",
+    "brand": "Verdenik",
+    "name": "Pure Calm Hydrożelowe płatki pod oczy",
+    "category": "maska",
+    "ingredients": [
+      "Alanina",
+      "Alantoina",
+      "Arginina",
+      "Aspartic Acid",
+      "Cysteina",
+      "Ekstrakt z lukrecji (Dipotassium Glycyrrhizate)",
+      "Fenyloalanina",
+      "Fruktoza",
+      "Gliceryna",
+      "Glicyna",
+      "Glukoza",
+      "Histydyna",
+      "Izoleucyna",
+      "Kwas glutaminowy",
+      "Kwas hialuronowy (Sodium Hyaluronate)",
+      "Leucyna",
+      "Lizyna",
+      "Maltoza",
+      "Metionina",
+      "Mocznik (Urea)",
+      "Prolina",
+      "Seryna",
+      "Sodium PCA",
+      "Sorbitol",
+      "Trehaloza",
+      "Treonina",
+      "Tryptofan",
+      "Tyrozyna",
+      "Walina"
+    ],
+    "for": [
+      "cienie i worki pod oczami",
+      "każdy typ skóry",
+      "skóra pozbawiona blasku",
+      "sucha skóra pod oczami",
+      "zaburzona bariera hydrolipidowa",
+      "zmarszczki i utrata jędrności"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Genialny, bogaty skład pełen aminokwasów, humektantów i składników regenerujących w bardzo niskiej cenie (15 zł); spektakularny efekt wygładzenia, nawilżenia i ukojenia skóry już po 8 minutach.",
+        "video_id": "F9fDMgjp3lM",
+        "video_title": "DINO❗️- YOU NEED TO RUN TO THE STORE FOR THIS MIRACLE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-23",
+        "timestamp": "01:16"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "verdenik rozowe patki pod oczy",
+    "brand": "Verdenik",
+    "name": "Różowe płatki pod oczy",
+    "category": "maska",
+    "ingredients": [
+      "Glukonolakton"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "neutralny",
+        "reason": "Autor wstrzymuje się z oceną do momentu weryfikacji stężenia glukonolaktonu i tego, czy produkt wykazuje działanie złuszczające.",
+        "video_id": "F9fDMgjp3lM",
+        "video_title": "DINO❗️- YOU NEED TO RUN TO THE STORE FOR THIS MIRACLE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-23",
+        "timestamp": "01:25"
+      }
+    ],
+    "verdict": "neutralny",
     "conflict": false
   },
   {
