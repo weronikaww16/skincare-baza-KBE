@@ -64560,15 +64560,32 @@
     "name": "krem z colostrum",
     "category": "krem",
     "ingredients": [
+      "alantoina",
       "colostrum",
       "decyl",
+      "hialuronian sodu",
       "kolagen",
+      "kolagen (soluble collagen)",
       "kwas hialuronowy",
-      "pentylen"
+      "mleko klaczy",
+      "olej ze słodkich migdałów",
+      "pantenol",
+      "pentylen",
+      "pentylene glycol",
+      "trioleina",
+      "witamina E (tocopheryl acetate)"
     ],
     "for": [
       "przebarwienia",
+      "skóra atopowa",
+      "skóra dojrzała ze zmarszczkami",
+      "skóra nadwrażliwa",
+      "skóra odwodniona",
+      "skóra trądzikowa i tłusta",
+      "skóra wysuszona",
+      "skóra łojotokowa",
       "trądzik",
+      "uszkodzona bariera hydrolipidowa",
       "zmarszczki"
     ],
     "mentions": [
@@ -64580,6 +64597,82 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-02-06",
         "timestamp": "01:33"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Genialne działanie regenerujące, odbudowujące barierę hydrolipidową, kojące stany zapalne i nawilżające; bogaty skład ze świetnymi promotorami przenikania; jedynym drobnym minusem jest zapach mleka",
+        "video_id": "wzFLjSGOhEI",
+        "video_title": "THE MAGIC PHARMACY FACE CREAM",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-24",
+        "timestamp": "01:43"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "genactive maseczka do twarzy z colostrum",
+    "brand": "Genactive",
+    "name": "Maseczka do twarzy z colostrum",
+    "category": "maska",
+    "ingredients": [
+      "mikroplastik"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Zły skład zawierający mikroplastik",
+        "video_id": "wzFLjSGOhEI",
+        "video_title": "THE MAGIC PHARMACY FACE CREAM",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-24",
+        "timestamp": "10:09"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "genactive szampon",
+    "brand": "Genactive",
+    "name": "Szampon",
+    "category": "szampon",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Fajny produkt z udanym składem",
+        "video_id": "wzFLjSGOhEI",
+        "video_title": "THE MAGIC PHARMACY FACE CREAM",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-24",
+        "timestamp": "10:17"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "genactive wcierka do skory gowy",
+    "brand": "Genactive",
+    "name": "Wcierka do skóry głowy",
+    "category": "inne",
+    "ingredients": [],
+    "for": [
+      "skóra głowy"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Dobra formuła i działanie",
+        "video_id": "wzFLjSGOhEI",
+        "video_title": "THE MAGIC PHARMACY FACE CREAM",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-24",
+        "timestamp": "10:13"
       }
     ],
     "verdict": "polecany",

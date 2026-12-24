@@ -15409,6 +15409,50 @@
       "video_title": "DINO❗️- YOU NEED TO RUN TO THE STORE FOR THIS MIRACLE!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-23"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "Krem z colostrum Genactive",
+        "peptydy miedziowe",
+        "ceramidy",
+        "witamina C"
+      ],
+      "rule": "Krem z colostrum można bez problemu łączyć w jednej rutynie z peptydami miedziowymi, peptydami, ceramidami czy dowolną formą witaminy C.",
+      "why": "Produkt nie koliduje z tymi składnikami aktywnymi i dobrze z nimi współgra.",
+      "timestamp": "08:18",
+      "video_id": "wzFLjSGOhEI",
+      "video_title": "THE MAGIC PHARMACY FACE CREAM",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-24"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Krem z colostrum Genactive",
+        "kwasy złuszczające",
+        "retinoidy"
+      ],
+      "rule": "Nie należy nakładać kremu na kwasy złuszczające ani na retinoidy.",
+      "why": "Składniki złuszczające i retinoidy powinny działać na skórze samodzielnie bez nakładania innych preparatów.",
+      "timestamp": "08:33",
+      "video_id": "wzFLjSGOhEI",
+      "video_title": "THE MAGIC PHARMACY FACE CREAM",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-24"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "fenoksyetanol"
+      ],
+      "rule": "Kosmetyki zawierające fenoksyetanol są zakazane dla kobiet w ciąży i matek karmiących piersią.",
+      "why": "Składnik ten nie jest zalecany dla kobiet w okresie ciąży i laktacji.",
+      "timestamp": "08:08",
+      "video_id": "wzFLjSGOhEI",
+      "video_title": "THE MAGIC PHARMACY FACE CREAM",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-24"
     }
   ],
   "routines": [
@@ -42537,6 +42581,33 @@
       "video_title": "RUN TO THE PHARMACY FOR THIS EFFECTIVE PRODUCT!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-22"
+    },
+    {
+      "topic": "Zakup kremu w niższej cenie",
+      "tip": "Warto zamawiać produkt przez internetowe bazy aptek (np. Apteline) z odbiorem w aptece stacjonarnej – pozwala to kupić krem za ok. 40 zł zamiast 70-90 zł.",
+      "timestamp": "01:23",
+      "video_id": "wzFLjSGOhEI",
+      "video_title": "THE MAGIC PHARMACY FACE CREAM",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-24"
+    },
+    {
+      "topic": "Zapach kremu z colostrum",
+      "tip": "Zapach mleka klaczy utrzymuje się na twarzy około 10-15 minut po aplikacji, a następnie całkowicie się ulatnia.",
+      "timestamp": "00:36",
+      "video_id": "wzFLjSGOhEI",
+      "video_title": "THE MAGIC PHARMACY FACE CREAM",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-24"
+    },
+    {
+      "topic": "Stosowanie retinoidów i kwasów",
+      "tip": "Na retinoidy oraz kwasy złuszczające nie należy nakładać żadnych kremów ani innych produktów – powinny działać na skórze samodzielnie.",
+      "timestamp": "08:36",
+      "video_id": "wzFLjSGOhEI",
+      "video_title": "THE MAGIC PHARMACY FACE CREAM",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-24"
     }
   ]
 }
