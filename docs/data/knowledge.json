@@ -15453,6 +15453,47 @@
       "video_title": "THE MAGIC PHARMACY FACE CREAM",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-24"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "etylowany kwas askorbinowy (Ethyl Ascorbic Acid / witamina C)",
+        "peptydy"
+      ],
+      "rule": "Nie łączyć w jednej rutynie pielęgnacyjnej etylowanego kwasu askorbinowego (witaminy C) z żadnymi peptydami.",
+      "why": "Składniki te wzajemnie ze sobą kolidują w pielęgnacji i nie powinno się ich zestawiać.",
+      "timestamp": "05:46",
+      "video_id": "DOUKeZeI1Xs",
+      "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-25"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "etylowany kwas askorbinowy (Ethyl Ascorbic Acid)",
+        "ceramidy"
+      ],
+      "rule": "Po masce z etylowaną formą witaminy C można bezpiecznie nałożyć krem z ceramidami.",
+      "why": "Ceramidy pomagają zregenerować barierę naskórkową i bezpiecznie domknąć pielęgnację z witaminą C.",
+      "timestamp": "05:51",
+      "video_id": "DOUKeZeI1Xs",
+      "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-25"
+    },
+    {
+      "type": "uwaga",
+      "ingredients": [
+        "fenoksyetanol"
+      ],
+      "rule": "Produkty zawierające fenoksyetanol nie są zalecane dla kobiet w ciąży oraz karmiących piersią.",
+      "why": "Ze względu na obecność tego konserwantu autor odradza stosowanie tych maseczek kobietom w ciąży i matkom karmiącym.",
+      "timestamp": "03:17",
+      "video_id": "DOUKeZeI1Xs",
+      "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-25"
     }
   ],
   "routines": [
@@ -25731,6 +25772,36 @@
       "video_title": "DINO❗️- YOU NEED TO RUN TO THE STORE FOR THIS MIRACLE!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-23"
+    },
+    {
+      "problem": "skóra szara, matowa i wymagająca odnowy",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "Nałożenie maski Medisphere Pumpkin Renewal na 8 minut",
+        "Zdjęcie maski",
+        "Nałożenie kremu z ceramidami w celu domknięcia pielęgnacji"
+      ],
+      "notes": "Po masce nie należy nakładać silnych składników aktywnych, takich jak peptydy. Maska przez pierwsze 2 minuty może delikatnie piec.",
+      "timestamp": "04:00",
+      "video_id": "DOUKeZeI1Xs",
+      "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-25"
+    },
+    {
+      "problem": "skóra przesuszona, ściągnięta i wymagająca regeneracji",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "Nałożenie maski Medisphere Weather Shield",
+        "Zdjęcie maski i wklepanie esencji",
+        "Aplikacja wyłącznie kremu Pharmaceris T Nutri-NeuroCalm"
+      ],
+      "notes": "Nie należy nakładać żadnego dodatkowego serum przed kremem, ponieważ skóra jest już maksymalnie nasycona i produkt mógłby się zrolować.",
+      "timestamp": "09:00",
+      "video_id": "DOUKeZeI1Xs",
+      "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-25"
     }
   ],
   "tips": [
@@ -42608,6 +42679,24 @@
       "video_title": "THE MAGIC PHARMACY FACE CREAM",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-24"
+    },
+    {
+      "topic": "Działanie enzymów w maskach w płachcie",
+      "tip": "Enzymy rozpuszczone w bazie wodnej bez stabilizacji nie wykazują działania złuszczającego naskórek, a jedynie działanie nawilżające i wygładzające.",
+      "timestamp": "01:48",
+      "video_id": "DOUKeZeI1Xs",
+      "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-25"
+    },
+    {
+      "topic": "Unikanie rolowania produktów po bogatej maseczce",
+      "tip": "Po maseczce o ciężkiej, bogatej w ceramidy formule nie należy nakładać kolejnych warstw serum, lecz od razu domknąć pielęgnację samym kremem.",
+      "timestamp": "09:16",
+      "video_id": "DOUKeZeI1Xs",
+      "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-25"
     }
   ]
 }

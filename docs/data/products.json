@@ -105677,6 +105677,122 @@
     "conflict": false
   },
   {
+    "key": "medisphere winter vibes party glow",
+    "brand": "Medisphere",
+    "name": "Winter Vibes Party Glow",
+    "category": "maska",
+    "ingredients": [
+      "betaina",
+      "dekstryna",
+      "ekstrakt ze śliwki kakadu",
+      "ektoina",
+      "fenoksyetanol",
+      "gliceryna",
+      "pantenol",
+      "propanediol",
+      "witamina C (3-O-Ethyl Ascorbic Acid)"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "skóra potrzebująca odświeżenia",
+      "skóra pozbawiona blasku",
+      "skóra przesuszona"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetna maska, która bardzo dobrze nawadnia i nawilża skórę, choć działa bardziej nawilżająco niż rozświetlająco.",
+        "video_id": "DOUKeZeI1Xs",
+        "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-25",
+        "timestamp": "04:28"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "medisphere winter vibes pumpkin renewal",
+    "brand": "Medisphere",
+    "name": "Winter Vibes Pumpkin Renewal",
+    "category": "maska",
+    "ingredients": [
+      "Lactobacillus/Pumpkin Fruit Ferment Filtrate (ferment z dyni)",
+      "alantoina",
+      "betaina",
+      "fenoksyetanol",
+      "ferment z rzodkwi",
+      "gliceryna",
+      "glukonolakton",
+      "inulina",
+      "kwas cytrynowy",
+      "kwas mlekowy",
+      "oligosacharydy alfa-glukanu",
+      "pantenol",
+      "propanediol"
+    ],
+    "for": [
+      "każdy typ skóry (ostrożnie przy cerze wrażliwej)",
+      "skóra matowa",
+      "skóra szara",
+      "skóra wymagająca odnowy"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Maska intensywnie rozjaśnia cerę i działa silnie nawadniająco, dając efekt glass skin; nie wykazuje jednak działania złuszczającego mimo obecności enzymów z dyni.",
+        "video_id": "DOUKeZeI1Xs",
+        "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-25",
+        "timestamp": "00:52"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "medisphere winter vibes weather shield",
+    "brand": "Medisphere",
+    "name": "Winter Vibes Weather Shield",
+    "category": "maska",
+    "ingredients": [
+      "alantoina",
+      "betaina",
+      "cholesterol",
+      "ekstrakt z żurawiny",
+      "fenoksyetanol",
+      "fitosfingozyna",
+      "gliceryna",
+      "inulina",
+      "kompleks ceramidów (Ceramide NP, Ceramide EOP, Ceramide AP)",
+      "octan tokoferylu (witamina E)",
+      "oligosacharydy alfa-glukanu",
+      "pantenol",
+      "propanediol"
+    ],
+    "for": [
+      "skóra narażona na niekorzystne warunki zewnętrzne",
+      "skóra sucha",
+      "skóra wymagająca regeneracji i ochrony",
+      "skóra ściągnięta"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Maska ma bogatą, otulającą esencję, która bardzo silnie nawilża, regeneruje barierę hydrolipidową i chroni skórę przed utratą wody.",
+        "video_id": "DOUKeZeI1Xs",
+        "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-25",
+        "timestamp": "06:50"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "medity atopic skin",
     "brand": "Medity+",
     "name": "Atopic Skin",
@@ -137458,6 +137574,29 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-09-15",
         "timestamp": "00:44"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "pharmaceris t nutri neurocalm",
+    "brand": "Pharmaceris T",
+    "name": "Nutri-NeuroCalm",
+    "category": "krem",
+    "ingredients": [],
+    "for": [
+      "każdy typ skóry wymagający ukojenia i domknięcia nawilżenia"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Autor rekomenduje go jako jedyny krem do domknięcia pielęgnacji po użyciu silnie nawilżającej maski Weather Shield.",
+        "video_id": "DOUKeZeI1Xs",
+        "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-25",
+        "timestamp": "09:00"
       }
     ],
     "verdict": "polecany",
