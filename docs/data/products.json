@@ -7573,6 +7573,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-11-30",
         "timestamp": "01:31"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Dobry krem do domknięcia pielęgnacji po masce.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "06:54"
       }
     ],
     "verdict": "polecany",
@@ -13481,6 +13490,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-18",
         "timestamp": "01:20"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Polecany krem do nałożenia po masce.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "07:40"
       }
     ],
     "verdict": "polecany",
@@ -35358,6 +35376,29 @@
     "conflict": false
   },
   {
+    "key": "bielenda professional supremelab krem barierowy z ceramidami na noc",
+    "brand": "Bielenda Professional SupremeLab",
+    "name": "Krem barierowy z ceramidami na noc",
+    "category": "krem",
+    "ingredients": [
+      "ceramidy"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny krem barierowy do zamknięcia wilgoci w naskórku po masce.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "08:34"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "bielenda professional supremelab maska w pachcie cellular biaa hydra glow niebieska",
     "brand": "Bielenda Professional Supremelab",
     "name": "Maska w płachcie Cellular (biała) / Hydra Glow (niebieska)",
@@ -54011,6 +54052,27 @@
     "conflict": false
   },
   {
+    "key": "emolium cica krem naprawczy",
+    "brand": "Emolium",
+    "name": "Cica krem naprawczy",
+    "category": "krem",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo dobry do uzupełnienia pielęgnacji i stworzenia okluzji.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "07:25"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "emolium cica multifunkcyjny krem",
     "brand": "Emolium",
     "name": "Cica Multifunkcyjny krem",
@@ -64436,6 +64498,29 @@
     "conflict": false
   },
   {
+    "key": "genactiv colostrum krem",
+    "brand": "Genactiv",
+    "name": "Colostrum krem",
+    "category": "krem",
+    "ingredients": [
+      "colostrum"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Rekomendowany do domknięcia pielęgnacji po masce z tripeptydem.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "08:30"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "genactiv krem z kolostrem",
     "brand": "Genactiv",
     "name": "Krem z kolostrem",
@@ -65430,6 +65515,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-16",
         "timestamp": "01:16"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Może posłużyć jako okluzja na zakończenie pielęgnacji.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "06:58"
       }
     ],
     "verdict": "polecany",
@@ -65540,6 +65634,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-12-01",
         "timestamp": "06:59"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Odpowiednia do domknięcia pielęgnacji okluzyjnej.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "07:01"
       }
     ],
     "verdict": "polecany",
@@ -65572,6 +65675,29 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-28",
         "timestamp": "02:15"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "gorvita masc z palmitynianem retinolu",
+    "brand": "GorVita",
+    "name": "Maść z palmitynianem retinolu",
+    "category": "krem",
+    "ingredients": [
+      "palmitynian retinolu"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Dobra opcja na domknięcie pielęgnacji po masce.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "07:04"
       }
     ],
     "verdict": "polecany",
@@ -67698,6 +67824,36 @@
       }
     ],
     "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "hean eye m ready",
+    "brand": "Hean",
+    "name": "EYE'M ready",
+    "category": "paleta cieni do powiek",
+    "ingredients": [
+      "dimethicone",
+      "glinka kaolinowa",
+      "korund",
+      "krzemian",
+      "mika",
+      "phenoxyethanol",
+      "polymethyl methacrylate",
+      "zinc stearate"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Skład produktu został oceniony jako beznadziejny z powodu obecności polimetakrylanu metylu (polymethyl methacrylate) oraz fenoksyetanolu, przez co autor odradza zakup i nazywa produkt bublem.",
+        "video_id": "LjjBfttskP0",
+        "video_title": "NEW EYESHADOWS AT HEBE?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-26",
+        "timestamp": "02:14"
+      }
+    ],
+    "verdict": "odradzany",
     "conflict": false
   },
   {
@@ -117668,6 +117824,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-19",
         "timestamp": "02:07"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Polecany jako krem zamykający pielęgnację.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "07:21"
       }
     ],
     "verdict": "polecany",
@@ -132598,6 +132763,47 @@
     "conflict": false
   },
   {
+    "key": "paese butter blend lip balm",
+    "brand": "Paese",
+    "name": "Butter Blend Lip Balm",
+    "category": "balsam do ust",
+    "ingredients": [
+      "ceramid NP",
+      "emolienty",
+      "etyloheksylogliceryna",
+      "fenoksyetanol",
+      "hialuronian sodu",
+      "kokoglicerydy",
+      "krzemian",
+      "lecytyna",
+      "masło mango",
+      "octan tokoferylu (witamina E)",
+      "oleinian glicerolu",
+      "olej ze słodkich migdałów",
+      "palmitoyl tripeptide-1",
+      "tokoferol",
+      "tribehenina",
+      "trójglicerydy",
+      "wosk candelilla"
+    ],
+    "for": [
+      "suche usta"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Skład jest oceniony jako spoko i po prostu dobry, zawiera substancje regenerujące i emolienty chroniące usta; autor zaznacza jednak, że ze względu na fenoksyetanol produkt nie jest odpowiedni dla kobiet w ciąży i karmiących piersią.",
+        "video_id": "EKRVnc3mHwA",
+        "video_title": "A NEW PRODUCT THAT WILL BE A BIG HIT?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-26",
+        "timestamp": "02:26"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "paese get the glow look kremy bb cc",
     "brand": "Paese",
     "name": "Get the Glow Look Kremy BB/CC",
@@ -135517,6 +135723,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-10-23",
         "timestamp": "11:41"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Polecany jako warstwa regenerująco-okluzyjna po masce.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "08:37"
       }
     ],
     "verdict": "polecany",
@@ -136055,6 +136270,29 @@
     "conflict": false
   },
   {
+    "key": "pharmaceris krem z 22 lipidow",
+    "brand": "Pharmaceris",
+    "name": "Krem z 22% lipidów",
+    "category": "krem",
+    "ingredients": [
+      "lipidy"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Doskonały wybór do regeneracji i domknięcia nawilżenia.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "08:40"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "pharmaceris kremy w stylu pharmaceris",
     "brand": "Pharmaceris",
     "name": "Kremy w stylu Pharmaceris",
@@ -136292,6 +136530,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-10-21",
         "timestamp": "10:07"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Polecany jako krem okluzyjny do zamknięcia pielęgnacji po masce.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "06:47"
       }
     ],
     "verdict": "polecany",
@@ -153052,6 +153299,27 @@
     "conflict": false
   },
   {
+    "key": "svr cicavit pomada krem",
+    "brand": "SVR",
+    "name": "Cicavit+ pomada / krem",
+    "category": "krem",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Rekomendowany do domknięcia pielęgnacji okluzyjnej.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "06:51"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "svr cicavit pommade",
     "brand": "SVR",
     "name": "Cicavit+ Pommade",
@@ -165280,6 +165548,42 @@
       }
     ],
     "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "verdenic professional tripeptyd liftingujaca maska na tkaninie",
+    "brand": "Verdenic Professional",
+    "name": "Tripeptyd Liftingująca maska na tkaninie",
+    "category": "maska",
+    "ingredients": [
+      "N-Prolyl Palmitoyl Tripeptide-56 Acetate",
+      "alantoina",
+      "betaina",
+      "gliceryna",
+      "kwas szikimowy",
+      "pantenol",
+      "postbiotyk (Lactococcus Ferment Lysate)",
+      "propanediol"
+    ],
+    "for": [
+      "oznaki starzenia",
+      "skóra dojrzała",
+      "skóra odwodniona",
+      "skóra poszarzała",
+      "skóra sucha"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny, skuteczny skład za niską cenę (4 zł), zawiera silnie działający peptyd stymulujący produkcję kolagenu i elastyny oraz postbiotyk i humektanty.",
+        "video_id": "fu8q9MioSsY",
+        "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-26",
+        "timestamp": "00:50"
+      }
+    ],
+    "verdict": "polecany",
     "conflict": false
   },
   {

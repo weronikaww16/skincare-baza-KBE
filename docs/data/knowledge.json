@@ -15494,6 +15494,62 @@
       "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-25"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Tripeptyd (maska)",
+        "kolejne aktywne serum"
+      ],
+      "rule": "Nie nakładaj żadnego innego aktywnego serum bezpośrednio po masce Verdenic.",
+      "why": "Esencja jest lepiąca i skóra jest nią mocno nasycona; dołożenie kolejnego serum grozi rolowaniem się produktów i przeciążeniem skóry, która zacznie odrzucać składniki.",
+      "timestamp": "05:27",
+      "video_id": "fu8q9MioSsY",
+      "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-26"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Tripeptyd (maska)",
+        "witamina C (inna niż tetraizopalmitynian askorbylu)"
+      ],
+      "rule": "W rutynie z tą maską peptydową nie stosuj toników ani produktów z witaminą C inną niż forma tetra.",
+      "why": "Tradycyjne formy witaminy C nie powinny być łączone w jednej rutynie z peptydami.",
+      "timestamp": "05:56",
+      "video_id": "fu8q9MioSsY",
+      "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-26"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Tripeptyd z maski Verdenic",
+        "Lirene 10 Peptide"
+      ],
+      "rule": "Nie łącz maski Verdenic z produktem Lirene 10 Peptide.",
+      "why": "Nie należy dublować i mieszać tych formuł peptydowych.",
+      "timestamp": "07:44",
+      "video_id": "fu8q9MioSsY",
+      "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-26"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Tripeptyd z maski Verdenic",
+        "peptydy miedziowe"
+      ],
+      "rule": "Nie łącz maski Verdenic z kosmetykami zawierającymi peptydy miedziowe.",
+      "why": "Obecny w składzie maski kwas szikimowy (mimo śladowej ilości) może wchodzić w reakcję z peptydami miedziowymi, doprowadzając do reakcji krzyżowo-kontaktowej i podrażnienia.",
+      "timestamp": "07:49",
+      "video_id": "fu8q9MioSsY",
+      "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-26"
     }
   ],
   "routines": [
@@ -25802,6 +25858,22 @@
       "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-25"
+    },
+    {
+      "problem": "oznaki starzenia, odwodnienie, skóra dojrzała i sucha",
+      "time_of_day": "wieczór",
+      "steps": [
+        "Tonik nawilżający (bez witaminy C innej niż tetra)",
+        "Maska w płachcie Verdenic Tripeptyd trzymana przez dokładnie 8 minut",
+        "Wklepanie pozostałości esencji w skórę (bez nakładania kolejnego serum)",
+        "Krem regenerujący / okluzyjny / barierowy (np. z ceramidami)"
+      ],
+      "notes": "Maseczkę wystarczy stosować 2 razy w tygodniu dla uzyskania pełnych rezultatów stymulacji fibroblastów i kolagenu.",
+      "timestamp": "05:54",
+      "video_id": "fu8q9MioSsY",
+      "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-26"
     }
   ],
   "tips": [
@@ -42697,6 +42769,33 @@
       "video_title": "DINO❗️ - SUCH TREASURES FOR 4 ZLOTYS FOR EVERYONE!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-25"
+    },
+    {
+      "topic": "Czas trzymania masek w płachcie i płatków pod oczy",
+      "tip": "Maski w płachcie oraz płatki pod oczy należy trzymać maksymalnie 8 minut (nigdy 10-15 minut). Gdy płachta zaczyna wysychać, odparowuje i zaczyna wyciągać wilgoć ze skóry.",
+      "timestamp": "01:40",
+      "video_id": "fu8q9MioSsY",
+      "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-26"
+    },
+    {
+      "topic": "Aplikacja masek w płachcie",
+      "tip": "Maseczkę w płachcie nakłada się mokrą i zdejmuje się jeszcze mokrą, po czym pozostałą esencję wklepuje się w skórę i zabezpiecza kremem.",
+      "timestamp": "02:12",
+      "video_id": "fu8q9MioSsY",
+      "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-26"
+    },
+    {
+      "topic": "Częstotliwość stosowania peptydów",
+      "tip": "Peptydy dają bodziec komórkom do produkcji kolagenu, elastyny i kwasu hialuronowego, który działa przez wiele tygodni. Nie trzeba ich dokładać codziennie w nadmiarze – maska stosowana 2 razy w tygodniu w zupełności wystarczy.",
+      "timestamp": "04:03",
+      "video_id": "fu8q9MioSsY",
+      "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-26"
     }
   ]
 }
