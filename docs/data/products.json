@@ -52773,6 +52773,140 @@
     "conflict": false
   },
   {
+    "key": "dr irene eris hermonic serum emulsyjne",
+    "brand": "Dr Irene Eris",
+    "name": "Hermonic serum emulsyjne",
+    "category": "serum",
+    "ingredients": [
+      "ekstrakt z nagietka",
+      "ekstrakt z oliwki",
+      "ekstrakt z róży",
+      "kwas askorbinowy",
+      "kwas hialuronowy",
+      "niacynamid"
+    ],
+    "for": [
+      "skóra atopowa",
+      "skóra dojrzała",
+      "skóra naczyńkowa",
+      "skóra odwodniona",
+      "skóra przuszona",
+      "skóra sucha"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Daje lekkie, emulsyjne wykończenie i ładny glosksin dzięki kwasowi askorbinowemu, nie destabilizuje peptydów.",
+        "video_id": "HtN3tW2VxQo",
+        "video_title": "ROSSMANN - MAX WRINKLE RESULTS❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-28",
+        "timestamp": "05:23"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "dr irene eris hermonic serum olejowe z witamina c",
+    "brand": "Dr Irene Eris",
+    "name": "Hermonic serum olejowe z witaminą C",
+    "category": "serum",
+    "ingredients": [
+      "olej arganowy",
+      "olej konopny",
+      "olej różany",
+      "olej słonecznikowy",
+      "olej z słodkich migdałów",
+      "witamina C",
+      "witamina E"
+    ],
+    "for": [
+      "skóra atopowa",
+      "skóra dojrzała",
+      "skóra naczyńkowa",
+      "skóra odwodniona",
+      "skóra przuszona",
+      "skóra sucha"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Działa antyoksydacyjnie, regenerująco i naprawczo; pięknie rozświetla, rozjaśnia i rewelacyjnie rewitalizuje skórę.",
+        "video_id": "HtN3tW2VxQo",
+        "video_title": "ROSSMANN - MAX WRINKLE RESULTS❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-28",
+        "timestamp": "03:23"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "dr irene eris hermonic serum z kwasem migdaowym",
+    "brand": "Dr Irene Eris",
+    "name": "Hermonic serum z kwasem migdałowym",
+    "category": "serum",
+    "ingredients": [
+      "kwas fitowy",
+      "kwas migdałowy",
+      "witamina C"
+    ],
+    "for": [
+      "skóra delikatna",
+      "skóra dojrzała",
+      "skóra odwodniona",
+      "skóra poszarzała"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Zapewnia złuszczanie, działanie antyoksydacyjne i naprawcze; świetny do skóry delikatnej, poszarzałej, dojrzałej i odwodnionej.",
+        "video_id": "HtN3tW2VxQo",
+        "video_title": "ROSSMANN - MAX WRINKLE RESULTS❗️",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-28",
+        "timestamp": "01:44"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "dr irene eris regenovum peptydowy krem dermoregenerujacy",
+    "brand": "Dr Irene Eris",
+    "name": "Regenovum peptydowy krem dermoregenerujący",
+    "category": "krem",
+    "ingredients": [
+      "kompleks witaminowy B12, C, A, E",
+      "masło shea",
+      "niacynamid",
+      "olej awokado",
+      "olej canola",
+      "pochodna tripeptydu miedziowego",
+      "probiotyk"
+    ],
+    "for": [
+      "każdy typ skóry",
+      "skóra dojrzała",
+      "skóra potrzebująca regeneracji i nawilżenia"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bogaty skład, multiwitaminowy kompleks, peptydy miedziowe i probiotyk, intensywna regeneracja i nawilżenie.",
+        "video_id": "A8thoS9f1RE",
+        "video_title": "A LUXURY FACE CREAM EVERYONE NEEDS!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-28",
+        "timestamp": "01:14"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "dr ceuracle vegan kombucha tea essence in gel mask",
     "brand": "Dr. Ceuracle",
     "name": "Vegan Kombucha Tea Essence in Gel Mask",
@@ -133663,6 +133797,44 @@
     "conflict": false
   },
   {
+    "key": "paese puder pod oczy z 24k zotem puffcloud soft cover blur",
+    "brand": "Paese",
+    "name": "Puder pod oczy z 24k złotem Puffcloud Soft Cover Blur",
+    "category": "puder",
+    "ingredients": [
+      "24-karatowe złoto",
+      "barwnik",
+      "ekstrakt z kawi arki arabiki",
+      "ekstrakt z lawendy",
+      "estry gliceryny kwasów roślinnych",
+      "estry kwasów tłuszczowych kwasu kaprynowego",
+      "eter heksylogliceryny",
+      "kofeina",
+      "mika",
+      "stearynian cynku",
+      "węglan wapnia"
+    ],
+    "for": [
+      "fani skóry odbijającej światło",
+      "nie dla problematycznej tłustej skóry wymagającej matu",
+      "skóra normalna i dojrzała",
+      "skóra pod oczami"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Daje piękny satynowo-jedwabisty wygląd, rozświetla, wygładza, nie wysusza skóry, nie wchodzi w zmarszczki i przedłuża trwałość korektora.",
+        "video_id": "3tU9-H8iv18",
+        "video_title": "A WONDERFUL UNDER-EYE POWDER THAT IS PURE LUXURY!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-27",
+        "timestamp": "02:08"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "paese puder ryzowy bez talku",
     "brand": "Paese",
     "name": "Puder ryżowy bez talku",
@@ -140714,6 +140886,35 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-26",
         "timestamp": "00:20"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "resibo the future advanced cc cream spf 30",
+    "brand": "Resibo",
+    "name": "The Future Advanced CC Cream SPF 30",
+    "category": "krem CC",
+    "ingredients": [
+      "aminokwasy kolagenowe",
+      "ectoina",
+      "kwas GABA",
+      "kwas hialuronowy",
+      "roślinne komórki macierzyste z pomarańczy"
+    ],
+    "for": [
+      "cera potrzebująca nawilżenia i działania przeciwstarzeniowego"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Dobry skład, zawiera kwas GABA, ectoinę, aminokwasy kolagenowe i roślinne komórki macierzyste z pomarańczy; dobrze nawilża, ma działanie przeciwstarzeniowe i matujące w niewielkim stopniu.",
+        "video_id": "lKp2MhQhbbs",
+        "video_title": "A NEW CC CREAM FOR EVERYONE?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-28",
+        "timestamp": "00:00"
       }
     ],
     "verdict": "polecany",
@@ -171465,6 +171666,42 @@
     "conflict": false
   },
   {
+    "key": "your kaja nawilzajacy korektor peptydowy",
+    "brand": "Your Kaja",
+    "name": "Nawilżający korektor peptydowy",
+    "category": "korektor",
+    "ingredients": [
+      "ekstrakt z herbaty",
+      "ekstrakt z winorośli",
+      "ekstrakt z wąkroty azjatyckiej",
+      "estry jojoba",
+      "fosfolipidy",
+      "hialuronian sodu",
+      "kofeina zamknięta w liposomach",
+      "peptyd DermaPep A350",
+      "proteiny pszenicy"
+    ],
+    "for": [
+      "opuchnięcie",
+      "pudry satynowe",
+      "skóra pod oczami z cieniem",
+      "zmarszczki"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Skład jest świetny, zapewnia maksymalne nawilżenie i komfort, nie wysusza skóry pod oczami i działa przeciwstarzeniowo.",
+        "video_id": "fsCU-_3Y7GI",
+        "video_title": "A MIRACLE WRINKLE CONCEALER IN POLAND?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-28",
+        "timestamp": "00:34"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "your kaja nawilzajacy tint do twarzy sunny beige",
     "brand": "Your Kaja",
     "name": "Nawilżający tint do twarzy Sunny Beige",
@@ -171508,6 +171745,64 @@
         "video_title": "ARE WE GOING TO HAVE A BIG HIT?",
         "channel": "Kacper Beauty Make-Up",
         "date": "2026-05-29",
+        "timestamp": "00:00"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "your kaja prasowany roz do policzkow crushed candy",
+    "brand": "Your Kaja",
+    "name": "Prasowany róż do policzków Crushed Candy",
+    "category": "róż do policzków",
+    "ingredients": [
+      "Aluminum Hydroxide",
+      "Aqua",
+      "Ascorbyl Palmitate",
+      "Caprylic/Capric Triglyceride",
+      "Citric Acid",
+      "Citrus Aurantium Amara Flower Extract",
+      "Diethylhexyl Syringylidenemalonate",
+      "Ethylhexylglycerin",
+      "Glyceryl Oleate",
+      "Glyceryl Stearate",
+      "Glycine Soja Oil",
+      "Helianthus Annuus Seed Oil",
+      "Isoamyl Laurate",
+      "Isostearyl Isostearate",
+      "Jasminum Officinale Flower Extract",
+      "Kaolin",
+      "Lauroyl Lysine",
+      "Lavandula Angustifolia Flower Extract",
+      "Lecithin",
+      "Magnesium Chloride",
+      "Mica",
+      "Nelumbo Nucifera Flower Extract",
+      "Paeonia Officinalis Flower Extract",
+      "Phenoxyethanol",
+      "Prunus Serrulata Flower Extract",
+      "Rosa Damascena Flower Oil",
+      "Sambucus Nigra Flower Extract",
+      "Silica",
+      "Sodium Chloride",
+      "Sodium Lauroyl Glutamate",
+      "Sodium Sulphate",
+      "Tocopherol",
+      "Trihydroxystearin",
+      "Zinc Stearate"
+    ],
+    "for": [
+      "dla większości osób (z wyjątkiem kobiet w ciąży i matek karmiących piersią ze względu na zawartość fenoksyetanolu)"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Produkt ma bardzo dobry i nawilżający skład, ładny odcień, pozwala budować stopień krycia, nie podkreśla tekstury ani porów i zapewnia komfort przez cały dzień.",
+        "video_id": "WzelUSsvzyM",
+        "video_title": "THEY RELEASED NEW BLUSHES❗️- ARE THEY WORTH BUYING?!",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-28",
         "timestamp": "00:00"
       }
     ],

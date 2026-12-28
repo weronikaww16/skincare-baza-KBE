@@ -15550,6 +15550,64 @@
       "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-26"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "tripeptyd miedziowy",
+        "chelator disodium EDTA"
+      ],
+      "rule": "Zakaz łączenia peptydów miedziowych z produktami zawierającymi chelator disodium EDTA.",
+      "why": "Zasada działania kremu z tripeptydem miedziowym jest taka sama jak czystych peptydów miedziowych - nie łączyć z EDTA oraz z inną formą witaminy C niż tetraizopalmitynian askorbylu.",
+      "timestamp": "06:20",
+      "video_id": "A8thoS9f1RE",
+      "video_title": "A LUXURY FACE CREAM EVERYONE NEEDS!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-28"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "kwasy",
+        "retinoidy"
+      ],
+      "rule": "Nie stosować kwasów i retinoidów w tym samym okresie.",
+      "why": "Może to doprowadzić do zniszczenia bariery hydrolipidowej i wrażliwości skóry.",
+      "timestamp": "02:15",
+      "video_id": "HtN3tW2VxQo",
+      "video_title": "ROSSMANN - MAX WRINKLE RESULTS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-28"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "witamina C tetra",
+        "peptydy",
+        "ceramidy",
+        "lipidy"
+      ],
+      "rule": "Serum z witaminą C tetra można łączyć z peptydami, ceramidami i lipidami.",
+      "why": "Witamina C tetra nie wchodzi w interakcje z peptydami i nie destabilizuje ich.",
+      "timestamp": "04:24",
+      "video_id": "HtN3tW2VxQo",
+      "video_title": "ROSSMANN - MAX WRINKLE RESULTS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-28"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "kwas askorbinowy",
+        "peptydy"
+      ],
+      "rule": "Zakaz łączenia nietestabilnej formy kwasu askorbinowego z peptidami w jednej rutynie.",
+      "why": "Kwas askorbinowy w formie kwasu askorbinobwego wchodzi w reakcję i nie może być łączony z żadnymi peptydami.",
+      "timestamp": "06:33",
+      "video_id": "HtN3tW2VxQo",
+      "video_title": "ROSSMANN - MAX WRINKLE RESULTS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-28"
     }
   ],
   "routines": [
@@ -25874,6 +25932,20 @@
       "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-26"
+    },
+    {
+      "problem": "odbudowa bariery hydrolipidowej i odświeżenie",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "serum migdałowe 3 noce pod rząd w tygodniu",
+        "serum olejowe lub emulsyjne w pozostałe dni"
+      ],
+      "notes": "Producent zaleca 10 nocy pod rząd serum migdałowego, ale autor uważa to za błąd i zaleca maksymalnie 3 noce w tygodniu.",
+      "timestamp": "02:07",
+      "video_id": "HtN3tW2VxQo",
+      "video_title": "ROSSMANN - MAX WRINKLE RESULTS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-28"
     }
   ],
   "tips": [
@@ -42796,6 +42868,42 @@
       "video_title": "DINO❗️- A REAL GEM FOR 4 PLN!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-26"
+    },
+    {
+      "topic": "Nakładanie SPF po kremie",
+      "tip": "Po nałożeniu serum i kremu odczekaj 5 minut przed nałożeniem SPF, aby składniki aktywne mogły się wniknąć i nie zrolować pod wpływem warstwy okluzyjnej.",
+      "timestamp": "10:10",
+      "video_id": "A8thoS9f1RE",
+      "video_title": "A LUXURY FACE CREAM EVERYONE NEEDS!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-28"
+    },
+    {
+      "topic": "Częstotliwość kwasów",
+      "tip": "Stosowanie kwasów przez 10 nocy pod rząd może zniszczyć barierę hydrolipidową; lepiej stosować je 3 noce w tygodniu.",
+      "timestamp": "01:00",
+      "video_id": "HtN3tW2VxQo",
+      "video_title": "ROSSMANN - MAX WRINKLE RESULTS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-28"
+    },
+    {
+      "topic": "SPF",
+      "tip": "SPF 50 jest de facto obowiązkowe przy stosowaniu kwasów.",
+      "timestamp": "09:31",
+      "video_id": "HtN3tW2VxQo",
+      "video_title": "ROSSMANN - MAX WRINKLE RESULTS❗️",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-28"
+    },
+    {
+      "topic": "pudełka produktów",
+      "tip": "Uważaj w drogerii, bo w podobnym kartoniku może być puder sypkim, a w innym z talkiem – czytaj etykiety.",
+      "timestamp": "09:00",
+      "video_id": "3tU9-H8iv18",
+      "video_title": "A WONDERFUL UNDER-EYE POWDER THAT IS PURE LUXURY!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-27"
     }
   ]
 }
