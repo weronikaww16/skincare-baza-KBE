@@ -58598,6 +58598,51 @@
     "conflict": false
   },
   {
+    "key": "eveline cosmetics cerabiome pdrn skin barrier repair barierowe serum odzywcze",
+    "brand": "Eveline Cosmetics",
+    "name": "CeraBiome PDRN Skin Barrier Repair Barierowe Serum Odżywcze",
+    "category": "serum",
+    "ingredients": [
+      "Bifida Ferment Lysate",
+      "Galactomyces Ferment Filtrate",
+      "SH-Polypeptide-69",
+      "alantoina",
+      "ceramidy (NG, AG, NP, AP, EOP)",
+      "cholesterol",
+      "ekstrakt ze słodkich migdałów",
+      "fitosfingozyna",
+      "fitosterole",
+      "fosfolipidy",
+      "gliceryna",
+      "hialuronian sodu",
+      "olej jojoba",
+      "olej ryżowy",
+      "olej słonecznikowy",
+      "pantenol",
+      "skwalan",
+      "witamina E (tokoferol, octan tokoferylu)"
+    ],
+    "for": [
+      "skóra atopowa",
+      "skóra odwodniona",
+      "skóra sucha",
+      "skóra z zaburzoną barierą hydrolipidową"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Genialna, bogata formulacja ukierunkowana na odbudowę bariery hydrolipidowej; zawiera mnóstwo ceramidów, peptyd, fermenty i emolienty, świetnie nawilża i wygładza skórę dając efekt 'baby skin'.",
+        "video_id": "KV0KcCRZGnU",
+        "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-30",
+        "timestamp": "00:57"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "eveline cosmetics cloud touch",
     "brand": "Eveline Cosmetics",
     "name": "Cloud Touch",
@@ -64626,6 +64671,29 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-02-06",
         "timestamp": "10:19"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "genactiv colostrum",
+    "brand": "Genactiv",
+    "name": "Colostrum",
+    "category": "krem",
+    "ingredients": [
+      "colostrum"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Krem, który dobrze łączy się i współgra z recenzowanym serum.",
+        "video_id": "KV0KcCRZGnU",
+        "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-30",
+        "timestamp": "09:46"
       }
     ],
     "verdict": "polecany",
@@ -136751,6 +136819,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-12-26",
         "timestamp": "06:47"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Produkt świetnie komponujący się i dobrze współpracujący z recenzowanym serum Eveline.",
+        "video_id": "KV0KcCRZGnU",
+        "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-30",
+        "timestamp": "09:44"
       }
     ],
     "verdict": "polecany",
@@ -165308,6 +165385,27 @@
     "conflict": false
   },
   {
+    "key": "uzdrowisko lipid essence",
+    "brand": "Uzdrowisko",
+    "name": "Lipid Essence",
+    "category": "serum",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "neutralny",
+        "reason": "Wspomniane w celach porównawczych – serum z Eveline jest bogatsze i bardziej treściwe, choć Uzdrowisko łatwiej łączyć w rutynach m.in. z peptydami miedziowymi.",
+        "video_id": "KV0KcCRZGnU",
+        "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-30",
+        "timestamp": "09:17"
+      }
+    ],
+    "verdict": "neutralny",
+    "conflict": false
+  },
+  {
     "key": "uzdrowisko maska kolagenowa caodzienne odmodzenie intensywna terapia odmadzajaca",
     "brand": "Uzdrowisko",
     "name": "Maska kolagenowa (Całodzienne odmłodzenie / Intensywna terapia odmładzająca)",
@@ -172043,6 +172141,52 @@
     "conflict": false
   },
   {
+    "key": "your kaya korektor peptydowy",
+    "brand": "Your KAYA",
+    "name": "Korektor peptydowy",
+    "category": "korektor",
+    "ingredients": [
+      "peptydy"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Genialny i cudowny korektor o dobrym składzie bez dodatku akrylatów.",
+        "video_id": "K4QldDD_mXI",
+        "video_title": "I AM DISAPPOINTED!",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-29",
+        "timestamp": "00:21"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "your kaya krem bb cc zielony maskujacy zaczerwienienia",
+    "brand": "Your KAYA",
+    "name": "Krem BB / CC (zielony maskujący zaczerwienienia)",
+    "category": "krem BB/CC",
+    "ingredients": [],
+    "for": [
+      "zaczerwienienia"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Autor chwali go jako udany produkt o świetnym składzie bez akrylatów.",
+        "video_id": "K4QldDD_mXI",
+        "video_title": "I AM DISAPPOINTED!",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-29",
+        "timestamp": "00:09"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "your kaya krem bb korygujacy zaczerwienienia",
     "brand": "Your KAYA",
     "name": "Krem BB korygujący zaczerwienienia",
@@ -172684,6 +172828,38 @@
       }
     ],
     "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "your kaya rozswietlacz w pynie do twarzy i ciaa",
+    "brand": "Your KAYA",
+    "name": "Rozświetlacz w płynie do twarzy i ciała",
+    "category": "rozświetlacz",
+    "ingredients": [
+      "1,2-heksanediol",
+      "Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer",
+      "betaina",
+      "gliceryna",
+      "hialuronian sodu",
+      "korund (alumina)",
+      "mika",
+      "propanediol",
+      "woda",
+      "woda kokosowa"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Mimo wzorowej bazy składników nawilżających, autor odradza produkt ze względu na dodatek akrylanów (kopolimeru akrylanowego), który w jego ocenie dyskwalifikuje kosmetyk.",
+        "video_id": "K4QldDD_mXI",
+        "video_title": "I AM DISAPPOINTED!",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2026-12-29",
+        "timestamp": "00:26"
+      }
+    ],
+    "verdict": "odradzany",
     "conflict": false
   },
   {

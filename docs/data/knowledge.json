@@ -15625,6 +15625,62 @@
       "video_title": "THIS CREAM IS MAGICAL❗️- PERFECT SKIN IN 30 SECONDS❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-29"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "SH-Polypeptide-69",
+        "witamina C (wodne formy / inne niż Tetra)"
+      ],
+      "rule": "Nie łączyć produktu z inną formą witaminy C niż tetraizopalmitynian askorbylu (Tetra).",
+      "why": "Ze względu na obecność peptydu SH-Polypeptide-69 mogłoby dojść do destabilizacji peptydu oraz reakcji krzyżowo-kontaktowej niszczącej barierę hydrolipidową.",
+      "timestamp": "04:47",
+      "video_id": "KV0KcCRZGnU",
+      "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-30"
+    },
+    {
+      "type": "nie łączyć",
+      "ingredients": [
+        "Disodium EDTA",
+        "peptydy miedziowe"
+      ],
+      "rule": "Nie łączyć serum z peptydami miedziowymi w jednej rutynie.",
+      "why": "Serum zawiera Disodium EDTA, który wiąże jony miedzi i unieczynnia peptyd miedziowy.",
+      "timestamp": "03:59",
+      "video_id": "KV0KcCRZGnU",
+      "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-30"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "SH-Polypeptide-69",
+        "witamina C Tetra"
+      ],
+      "rule": "Można bezpiecznie łączyć serum z olejową formą witaminy C (Tetra).",
+      "why": "Forma Tetra jest stabilna i nie wchodzi w niepożądane reakcje z peptydami.",
+      "timestamp": "05:14",
+      "video_id": "KV0KcCRZGnU",
+      "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-30"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "CeraBiome serum",
+        "inne peptydy (bez miedziowych)"
+      ],
+      "rule": "Można łączyć z innymi peptydami pod warunkiem, że nie są to peptydy miedziowe.",
+      "why": "Składniki nie wchodzą w negatywne interakcje.",
+      "timestamp": "05:17",
+      "video_id": "KV0KcCRZGnU",
+      "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-30"
     }
   ],
   "routines": [
@@ -42939,6 +42995,33 @@
       "video_title": "THIS CREAM IS MAGICAL❗️- PERFECT SKIN IN 30 SECONDS❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-29"
+    },
+    {
+      "topic": "Ciąża i karmienie piersią",
+      "tip": "Serum Eveline CeraBiome nie jest odpowiednie dla kobiet w ciąży oraz mam karmiących piersią m.in. ze względu na zawartość fenoksyetanolu.",
+      "timestamp": "03:55",
+      "video_id": "KV0KcCRZGnU",
+      "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-30"
+    },
+    {
+      "topic": "Złuszczanie a zapychanie skóry",
+      "tip": "Kosmetyki barierowe mogą zapychać i osiadać na naskórku, jeśli skóra nie jest regularnie złuszczana. Bez usunięcia martwych komórek składniki aktywne nie przenikną w głąb skóry.",
+      "timestamp": "07:16",
+      "video_id": "KV0KcCRZGnU",
+      "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-30"
+    },
+    {
+      "topic": "Konsystencja i wykończenie",
+      "tip": "Serum ma gęstą konsystencję ceramicznego mleczka, działa renatłuszczająco i daje mocny efekt blasku (glow) oraz wygładzenia, chroniąc przed przeznaskórkową utratą wody (TEWL).",
+      "timestamp": "05:48",
+      "video_id": "KV0KcCRZGnU",
+      "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-30"
     }
   ]
 }
