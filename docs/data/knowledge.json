@@ -15681,6 +15681,22 @@
       "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-30"
+    },
+    {
+      "type": "można łączyć",
+      "ingredients": [
+        "Childs Farm OatDerma face cream",
+        "peptydy miedziowe",
+        "ceramidy",
+        "witamina C"
+      ],
+      "rule": "Krem OatDerma można bez obaw łączyć z dowolnymi składnikami aktywnymi w jednej rutynie pielęgnacyjnej.",
+      "why": "Formuła produktu ma profil łagodząco-barierowy i nie wykazuje negatywnych interakcji z silnymi składnikami aktywnymi.",
+      "timestamp": "07:41",
+      "video_id": "cZ3kE64_Tsk",
+      "video_title": "THIS ROSSMANN FACE CREAM TURNED OUT TO BE... A HIT!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-31"
     }
   ],
   "routines": [
@@ -26019,6 +26035,20 @@
       "video_title": "ROSSMANN - MAX WRINKLE RESULTS❗️",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-28"
+    },
+    {
+      "problem": "odbudowa bariery hydrolipidowej i silne nawilżenie",
+      "time_of_day": "cały dzień",
+      "steps": [
+        "serum ceramidowe",
+        "Childs Farm OatDerma face cream"
+      ],
+      "notes": "Kuracja skojarzona – połączenie ceramidów z barierowym kremem owsianym daje kompleksową regenerację i inicjuje naprawę bariery hydrolipidowej.",
+      "timestamp": "08:20",
+      "video_id": "cZ3kE64_Tsk",
+      "video_title": "THIS ROSSMANN FACE CREAM TURNED OUT TO BE... A HIT!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-31"
     }
   ],
   "tips": [
@@ -43022,6 +43052,33 @@
       "video_title": "ROSSMANN - NOBODY ELSE HAS A PRODUCT LIKE THIS!",
       "channel": "Kacper Skin Ekspert",
       "date": "2026-12-30"
+    },
+    {
+      "topic": "stosowanie kosmetyków dla dzieci przez dorosłych",
+      "tip": "Kosmetyki dla dzieci doskonale nadają się dla dorosłych z cerą wrażliwą lub atopową, ponieważ skóra najmłodszych nie ma jeszcze w pełni dojrzałej bariery naskórkowej i wymaga łagodnych, a zarazem skutecznych formuł barierowych.",
+      "timestamp": "01:52",
+      "video_id": "cZ3kE64_Tsk",
+      "video_title": "THIS ROSSMANN FACE CREAM TURNED OUT TO BE... A HIT!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-31"
+    },
+    {
+      "topic": "ochrona przed mrozem i wyjazdy zimowe",
+      "tip": "Krem OatDerma nie jest ciężką, czystą okluzją, dlatego na silny mróz lub narty warto nałożyć na niego dodatkową warstwę maści ochronnej z witaminą A lub czystej lanoliny.",
+      "timestamp": "09:03",
+      "video_id": "cZ3kE64_Tsk",
+      "video_title": "THIS ROSSMANN FACE CREAM TURNED OUT TO BE... A HIT!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-31"
+    },
+    {
+      "topic": "stosowanie pod makijaż i pod oczy",
+      "tip": "Produkt bardzo dobrze sprawdza się pod makijażem oraz w okolicach oczu, gdyż wchłania się, pozostawia delikatny film ochronny i nie powoduje pieczenia oczu.",
+      "timestamp": "07:31",
+      "video_id": "cZ3kE64_Tsk",
+      "video_title": "THIS ROSSMANN FACE CREAM TURNED OUT TO BE... A HIT!",
+      "channel": "Kacper Skin Ekspert",
+      "date": "2026-12-31"
     }
   ]
 }

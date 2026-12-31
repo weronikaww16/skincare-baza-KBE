@@ -46433,6 +46433,52 @@
     "conflict": false
   },
   {
+    "key": "childs farm oatderma face cream",
+    "brand": "Childs Farm",
+    "name": "OatDerma Face Cream",
+    "category": "krem",
+    "ingredients": [
+      "alkohol benzylowy",
+      "alkohol cetearylowy",
+      "coco-caprylate/caprate",
+      "ekstrakt z owsa",
+      "estry jojoby",
+      "gliceryl stearate",
+      "gliceryna",
+      "guma ksantanowa",
+      "kwas cytrynowy",
+      "olej z owsa",
+      "tapioka",
+      "triglicerydy C10-18",
+      "trójglicerydy kaprylowo-kaprynowe",
+      "woda (aqua)",
+      "wosk akacjowy",
+      "wosk słonecznikowy"
+    ],
+    "for": [
+      "pod makijaż",
+      "pod oczy",
+      "skóra atopowa",
+      "skóra bardzo wrażliwa",
+      "skóra odwodniona",
+      "skóra podrażniona i swędząca",
+      "skóra przesuszona"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Świetny, bogaty skład wspierający barierę hydrolipidową bez zbędnego przetłuszczania; produkt bezzapachowy, przystępny cenowo i dobrze tolerowany przez wrażliwą skórę.",
+        "video_id": "cZ3kE64_Tsk",
+        "video_title": "THIS ROSSMANN FACE CREAM TURNED OUT TO BE... A HIT!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2026-12-31",
+        "timestamp": "01:45"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "ciaobella chodzacy roll on spf 50 do twarzy i ciaa",
     "brand": "Ciaobella",
     "name": "Chłodzący roll-on SPF 50 do twarzy i ciała",
