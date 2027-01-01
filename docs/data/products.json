@@ -14766,6 +14766,58 @@
     "conflict": false
   },
   {
+    "key": "babydream mamas kremowy olejek pod prysznic",
+    "brand": "Babydream Mamas",
+    "name": "Kremowy olejek pod prysznic",
+    "category": "olejek pod prysznic",
+    "ingredients": [
+      "olej migdałowy"
+    ],
+    "for": [
+      "odwodniona skóra",
+      "rozstępy",
+      "uszkodzona bariera hydrolipidowa"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Silnie regeneruje, nawilża i odżywia skórę, wspiera barierę hydrolipidową oraz zapobiega i niweluje rozstępy.",
+        "video_id": "3aCA4361Nt8",
+        "video_title": "ROSSMANN - ONLY MUST-HAVES FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2027-01-01",
+        "timestamp": "01:18"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "babydream mamas masc na brodawki sutkowe brustwarzensalbe",
+    "brand": "Babydream Mamas",
+    "name": "Maść na brodawki sutkowe (Brustwarzensalbe)",
+    "category": "maść",
+    "ingredients": [],
+    "for": [
+      "skóra pod oczami",
+      "suche usta",
+      "wysuszone usta"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Kultowy produkt z rewelacyjnym składem; doskonale regeneruje suche usta i sprawdza się jako okluzja pod oczy.",
+        "video_id": "3aCA4361Nt8",
+        "video_title": "ROSSMANN - ONLY MUST-HAVES FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2027-01-01",
+        "timestamp": "01:57"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "balea aqua",
     "brand": "Balea",
     "name": "Aqua",
@@ -46877,6 +46929,27 @@
     "conflict": false
   },
   {
+    "key": "claresa denim cushion",
+    "brand": "Claresa",
+    "name": "Denim Cushion",
+    "category": "cushion / podkład",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Autor zaznacza, że produkt ma zły skład.",
+        "video_id": "8wkl6zIrjQI",
+        "video_title": "IS THIS FACE POWDER WORTH BUYING?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2027-01-01",
+        "timestamp": "00:08"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
     "key": "claresa denim cushion foundation",
     "brand": "Claresa",
     "name": "Denim Cushion Foundation",
@@ -46902,6 +46975,61 @@
         "channel": "Kacper Beauty Make-Up",
         "date": "2026-10-09",
         "timestamp": "02:33"
+      }
+    ],
+    "verdict": "odradzany",
+    "conflict": false
+  },
+  {
+    "key": "claresa denim satynowy puder prasowany",
+    "brand": "Claresa",
+    "name": "Denim Satynowy puder prasowany",
+    "category": "puder prasowany",
+    "ingredients": [
+      "Ethylhexylglycerin",
+      "Mica",
+      "Phenoxyethanol",
+      "Tin Oxide",
+      "Zinc Stearate",
+      "krzemionka"
+    ],
+    "for": [
+      "cera dojrzała",
+      "cera mieszana",
+      "cera normalna",
+      "cera przesuszona",
+      "cera sucha"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Produkt ma dobry skład bez talku i akrylanów, daje naturalne, lekko rozświetlające wykończenie. Ze względu na zawartość fenoksyetanolu nie jest zalecany kobietom w ciąży i karmiącym piersią, a z uwagi na brak właściwości matujących nie sprawdzi się przy cerze tłustej.",
+        "video_id": "8wkl6zIrjQI",
+        "video_title": "IS THIS FACE POWDER WORTH BUYING?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2027-01-01",
+        "timestamp": "00:19"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "claresa denim tusz",
+    "brand": "Claresa",
+    "name": "Denim Tusz",
+    "category": "tusz do rzęs",
+    "ingredients": [],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Autor wskazuje, że produkt ma zły skład.",
+        "video_id": "8wkl6zIrjQI",
+        "video_title": "IS THIS FACE POWDER WORTH BUYING?",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2027-01-01",
+        "timestamp": "00:09"
       }
     ],
     "verdict": "odradzany",
@@ -48781,6 +48909,32 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-05-01",
         "timestamp": "02:49"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "cloud 111 balsamo maski do ust",
+    "brand": "Cloud 111",
+    "name": "Balsamo-maski do ust",
+    "category": "balsam do ust",
+    "ingredients": [
+      "emolienty"
+    ],
+    "for": [
+      "spierzchnięte usta",
+      "suche usta"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Dobry skład emolientowy zabezpieczający usta przed utratą wody i wysuszeniem w przystępnej cenie.",
+        "video_id": "3aCA4361Nt8",
+        "video_title": "ROSSMANN - ONLY MUST-HAVES FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2027-01-01",
+        "timestamp": "07:26"
       }
     ],
     "verdict": "polecany",
@@ -57566,6 +57720,31 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-12-02",
         "timestamp": "01:29"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "eveline cerabiome serum do twarzy regenerujace",
+    "brand": "Eveline",
+    "name": "Cerabiome serum do twarzy regenerujące",
+    "category": "serum",
+    "ingredients": [
+      "ceramidy"
+    ],
+    "for": [
+      "regeneracja skóry"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo bogate, esencjonalno-ceramidowe serum o wysokiej skuteczności, szybko wykupowane przez klientów.",
+        "video_id": "3aCA4361Nt8",
+        "video_title": "ROSSMANN - ONLY MUST-HAVES FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2027-01-01",
+        "timestamp": "02:17"
       }
     ],
     "verdict": "polecany",
@@ -114222,6 +114401,32 @@
     "conflict": false
   },
   {
+    "key": "miya cosmetics balsam do ciaa z beta karotenem melt me rice me",
+    "brand": "Miya Cosmetics",
+    "name": "Balsam do ciała z beta-karotenem / melt.me / rice.me",
+    "category": "balsam do ciała",
+    "ingredients": [
+      "beta-karoten"
+    ],
+    "for": [
+      "nierówny koloryt skóry",
+      "sucha skóra"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo dobre składy warte swojej ceny; balsam z beta-karotenem optycznie i zmywalnie wyrównuje koloryt skóry bez efektu samoopalacza.",
+        "video_id": "3aCA4361Nt8",
+        "video_title": "ROSSMANN - ONLY MUST-HAVES FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2027-01-01",
+        "timestamp": "04:32"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "miya cosmetics beauty lab krem zel wypeniajacy z kompleksem kolagenowym",
     "brand": "Miya Cosmetics",
     "name": "Beauty Lab Krem-żel wypełniający z kompleksem kolagenowym",
@@ -114645,6 +114850,30 @@
       }
     ],
     "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "miya cosmetics krem pod oczy krem z witamina c maska kokon maska hialuronowa",
+    "brand": "Miya Cosmetics",
+    "name": "Krem pod oczy / Krem z witaminą C / Maska kokon / Maska hialuronowa",
+    "category": "krem",
+    "ingredients": [
+      "kwas hialuronowy",
+      "witamina C"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "neutralny",
+        "reason": "Produkty są wycofywane z Rossmanna i wyprzedawane; autor sugeruje zrobienie zapasów, jeśli ktoś je lubi.",
+        "video_id": "3aCA4361Nt8",
+        "video_title": "ROSSMANN - ONLY MUST-HAVES FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2027-01-01",
+        "timestamp": "03:24"
+      }
+    ],
+    "verdict": "neutralny",
     "conflict": false
   },
   {
@@ -116030,6 +116259,29 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2026-11-27",
         "timestamp": "06:21"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "mont fleur wody perfumowane m in satin leather cardamom touch",
+    "brand": "Mont Fleur",
+    "name": "Wody perfumowane (m.in. Satin Leather, Cardamom Touch)",
+    "category": "perfumy",
+    "ingredients": [
+      "alkohol"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo wyraziste, mocne i trwałe zapachy o dobrej cenie na promocji; autor chwali wariant Satin Leather.",
+        "video_id": "3aCA4361Nt8",
+        "video_title": "ROSSMANN - ONLY MUST-HAVES FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2027-01-01",
+        "timestamp": "00:08"
       }
     ],
     "verdict": "polecany",
@@ -157652,7 +157904,9 @@
     ],
     "for": [
       "każdy typ skóry",
-      "skóra trądzikowa"
+      "skóra problematyczna",
+      "skóra trądzikowa",
+      "skóra tłusta"
     ],
     "mentions": [
       {
@@ -157663,6 +157917,15 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-26",
         "timestamp": "00:40"
+      },
+      {
+        "verdict": "polecany",
+        "reason": "Świetny skład z prebiotykami i niacynamidem, doskonały dla cer problematycznych, niestety wycofywany z drogerii.",
+        "video_id": "3aCA4361Nt8",
+        "video_title": "ROSSMANN - ONLY MUST-HAVES FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2027-01-01",
+        "timestamp": "06:15"
       }
     ],
     "verdict": "polecany",
@@ -160104,6 +160367,29 @@
       }
     ],
     "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "topa sebio krem bb",
+    "brand": "Tołpa",
+    "name": "Sebio krem BB",
+    "category": "krem",
+    "ingredients": [
+      "akrylany"
+    ],
+    "for": [],
+    "mentions": [
+      {
+        "verdict": "odradzany",
+        "reason": "Gorszy skład zawierający akrylany; to ten produkt zdaniem autora powinien być wycofany zamiast wersji CC SPF 50+.",
+        "video_id": "3aCA4361Nt8",
+        "video_title": "ROSSMANN - ONLY MUST-HAVES FOR EVERYONE!",
+        "channel": "Kacper Skin Ekspert",
+        "date": "2027-01-01",
+        "timestamp": "06:47"
+      }
+    ],
+    "verdict": "odradzany",
     "conflict": false
   },
   {
