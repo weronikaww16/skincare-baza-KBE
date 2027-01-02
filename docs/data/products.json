@@ -172473,6 +172473,51 @@
     "conflict": false
   },
   {
+    "key": "your kaya jedwabisty puder wykonczeniowy puder wygadzajacy do twarzy sypki",
+    "brand": "YOUR KAYA",
+    "name": "Jedwabisty puder wykończeniowy (puder wygładzający do twarzy sypki)",
+    "category": "puder do twarzy",
+    "ingredients": [
+      "ekstrakt z jaśminu",
+      "ekstrakt z lawendy",
+      "ekstrakt z peonii",
+      "etylheksylogliceryna",
+      "fenoksyetanol",
+      "hialuronian sodu",
+      "krzemionka",
+      "kwas cytrynowy",
+      "lecytyna",
+      "mika",
+      "niacynamid",
+      "olej sojowy",
+      "olej słonecznikowy",
+      "olej z róży damasceńskiej",
+      "palmitynian askorbylu",
+      "skwalan",
+      "tokoferol (witamina E)",
+      "triglicerydy"
+    ],
+    "for": [
+      "skóra dojrzała",
+      "skóra odwodniona",
+      "skóra przesuszona",
+      "skóra sucha"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo ładny, w pełni czysty skład bez talku i plastików. Daje satynowe wykończenie, choć ze względu na fenoksyetanol nie jest zalecany kobietom w ciąży i karmiącym.",
+        "video_id": "ns8VGuYBNmU",
+        "video_title": "SILKY SMOOTH SKIN - THESE TWO PRODUCTS ARE ALL YOU NEED",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2027-01-01",
+        "timestamp": "00:28"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
     "key": "your kaya korektor peptydowy",
     "brand": "Your KAYA",
     "name": "Korektor peptydowy",
@@ -172592,6 +172637,50 @@
         "channel": "Kacper Skin Ekspert",
         "date": "2025-10-26",
         "timestamp": "02:02"
+      }
+    ],
+    "verdict": "polecany",
+    "conflict": false
+  },
+  {
+    "key": "your kaya nawilzajacy tint do twarzy",
+    "brand": "YOUR KAYA",
+    "name": "Nawilżający tint do twarzy",
+    "category": "tint do twarzy",
+    "ingredients": [
+      "alkan (C13-15 Alkane)",
+      "coco-caprylate/caprate",
+      "ekstrakty roślinne (lotos, grzybień)",
+      "gliceryna",
+      "hialuronian sodu",
+      "krzemian",
+      "krzemionka",
+      "lizyna",
+      "niacynamid",
+      "pantenol",
+      "perlit",
+      "propanediol",
+      "puder ryżowy (Oryza Sativa Powder)",
+      "skwalan",
+      "woda"
+    ],
+    "for": [
+      "skóra dojrzała",
+      "skóra normalna",
+      "skóra problematyczna",
+      "skóra sucha",
+      "skóra trądzikowa",
+      "skóra tłusta"
+    ],
+    "mentions": [
+      {
+        "verdict": "polecany",
+        "reason": "Bardzo dobry skład, bezpieczny dla kobiet w ciąży i karmiących (brak fenoksyetanolu). Daje naturalny, świetlisty efekt 'drugiej skóry' bez obciążenia i efektu maski, nie jest komedogenny.",
+        "video_id": "ns8VGuYBNmU",
+        "video_title": "SILKY SMOOTH SKIN - THESE TWO PRODUCTS ARE ALL YOU NEED",
+        "channel": "Kacper Beauty Make-Up",
+        "date": "2027-01-01",
+        "timestamp": "02:51"
       }
     ],
     "verdict": "polecany",
